@@ -1,0 +1,29 @@
+zabbix_export:
+  version: '7.4'
+  template_groups:
+    - uuid: 62e2e55eec8c400cbceed6c4f1a110d4
+      name: 'My Templates'
+  templates:
+    - uuid: 7d52b88907d747d889992c76fcb26b15
+      template: 'My Website'
+      name: 'My Website'
+      groups:
+        - name: 'My Templates'
+      httptests:
+        - uuid: 65c9ef5ac73c4cf58c3595109811bc3f
+          name: 'My Website'
+          attempts: '3'
+          steps:
+            - name: 'My Website'
+              url: 'http://185.184.120.240:5000/'
+              follow_redirects: 'NO'
+              required: 'Случайная цитата'
+              status_codes: '200'
+  triggers:
+    - uuid: 4418dd8db3d541d7aecc50cb57af312f
+      expression: 'last(/My Website/web.test.fail[My Website])=1'
+      recovery_mode: RECOVERY_EXPRESSION
+      recovery_expression: 'last(/My Website/web.test.fail[My Website])=0'
+      name: 'The website stopped working'
+      opdata: 'Необходимо проверить работаспособность сайта'
+      priority: HIGH

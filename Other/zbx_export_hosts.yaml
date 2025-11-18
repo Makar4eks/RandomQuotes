@@ -1,0 +1,46 @@
+zabbix_export:
+  version: '7.4'
+  host_groups:
+    - uuid: a571c0d144b14fd4a87a9d9b2aa9fcd6
+      name: Applications
+  hosts:
+    - host: RandomQuotesApp
+      name: RandomQuotesApp
+      templates:
+        - name: 'My Website'
+      groups:
+        - name: Applications
+      items:
+        - name: 'Flask /health check'
+          type: HTTP_AGENT
+          key: flask.health
+          delay: 30s
+          trends: '0'
+          url: 'http://web:5000/health'
+          triggers:
+            - expression: 'last(/RandomQuotesApp/flask.health)<>200 or nodata(/RandomQuotesApp/flask.health, 1m)=1'
+              name: 'The site doesn''t return "200" for a long time'
+              opdata: 'Необходимо проверить работаспособность сайта'
+              priority: HIGH
+  graphs:
+    - name: 'Download speed for Website'
+      width: '600'
+      ymin_type_1: FIXED
+      graph_items:
+        - drawtype: GRADIENT_LINE
+          color: 1A7C11
+          calc_fnc: MIN
+          item:
+            host: RandomQuotesApp
+            key: 'web.test.in[My Website,My Website,bps]'
+    - name: 'Response time for Website'
+      width: '600'
+      yaxismax: '0'
+      ymin_type_1: FIXED
+      graph_items:
+        - drawtype: GRADIENT_LINE
+          color: 039BE5
+          calc_fnc: MIN
+          item:
+            host: RandomQuotesApp
+            key: 'web.test.time[My Website,My Website,resp]'

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Сервис случайных цитат</title>
+
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+      transition: background 1s ease;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    .quote {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      margin-bottom: 25px;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      min-height: 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .quote.show {
+      opacity: 1;
+    }
+
+    #quoteText {
+      font-size: 22px;
+      line-height: 1.4;
+      color: #333;
+    }
+
+    .author {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #777;
+      font-style: italic;
+    }
+
+    button {
+      padding: 12px 22px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #4f7cff;
+      color: white;
+      transition: 0.2s ease;
+      box-shadow: 0 4px 12px rgba(79,124,255,0.3);
+    }
+
+    button:hover {
+      background: #3d66e0;
+      box-shadow: 0 4px 16px rgba(79,124,255,0.4);
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Случайная цитата</h1>
+
+    <div class="quote" id="quoteCard">
+      <div id="quoteText">Нажми кнопку, чтобы получить цитату</div>
+      <div id="quoteAuthor" class="author"></div>
+    </div>
+
+    <button id="btnRandom">Получить цитату</button>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

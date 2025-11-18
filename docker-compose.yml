@@ -1,0 +1,99 @@
+networks:
+  appnet:
+    driver: bridge
+
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: quotes_db
+    volumes:
+    - pgdata:/var/lib/postgresql/data
+    - ./init_db.sql:/docker-entrypoint-initdb.d/init_db.sql
+    entrypoint: ["/bin/sh", "-c", "chmod 644 /docker-entrypoint-initdb.d/init_db.sql && exec docker-entrypoint.sh postgres"]
+    networks:
+      - appnet
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+
+  web:
+    build: .
+    depends_on:
+      - db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: quotes_db
+      POSTGRES_HOST: db
+      POSTGRES_PORT: 5432
+    networks:
+      - appnet
+    ports:
+      - "80:5000"
+    restart: unless-stopped
+
+  zbx_db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: zabbix_pass
+      POSTGRES_DB: zabbix
+    volumes:
+      - ./zabbix_dump.sql:/docker-entrypoint-initdb.d/zabbix_dump.sql
+    networks:
+      - appnet
+    restart: unless-stopped
+
+  zabbix-server:
+    image: zabbix/zabbix-server-pgsql:alpine-latest
+    depends_on:
+      - zbx_db
+      - web
+    environment:
+      DB_SERVER_HOST: zbx_db
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: zabbix_pass
+      ZBX_SERVER_NAME: "Zabbix Docker"
+      ZBX_STARTPOLLERS: 3
+      ZBX_STARTHTTPPOLLER: 3
+      ZBX_TIMEOUT: 10
+    ports:
+      - "10051:10051"
+    networks:
+      - appnet
+    restart: unless-stopped
+
+  zabbix-web:
+    image: zabbix/zabbix-web-nginx-pgsql:alpine-latest
+    depends_on:
+      - zabbix-server
+      - zbx_db
+    environment:
+      DB_SERVER_HOST: zbx_db
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: zabbix_pass
+      ZBX_SERVER_HOST: "zabbix-server"
+      PHP_TZ: "Europe/Moscow"
+    ports:
+      - "8080:8080"
+    networks:
+      - appnet
+    restart: unless-stopped
+
+  zabbix-agent:
+    image: zabbix/zabbix-agent:alpine-latest
+    depends_on:
+      - zabbix-server
+    environment:
+      ZBX_SERVER_HOST: "zabbix-server"
+      ZBX_HOSTNAME: "web"
+    networks:
+      - appnet
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  zbx_pgdata:
