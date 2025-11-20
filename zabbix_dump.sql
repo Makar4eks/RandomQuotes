@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict pCx2UU9IFemjn3LJAaGtbny7bD2g12gjPiYpTCD3sswhi8Nezeh5FTaobLoRwDQ
+\restrict XbZZnw5EhCoDdiBuQsV6ionG2X0yQydX8BtZp9c9JhhkwO7nWxuvmyAkRm208Eg
 
 -- Dumped from database version 15.15 (Debian 15.15-1.pgdg13+1)
 -- Dumped by pg_dump version 15.15 (Debian 15.15-1.pgdg13+1)
@@ -4744,73 +4744,73 @@ COPY public.alerts (alertid, actionid, eventid, userid, clock, mediatypeid, send
 --
 
 COPY public.auditlog (auditid, userid, username, clock, ip, action, resourcetype, resourceid, resource_cuid, resourcename, recordsetid, details) FROM stdin;
-cmi4w2qpc00020upm90t863t6	\N	System	1763489432		0	47	\N	cmi4w2qp900010upm0b7dy5mq		cmi4w2qpc00030upmj1al5z16	{"hanode.ha_nodeid":["add","cmi4w2qp900010upm0b7dy5mq"],"hanode.name":["add",""],"hanode.status":["add",1]}
-cmi4w2qpg00040upmmxx12sj1	\N	System	1763489432		1	47	\N	cmi4w2qp900010upm0b7dy5mq		cmi4w2qpi00050upm5ad7qfay	{"hanode.status":["update",3,1],"hanode.address":["update","localhost",""]}
-cmi4w3fxr000117t0u0na7hl1	1	Admin	1763489465	172.18.0.1	8	0	1	\N		cmi4w3fxr000017t0dkk4833n	
-cmi4w4boz000116t0q46emk4a	1	Admin	1763489506	172.18.0.1	0	50	22	\N	My Templates	cmi4w4boy000016t0tkdpr41p	{"templategroup.uuid":["add","62e2e55eec8c400cbceed6c4f1a110d4"],"templategroup.name":["add","My Templates"],"templategroup.groupid":["add","22"]}
-cmi4w4bt3000216t04hjz6yg8	1	Admin	1763489506	172.18.0.1	0	30	10770	\N	My Website	cmi4w4boy000016t0tkdpr41p	{"template.uuid":["add","7d52b88907d747d889992c76fcb26b15"],"template.groups[676]":["add"],"template.groups[676].groupid":["add","22"],"template.groups[676].hostgroupid":["add","676"],"template.host":["add","My Website"],"template.name":["add","My Website"],"template.templateid":["add","10770"]}
-cmi4w4bxc000316t052koiar2	1	Admin	1763489506	172.18.0.1	0	15	69077	\N	Download speed for scenario "My Website".	cmi4w4boy000016t0tkdpr41p	{"item.hostid":["add","10770"],"item.name":["add","Download speed for scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.in[My Website,,bps]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.units":["add","Bps"],"item.itemid":["add","69077"]}
-cmi4w4bxc000416t0sfdbyl3q	1	Admin	1763489506	172.18.0.1	0	15	69078	\N	Failed step of scenario "My Website".	cmi4w4boy000016t0tkdpr41p	{"item.hostid":["add","10770"],"item.name":["add","Failed step of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.fail[My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.value_type":["add","3"],"item.itemid":["add","69078"]}
-cmi4w4bxc000516t0tkb5jgkq	1	Admin	1763489506	172.18.0.1	0	15	69079	\N	Last error message of scenario "My Website".	cmi4w4boy000016t0tkdpr41p	{"item.hostid":["add","10770"],"item.name":["add","Last error message of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.error[My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.value_type":["add","1"],"item.itemid":["add","69079"]}
-cmi4w4bz8000616t0329p43ri	1	Admin	1763489506	172.18.0.1	0	15	69080	\N	Response code for step "My Website" of scenario "My Website".	cmi4w4boy000016t0tkdpr41p	{"item.hostid":["add","10770"],"item.name":["add","Response code for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.rspcode[My Website,My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.value_type":["add","3"],"item.itemid":["add","69080"]}
-cmi4w4bz8000716t04ilkibzh	1	Admin	1763489506	172.18.0.1	0	15	69081	\N	Response time for step "My Website" of scenario "My Website".	cmi4w4boy000016t0tkdpr41p	{"item.hostid":["add","10770"],"item.name":["add","Response time for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.time[My Website,My Website,resp]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.units":["add","s"],"item.itemid":["add","69081"]}
-cmi4w4bz8000816t0kksjxq9n	1	Admin	1763489506	172.18.0.1	0	15	69082	\N	Download speed for step "My Website" of scenario "My Website".	cmi4w4boy000016t0tkdpr41p	{"item.hostid":["add","10770"],"item.name":["add","Download speed for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.in[My Website,My Website,bps]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.units":["add","Bps"],"item.itemid":["add","69082"]}
-cmi4w4c04000a16t0o4oufx6e	1	Admin	1763489506	172.18.0.1	0	22	1	\N	My Website	cmi4w4c04000916t0dt5jbp46	
-cmi4w4c33000b16t0cdgey5mo	1	Admin	1763489506	172.18.0.1	0	13	32408	\N	The website stopped working	cmi4w4c04000916t0dt5jbp46	
-cmi4w4pqc000216t0clsp507d	1	Admin	1763489524	172.18.0.1	0	4	10771	\N	RandomQuotesApp	cmi4w4pqc000116t0flivga9r	
-cmi4w4pqf000316t0q7q7s7pp	1	Admin	1763489524	172.18.0.1	1	14	19	\N	Applications	cmi4w4pnm000016t06wczqve8	{"hostgroup.hosts[677]":["add"],"hostgroup.hosts[677].hostgroupid":["add","677"],"hostgroup.hosts[677].hostid":["add","10771"]}
-cmi4w4pu1000416t0asaufdp3	1	Admin	1763489524	172.18.0.1	0	15	69083	\N	Download speed for scenario "My Website".	cmi4w4pnm000016t06wczqve8	{"item.hostid":["add","10771"],"item.name":["add","Download speed for scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.in[My Website,,bps]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69077"],"item.units":["add","Bps"],"item.itemid":["add","69083"]}
-cmi4w4pu1000516t07mx6xhsq	1	Admin	1763489524	172.18.0.1	0	15	69084	\N	Failed step of scenario "My Website".	cmi4w4pnm000016t06wczqve8	{"item.hostid":["add","10771"],"item.name":["add","Failed step of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.fail[My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69078"],"item.value_type":["add","3"],"item.itemid":["add","69084"]}
-cmi4w4pu1000616t0h8sonskc	1	Admin	1763489524	172.18.0.1	0	15	69085	\N	Last error message of scenario "My Website".	cmi4w4pnm000016t06wczqve8	{"item.hostid":["add","10771"],"item.name":["add","Last error message of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.error[My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69079"],"item.value_type":["add","1"],"item.itemid":["add","69085"]}
-cmi4w4pup000716t0qqmmx1yy	1	Admin	1763489524	172.18.0.1	0	15	69086	\N	Response code for step "My Website" of scenario "My Website".	cmi4w4pnm000016t06wczqve8	{"item.hostid":["add","10771"],"item.name":["add","Response code for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.rspcode[My Website,My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69080"],"item.value_type":["add","3"],"item.itemid":["add","69086"]}
-cmi4w4pup000816t0464gv9at	1	Admin	1763489524	172.18.0.1	0	15	69087	\N	Response time for step "My Website" of scenario "My Website".	cmi4w4pnm000016t06wczqve8	{"item.hostid":["add","10771"],"item.name":["add","Response time for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.time[My Website,My Website,resp]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69081"],"item.units":["add","s"],"item.itemid":["add","69087"]}
-cmi4w4pup000916t0sj0sblga	1	Admin	1763489524	172.18.0.1	0	15	69088	\N	Download speed for step "My Website" of scenario "My Website".	cmi4w4pnm000016t06wczqve8	{"item.hostid":["add","10771"],"item.name":["add","Download speed for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.in[My Website,My Website,bps]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69082"],"item.units":["add","Bps"],"item.itemid":["add","69088"]}
-cmi4w4q3m000a16t0olc90r5a	1	Admin	1763489525	172.18.0.1	0	15	69089	\N	Flask /health check	cmi4w4pnm000016t06wczqve8	{"item.name":["add","Flask \\/health check"],"item.type":["add","19"],"item.delay":["add","30s"],"item.trends":["add","0"],"item.url":["add","http:\\/\\/web:5000\\/health"],"item.value_type":["add","3"],"item.ssl_key_password":["add","******"],"item.key_":["add","flask.health"],"item.hostid":["add","10771"],"item.itemid":["add","69089"]}
-cmi4w4q51000b16t0pvb4j3tt	1	Admin	1763489525	172.18.0.1	0	13	32410	\N	The site doesn't return "200" for a long time	cmi4w4pqc000116t0flivga9r	
-cmi4w4q7r000c16t0sps3ifhx	1	Admin	1763489525	172.18.0.1	0	6	5215	\N	Download speed for Website	cmi4w4pqc000116t0flivga9r	
-cmi4w4q7r000d16t0k43dt7lr	1	Admin	1763489525	172.18.0.1	0	6	5216	\N	Response time for Website	cmi4w4pqc000116t0flivga9r	
-cmi4w6n3n000c13pmewh5bu8r	\N	System	1763489614		0	15	69100	\N	FS [/etc/hostname]: Space: Total	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69100],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Space: Total"],"item.key_":["add","vfs.fs.dependent.size[/etc/hostname,total]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Total space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132250]":["add"],"item.preprocessing[132250].step":["add",1],"item.preprocessing[132250].type":["add",12],"item.preprocessing[132250].params":["add","$.bytes.total"],"item.tag[81403]":["add"],"item.tag[81403].tag":["add","component"],"item.tag[81403].value":["add","storage"],"item.tag[81404]":["add"],"item.tag[81404].tag":["add","filesystem"],"item.tag[81404].value":["add","/etc/hostname"],"item.tag[81405]":["add"],"item.tag[81405].tag":["add","fstype"],"item.tag[81405].value":["add","ext4"]}
-cmi4w6n55001213pmdffegvnn	\N	System	1763489614		0	6	5217	\N	FS [ext4(/etc/resolv.conf)]: Space usage graph, in % (relative to max available)	cmi4w6n5p001813pmhqttexzs	{"graph.graphid":["add",5217],"graph":["add"],"graph.name":["add","FS [ext4(/etc/resolv.conf)]: Space usage graph, in % (relative to max available)"],"graph.width":["add",600],"graph.height":["add",340],"graph.ymin_type":["add",1],"graph.ymax_type":["add",1],"graph.flags":["add",4],"graph.gitems[322157]":["add"],"graph.gitems[322157].drawtype":["add",1],"graph.gitems[322157].color":["add","F63100"],"graph.gitems[322157].calc_fnc":["add",7],"graph.gitems[322157].itemid":["add",69094]}
-cmi4w6n5g001613pm24mb8wef	\N	System	1763489614		0	6	5221	\N	FS [ext4(/etc/hostname)]: Space utilization chart (relative to total)	cmi4w6n5p001813pmhqttexzs	{"graph.graphid":["add",5221],"graph":["add"],"graph.name":["add","FS [ext4(/etc/hostname)]: Space utilization chart (relative to total)"],"graph.width":["add",600],"graph.height":["add",340],"graph.graphtype":["add",2],"graph.show_3d":["add",1],"graph.flags":["add",4],"graph.gitems[322163]":["add"],"graph.gitems[322163].color":["add","787878"],"graph.gitems[322163].calc_fnc":["add",9],"graph.gitems[322163].type":["add",2],"graph.gitems[322163].itemid":["add",69100],"graph.gitems[322164]":["add"],"graph.gitems[322164].sortorder":["add",1],"graph.gitems[322164].color":["add","F63100"],"graph.gitems[322164].calc_fnc":["add",9],"graph.gitems[322164].itemid":["add",69099],"graph.gitems[322165]":["add"],"graph.gitems[322165].sortorder":["add",2],"graph.gitems[322165].color":["add","199C09"],"graph.gitems[322165].calc_fnc":["add",9],"graph.gitems[322165].itemid":["add",69102]}
-cmi4w6n4q000u13pmj1ye1xwq	\N	System	1763489614		0	13	32418	\N	Linux: FS [/etc/hostname]: Space is critically low	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32418],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hostname]: Space is critically low (used > {$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hostname\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/hostname,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hostname\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.manual_close":["add",1],"trigger.expression":["add","{48212}>{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hostname\\"}"],"trigger.tags[20023]":["add"],"trigger.tags[20023].tag":["add","scope"],"trigger.tags[20023].value":["add","availability"],"trigger.tags[20024]":["add"],"trigger.tags[20024].tag":["add","scope"],"trigger.tags[20024].value":["add","capacity"]}
-cmi4w6n4q001013pmov3dgbo2	\N	System	1763489614		0	13	32424	\N	Linux: FS [/etc/hostname]: Filesystem has become read-only	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32424],"trigger":["add"],"trigger.comments":["add","The filesystem has become read-only, possibly due to an I/O error. Available only for Zabbix agents 6.4 and higher."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.recovery_mode":["add",1],"trigger.manual_close":["add",1],"trigger.expression":["add","{48219}=0 and {48220}=1"],"trigger.recovery_expression":["add","{48220}=0"],"trigger.tags[20035]":["add"],"trigger.tags[20035].tag":["add","scope"],"trigger.tags[20035].value":["add","availability"],"trigger.tags[20036]":["add"],"trigger.tags[20036].tag":["add","scope"],"trigger.tags[20036].value":["add","performance"]}
-cmi4w6n3n000g13pmt8n06f3w	\N	System	1763489614		0	15	69104	\N	FS [/etc/hosts]: Get data	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69104],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Get data"],"item.key_":["add","vfs.fs.dependent[/etc/hosts,data]"],"item.type":["add",18],"item.value_type":["add",4],"item.history":["add","1h"],"item.trends":["add","0"],"item.description":["add","Intermediate data of `/etc/hosts` filesystem."],"item.flags":["add",4],"item.master_itemid":["add",44437],"item.preprocessing[132254]":["add"],"item.preprocessing[132254].step":["add",1],"item.preprocessing[132254].type":["add",12],"item.preprocessing[132254].params":["add","$.[?(@.fsname=='/etc/hosts')].first()"],"item.tag[81415]":["add"],"item.tag[81415].tag":["add","component"],"item.tag[81415].value":["add","raw"],"item.tag[81416]":["add"],"item.tag[81416].tag":["add","component"],"item.tag[81416].value":["add","storage"],"item.tag[81417]":["add"],"item.tag[81417].tag":["add","filesystem"],"item.tag[81417].value":["add","/etc/hosts"],"item.tag[81418]":["add"],"item.tag[81418].tag":["add","fstype"],"item.tag[81418].value":["add","ext4"]}
-cmi4w6n3n000813pm0ret3f89	\N	System	1763489614		0	15	69096	\N	FS [/etc/resolv.conf]: Inodes: Free, in %	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69096],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Inodes: Free, in %"],"item.key_":["add","vfs.fs.dependent.inode[/etc/resolv.conf,pfree]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Free metadata space expressed in %."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132245]":["add"],"item.preprocessing[132245].step":["add",1],"item.preprocessing[132245].type":["add",12],"item.preprocessing[132245].params":["add","$.inodes.pfree"],"item.tag[81390]":["add"],"item.tag[81390].tag":["add","component"],"item.tag[81390].value":["add","storage"],"item.tag[81391]":["add"],"item.tag[81391].tag":["add","filesystem"],"item.tag[81391].value":["add","/etc/resolv.conf"],"item.tag[81392]":["add"],"item.tag[81392].tag":["add","fstype"],"item.tag[81392].value":["add","ext4"]}
-cmi4w6n3n000413pmmxx12sj1	\N	System	1763489614		0	15	69092	\N	FS [/etc/resolv.conf]: Space: Used	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69092],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Space: Used"],"item.key_":["add","vfs.fs.dependent.size[/etc/resolv.conf,used]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Used storage expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132241]":["add"],"item.preprocessing[132241].step":["add",1],"item.preprocessing[132241].type":["add",12],"item.preprocessing[132241].params":["add","$.bytes.used"],"item.tag[81378]":["add"],"item.tag[81378].tag":["add","component"],"item.tag[81378].value":["add","storage"],"item.tag[81379]":["add"],"item.tag[81379].tag":["add","filesystem"],"item.tag[81379].value":["add","/etc/resolv.conf"],"item.tag[81380]":["add"],"item.tag[81380].tag":["add","fstype"],"item.tag[81380].value":["add","ext4"]}
-cmi4w6n3n000h13pmt6c515w5	\N	System	1763489614		0	15	69105	\N	FS [/etc/hosts]: Option: Read-only	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69105],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Option: Read-only"],"item.key_":["add","vfs.fs.dependent[/etc/hosts,readonly]"],"item.type":["add",18],"item.value_type":["add",3],"item.description":["add","The filesystem is mounted as read-only. It is available only for Zabbix agents 6.4 and higher."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132255]":["add"],"item.preprocessing[132255].step":["add",1],"item.preprocessing[132255].type":["add",12],"item.preprocessing[132255].params":["add","$.options"],"item.preprocessing[132255].error_handler":["add",1],"item.preprocessing[132256]":["add"],"item.preprocessing[132256].step":["add",2],"item.preprocessing[132256].type":["add",5],"item.preprocessing[132256].params":["add","(?:^|,)ro\\\\b\\n1"],"item.preprocessing[132256].error_handler":["add",2],"item.preprocessing[132256].error_handler_params":["add","0"],"item.tag[81419]":["add"],"item.tag[81419].tag":["add","component"],"item.tag[81419].value":["add","storage"],"item.tag[81420]":["add"],"item.tag[81420].tag":["add","filesystem"],"item.tag[81420].value":["add","/etc/hosts"],"item.tag[81421]":["add"],"item.tag[81421].tag":["add","fstype"],"item.tag[81421].value":["add","ext4"]}
-cmi4w6n4q000t13pmbbs0kcne	\N	System	1763489614		0	13	32417	\N	Linux: FS [/etc/resolv.conf]: Space is critically low	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32417],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/resolv.conf]: Space is critically low (used > {$VFS.FS.PUSED.MAX.CRIT:\\"/etc/resolv.conf\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/resolv.conf,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/resolv.conf\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.manual_close":["add",1],"trigger.expression":["add","{48211}>{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/resolv.conf\\"}"],"trigger.tags[20021]":["add"],"trigger.tags[20021].tag":["add","scope"],"trigger.tags[20021].value":["add","availability"],"trigger.tags[20022]":["add"],"trigger.tags[20022].tag":["add","scope"],"trigger.tags[20022].value":["add","capacity"]}
-cmi4w6n3n000213pm90t863t6	\N	System	1763489614		0	15	69090	\N	FS [/etc/resolv.conf]: Get data	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69090],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Get data"],"item.key_":["add","vfs.fs.dependent[/etc/resolv.conf,data]"],"item.type":["add",18],"item.value_type":["add",4],"item.history":["add","1h"],"item.trends":["add","0"],"item.description":["add","Intermediate data of `/etc/resolv.conf` filesystem."],"item.flags":["add",4],"item.master_itemid":["add",44437],"item.preprocessing[132238]":["add"],"item.preprocessing[132238].step":["add",1],"item.preprocessing[132238].type":["add",12],"item.preprocessing[132238].params":["add","$.[?(@.fsname=='/etc/resolv.conf')].first()"],"item.tag[81371]":["add"],"item.tag[81371].tag":["add","component"],"item.tag[81371].value":["add","raw"],"item.tag[81372]":["add"],"item.tag[81372].tag":["add","component"],"item.tag[81372].value":["add","storage"],"item.tag[81373]":["add"],"item.tag[81373].tag":["add","filesystem"],"item.tag[81373].value":["add","/etc/resolv.conf"],"item.tag[81374]":["add"],"item.tag[81374].tag":["add","fstype"],"item.tag[81374].value":["add","ext4"]}
-cmi4w6n5g001513pm4ley7cyi	\N	System	1763489614		0	6	5220	\N	FS [ext4(/etc/resolv.conf)]: Space utilization chart (relative to total)	cmi4w6n5p001813pmhqttexzs	{"graph.graphid":["add",5220],"graph":["add"],"graph.name":["add","FS [ext4(/etc/resolv.conf)]: Space utilization chart (relative to total)"],"graph.width":["add",600],"graph.height":["add",340],"graph.graphtype":["add",2],"graph.show_3d":["add",1],"graph.flags":["add",4],"graph.gitems[322160]":["add"],"graph.gitems[322160].color":["add","787878"],"graph.gitems[322160].calc_fnc":["add",9],"graph.gitems[322160].type":["add",2],"graph.gitems[322160].itemid":["add",69093],"graph.gitems[322161]":["add"],"graph.gitems[322161].sortorder":["add",1],"graph.gitems[322161].color":["add","F63100"],"graph.gitems[322161].calc_fnc":["add",9],"graph.gitems[322161].itemid":["add",69092],"graph.gitems[322162]":["add"],"graph.gitems[322162].sortorder":["add",2],"graph.gitems[322162].color":["add","199C09"],"graph.gitems[322162].calc_fnc":["add",9],"graph.gitems[322162].itemid":["add",69095]}
-cmi4w6n55001413pmd8k9nvil	\N	System	1763489614		0	6	5219	\N	FS [ext4(/etc/hosts)]: Space usage graph, in % (relative to max available)	cmi4w6n5p001813pmhqttexzs	{"graph.graphid":["add",5219],"graph":["add"],"graph.name":["add","FS [ext4(/etc/hosts)]: Space usage graph, in % (relative to max available)"],"graph.width":["add",600],"graph.height":["add",340],"graph.ymin_type":["add",1],"graph.ymax_type":["add",1],"graph.flags":["add",4],"graph.gitems[322159]":["add"],"graph.gitems[322159].drawtype":["add",1],"graph.gitems[322159].color":["add","F63100"],"graph.gitems[322159].calc_fnc":["add",7],"graph.gitems[322159].itemid":["add",69108]}
-cmi4w6n3n000f13pmugpog4q3	\N	System	1763489614		0	15	69103	\N	FS [/etc/hostname]: Inodes: Free, in %	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69103],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Inodes: Free, in %"],"item.key_":["add","vfs.fs.dependent.inode[/etc/hostname,pfree]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Free metadata space expressed in %."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132253]":["add"],"item.preprocessing[132253].step":["add",1],"item.preprocessing[132253].type":["add",12],"item.preprocessing[132253].params":["add","$.inodes.pfree"],"item.tag[81412]":["add"],"item.tag[81412].tag":["add","component"],"item.tag[81412].value":["add","storage"],"item.tag[81413]":["add"],"item.tag[81413].tag":["add","filesystem"],"item.tag[81413].value":["add","/etc/hostname"],"item.tag[81414]":["add"],"item.tag[81414].tag":["add","fstype"],"item.tag[81414].value":["add","ext4"]}
-cmi4w6n4q000y13pmkrkkmg8d	\N	System	1763489614		0	13	32422	\N	Linux: FS [/etc/hosts]: Space is low	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32422],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hosts]: Space is low (used > {$VFS.FS.PUSED.MAX.WARN:\\"/etc/hosts\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/hosts,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.WARN:\\"/etc/hosts\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.manual_close":["add",1],"trigger.expression":["add","{48216}>{$VFS.FS.PUSED.MAX.WARN:\\"/etc/hosts\\"}"],"trigger.dependencies[53275]":["add"],"trigger.dependencies[53275].dependsOnTriggerid":["add",32419],"trigger.tags[20031]":["add"],"trigger.tags[20031].tag":["add","scope"],"trigger.tags[20031].value":["add","availability"],"trigger.tags[20032]":["add"],"trigger.tags[20032].tag":["add","scope"],"trigger.tags[20032].value":["add","capacity"]}
-cmi4w6n4q000q13pm6hyu3xso	\N	System	1763489614		0	13	32414	\N	Linux: FS [/etc/resolv.conf]: Running out of free inodes	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32414],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/resolv.conf]: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/resolv.conf\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.expression":["add","{48208}<{$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/resolv.conf\\"}"],"trigger.dependencies[53270]":["add"],"trigger.dependencies[53270].dependsOnTriggerid":["add",32411],"trigger.tags[20015]":["add"],"trigger.tags[20015].tag":["add","scope"],"trigger.tags[20015].value":["add","capacity"],"trigger.tags[20016]":["add"],"trigger.tags[20016].tag":["add","scope"],"trigger.tags[20016].value":["add","performance"]}
-cmi4w6n3n000513pm5ad7qfay	\N	System	1763489614		0	15	69093	\N	FS [/etc/resolv.conf]: Space: Total	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69093],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Space: Total"],"item.key_":["add","vfs.fs.dependent.size[/etc/resolv.conf,total]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Total space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132242]":["add"],"item.preprocessing[132242].step":["add",1],"item.preprocessing[132242].type":["add",12],"item.preprocessing[132242].params":["add","$.bytes.total"],"item.tag[81381]":["add"],"item.tag[81381].tag":["add","component"],"item.tag[81381].value":["add","storage"],"item.tag[81382]":["add"],"item.tag[81382].tag":["add","filesystem"],"item.tag[81382].value":["add","/etc/resolv.conf"],"item.tag[81383]":["add"],"item.tag[81383].tag":["add","fstype"],"item.tag[81383].value":["add","ext4"]}
-cmi4w6n3n000l13pm8oriuj6j	\N	System	1763489614		0	15	69109	\N	FS [/etc/hosts]: Space: Available	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69109],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Space: Available"],"item.key_":["add","vfs.fs.dependent.size[/etc/hosts,free]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Available storage space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132260]":["add"],"item.preprocessing[132260].step":["add",1],"item.preprocessing[132260].type":["add",12],"item.preprocessing[132260].params":["add","$.bytes.free"],"item.tag[81431]":["add"],"item.tag[81431].tag":["add","component"],"item.tag[81431].value":["add","storage"],"item.tag[81432]":["add"],"item.tag[81432].tag":["add","filesystem"],"item.tag[81432].value":["add","/etc/hosts"],"item.tag[81433]":["add"],"item.tag[81433].tag":["add","fstype"],"item.tag[81433].value":["add","ext4"]}
-cmi4w6n4q000s13pmjxfxxy73	\N	System	1763489614		0	13	32416	\N	Linux: FS [/etc/hosts]: Running out of free inodes	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32416],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hosts]: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/hosts\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.expression":["add","{48210}<{$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/hosts\\"}"],"trigger.dependencies[53272]":["add"],"trigger.dependencies[53272].dependsOnTriggerid":["add",32413],"trigger.tags[20019]":["add"],"trigger.tags[20019].tag":["add","scope"],"trigger.tags[20019].value":["add","capacity"],"trigger.tags[20020]":["add"],"trigger.tags[20020].tag":["add","scope"],"trigger.tags[20020].value":["add","performance"]}
-cmi4w6n4q000r13pm3er19b1u	\N	System	1763489614		0	13	32415	\N	Linux: FS [/etc/hostname]: Running out of free inodes	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32415],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hostname]: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/hostname\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.expression":["add","{48209}<{$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/hostname\\"}"],"trigger.dependencies[53271]":["add"],"trigger.dependencies[53271].dependsOnTriggerid":["add",32412],"trigger.tags[20017]":["add"],"trigger.tags[20017].tag":["add","scope"],"trigger.tags[20017].value":["add","capacity"],"trigger.tags[20018]":["add"],"trigger.tags[20018].tag":["add","scope"],"trigger.tags[20018].value":["add","performance"]}
-cmi4w6n4q000o13pmf8a9ofq4	\N	System	1763489614		0	13	32412	\N	Linux: FS [/etc/hostname]: Running out of free inodes	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32412],"trigger":["add"],"trigger.event_name":["add","Linux: /etc/hostname: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/hostname\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.expression":["add","{48206}<{$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/hostname\\"}"],"trigger.tags[20011]":["add"],"trigger.tags[20011].tag":["add","scope"],"trigger.tags[20011].value":["add","capacity"],"trigger.tags[20012]":["add"],"trigger.tags[20012].tag":["add","scope"],"trigger.tags[20012].value":["add","performance"]}
-cmi4w6n3n000613pm58w2qp8s	\N	System	1763489614		0	15	69094	\N	FS [/etc/resolv.conf]: Space: Used, in %	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69094],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Space: Used, in %"],"item.key_":["add","vfs.fs.dependent.size[/etc/resolv.conf,pused]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Calculated as the percentage of currently used space compared to the maximum available space."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132243]":["add"],"item.preprocessing[132243].step":["add",1],"item.preprocessing[132243].type":["add",12],"item.preprocessing[132243].params":["add","$.bytes.pused"],"item.tag[81384]":["add"],"item.tag[81384].tag":["add","component"],"item.tag[81384].value":["add","storage"],"item.tag[81385]":["add"],"item.tag[81385].tag":["add","filesystem"],"item.tag[81385].value":["add","/etc/resolv.conf"],"item.tag[81386]":["add"],"item.tag[81386].tag":["add","fstype"],"item.tag[81386].value":["add","ext4"]}
-cmi4w6n3n000b13pmlv82he8d	\N	System	1763489614		0	15	69099	\N	FS [/etc/hostname]: Space: Used	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69099],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Space: Used"],"item.key_":["add","vfs.fs.dependent.size[/etc/hostname,used]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Used storage expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132249]":["add"],"item.preprocessing[132249].step":["add",1],"item.preprocessing[132249].type":["add",12],"item.preprocessing[132249].params":["add","$.bytes.used"],"item.tag[81400]":["add"],"item.tag[81400].tag":["add","component"],"item.tag[81400].value":["add","storage"],"item.tag[81401]":["add"],"item.tag[81401].tag":["add","filesystem"],"item.tag[81401].value":["add","/etc/hostname"],"item.tag[81402]":["add"],"item.tag[81402].tag":["add","fstype"],"item.tag[81402].value":["add","ext4"]}
-cmi4w6n4q000v13pmhya7i7h7	\N	System	1763489614		0	13	32419	\N	Linux: FS [/etc/hosts]: Space is critically low	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32419],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hosts]: Space is critically low (used > {$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hosts\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/hosts,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hosts\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.manual_close":["add",1],"trigger.expression":["add","{48213}>{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hosts\\"}"],"trigger.tags[20025]":["add"],"trigger.tags[20025].tag":["add","scope"],"trigger.tags[20025].value":["add","availability"],"trigger.tags[20026]":["add"],"trigger.tags[20026].tag":["add","scope"],"trigger.tags[20026].value":["add","capacity"]}
-cmi4w6n4q000p13pm2r874k0l	\N	System	1763489614		0	13	32413	\N	Linux: FS [/etc/hosts]: Running out of free inodes	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32413],"trigger":["add"],"trigger.event_name":["add","Linux: /etc/hosts: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/hosts\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.expression":["add","{48207}<{$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/hosts\\"}"],"trigger.tags[20013]":["add"],"trigger.tags[20013].tag":["add","scope"],"trigger.tags[20013].value":["add","capacity"],"trigger.tags[20014]":["add"],"trigger.tags[20014].tag":["add","scope"],"trigger.tags[20014].value":["add","performance"]}
-cmi4w6n3n000a13pmvam04w6l	\N	System	1763489614		0	15	69098	\N	FS [/etc/hostname]: Option: Read-only	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69098],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Option: Read-only"],"item.key_":["add","vfs.fs.dependent[/etc/hostname,readonly]"],"item.type":["add",18],"item.value_type":["add",3],"item.description":["add","The filesystem is mounted as read-only. It is available only for Zabbix agents 6.4 and higher."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132247]":["add"],"item.preprocessing[132247].step":["add",1],"item.preprocessing[132247].type":["add",12],"item.preprocessing[132247].params":["add","$.options"],"item.preprocessing[132247].error_handler":["add",1],"item.preprocessing[132248]":["add"],"item.preprocessing[132248].step":["add",2],"item.preprocessing[132248].type":["add",5],"item.preprocessing[132248].params":["add","(?:^|,)ro\\\\b\\n1"],"item.preprocessing[132248].error_handler":["add",2],"item.preprocessing[132248].error_handler_params":["add","0"],"item.tag[81397]":["add"],"item.tag[81397].tag":["add","component"],"item.tag[81397].value":["add","storage"],"item.tag[81398]":["add"],"item.tag[81398].tag":["add","filesystem"],"item.tag[81398].value":["add","/etc/hostname"],"item.tag[81399]":["add"],"item.tag[81399].tag":["add","fstype"],"item.tag[81399].value":["add","ext4"]}
-cmi4w6n3n000i13pm40kr8qc8	\N	System	1763489614		0	15	69106	\N	FS [/etc/hosts]: Space: Used	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69106],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Space: Used"],"item.key_":["add","vfs.fs.dependent.size[/etc/hosts,used]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Used storage expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132257]":["add"],"item.preprocessing[132257].step":["add",1],"item.preprocessing[132257].type":["add",12],"item.preprocessing[132257].params":["add","$.bytes.used"],"item.tag[81422]":["add"],"item.tag[81422].tag":["add","component"],"item.tag[81422].value":["add","storage"],"item.tag[81423]":["add"],"item.tag[81423].tag":["add","filesystem"],"item.tag[81423].value":["add","/etc/hosts"],"item.tag[81424]":["add"],"item.tag[81424].tag":["add","fstype"],"item.tag[81424].value":["add","ext4"]}
-cmi4w6n4q000w13pmtimpy5y1	\N	System	1763489614		0	13	32420	\N	Linux: FS [/etc/resolv.conf]: Space is low	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32420],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/resolv.conf]: Space is low (used > {$VFS.FS.PUSED.MAX.WARN:\\"/etc/resolv.conf\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/resolv.conf,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.WARN:\\"/etc/resolv.conf\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.manual_close":["add",1],"trigger.expression":["add","{48214}>{$VFS.FS.PUSED.MAX.WARN:\\"/etc/resolv.conf\\"}"],"trigger.dependencies[53273]":["add"],"trigger.dependencies[53273].dependsOnTriggerid":["add",32417],"trigger.tags[20027]":["add"],"trigger.tags[20027].tag":["add","scope"],"trigger.tags[20027].value":["add","availability"],"trigger.tags[20028]":["add"],"trigger.tags[20028].tag":["add","scope"],"trigger.tags[20028].value":["add","capacity"]}
-cmi4w6n5g001713pmqbdd8hkr	\N	System	1763489614		0	6	5222	\N	FS [ext4(/etc/hosts)]: Space utilization chart (relative to total)	cmi4w6n5p001813pmhqttexzs	{"graph.graphid":["add",5222],"graph":["add"],"graph.name":["add","FS [ext4(/etc/hosts)]: Space utilization chart (relative to total)"],"graph.width":["add",600],"graph.height":["add",340],"graph.graphtype":["add",2],"graph.show_3d":["add",1],"graph.flags":["add",4],"graph.gitems[322166]":["add"],"graph.gitems[322166].color":["add","787878"],"graph.gitems[322166].calc_fnc":["add",9],"graph.gitems[322166].type":["add",2],"graph.gitems[322166].itemid":["add",69107],"graph.gitems[322167]":["add"],"graph.gitems[322167].sortorder":["add",1],"graph.gitems[322167].color":["add","F63100"],"graph.gitems[322167].calc_fnc":["add",9],"graph.gitems[322167].itemid":["add",69106],"graph.gitems[322168]":["add"],"graph.gitems[322168].sortorder":["add",2],"graph.gitems[322168].color":["add","199C09"],"graph.gitems[322168].calc_fnc":["add",9],"graph.gitems[322168].itemid":["add",69109]}
-cmi4w6n3n000313pmj1al5z16	\N	System	1763489614		0	15	69091	\N	FS [/etc/resolv.conf]: Option: Read-only	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69091],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Option: Read-only"],"item.key_":["add","vfs.fs.dependent[/etc/resolv.conf,readonly]"],"item.type":["add",18],"item.value_type":["add",3],"item.description":["add","The filesystem is mounted as read-only. It is available only for Zabbix agents 6.4 and higher."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132239]":["add"],"item.preprocessing[132239].step":["add",1],"item.preprocessing[132239].type":["add",12],"item.preprocessing[132239].params":["add","$.options"],"item.preprocessing[132239].error_handler":["add",1],"item.preprocessing[132240]":["add"],"item.preprocessing[132240].step":["add",2],"item.preprocessing[132240].type":["add",5],"item.preprocessing[132240].params":["add","(?:^|,)ro\\\\b\\n1"],"item.preprocessing[132240].error_handler":["add",2],"item.preprocessing[132240].error_handler_params":["add","0"],"item.tag[81375]":["add"],"item.tag[81375].tag":["add","component"],"item.tag[81375].value":["add","storage"],"item.tag[81376]":["add"],"item.tag[81376].tag":["add","filesystem"],"item.tag[81376].value":["add","/etc/resolv.conf"],"item.tag[81377]":["add"],"item.tag[81377].tag":["add","fstype"],"item.tag[81377].value":["add","ext4"]}
-cmi4w6n3n000713pmoddnyl39	\N	System	1763489614		0	15	69095	\N	FS [/etc/resolv.conf]: Space: Available	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69095],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Space: Available"],"item.key_":["add","vfs.fs.dependent.size[/etc/resolv.conf,free]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Available storage space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132244]":["add"],"item.preprocessing[132244].step":["add",1],"item.preprocessing[132244].type":["add",12],"item.preprocessing[132244].params":["add","$.bytes.free"],"item.tag[81387]":["add"],"item.tag[81387].tag":["add","component"],"item.tag[81387].value":["add","storage"],"item.tag[81388]":["add"],"item.tag[81388].tag":["add","filesystem"],"item.tag[81388].value":["add","/etc/resolv.conf"],"item.tag[81389]":["add"],"item.tag[81389].tag":["add","fstype"],"item.tag[81389].value":["add","ext4"]}
-cmi4w6n55001313pmr6kqwtmj	\N	System	1763489614		0	6	5218	\N	FS [ext4(/etc/hostname)]: Space usage graph, in % (relative to max available)	cmi4w6n5p001813pmhqttexzs	{"graph.graphid":["add",5218],"graph":["add"],"graph.name":["add","FS [ext4(/etc/hostname)]: Space usage graph, in % (relative to max available)"],"graph.width":["add",600],"graph.height":["add",340],"graph.ymin_type":["add",1],"graph.ymax_type":["add",1],"graph.flags":["add",4],"graph.gitems[322158]":["add"],"graph.gitems[322158].drawtype":["add",1],"graph.gitems[322158].color":["add","F63100"],"graph.gitems[322158].calc_fnc":["add",7],"graph.gitems[322158].itemid":["add",69101]}
-cmi4w6n3n000m13pmpwhdbbxg	\N	System	1763489614		0	15	69110	\N	FS [/etc/hosts]: Inodes: Free, in %	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69110],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Inodes: Free, in %"],"item.key_":["add","vfs.fs.dependent.inode[/etc/hosts,pfree]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Free metadata space expressed in %."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132261]":["add"],"item.preprocessing[132261].step":["add",1],"item.preprocessing[132261].type":["add",12],"item.preprocessing[132261].params":["add","$.inodes.pfree"],"item.tag[81434]":["add"],"item.tag[81434].tag":["add","component"],"item.tag[81434].value":["add","storage"],"item.tag[81435]":["add"],"item.tag[81435].tag":["add","filesystem"],"item.tag[81435].value":["add","/etc/hosts"],"item.tag[81436]":["add"],"item.tag[81436].tag":["add","fstype"],"item.tag[81436].value":["add","ext4"]}
-cmi4w6n3n000d13pmxtn36wmr	\N	System	1763489614		0	15	69101	\N	FS [/etc/hostname]: Space: Used, in %	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69101],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Space: Used, in %"],"item.key_":["add","vfs.fs.dependent.size[/etc/hostname,pused]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Calculated as the percentage of currently used space compared to the maximum available space."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132251]":["add"],"item.preprocessing[132251].step":["add",1],"item.preprocessing[132251].type":["add",12],"item.preprocessing[132251].params":["add","$.bytes.pused"],"item.tag[81406]":["add"],"item.tag[81406].tag":["add","component"],"item.tag[81406].value":["add","storage"],"item.tag[81407]":["add"],"item.tag[81407].tag":["add","filesystem"],"item.tag[81407].value":["add","/etc/hostname"],"item.tag[81408]":["add"],"item.tag[81408].tag":["add","fstype"],"item.tag[81408].value":["add","ext4"]}
-cmi4w6n4q001113pm1keynv02	\N	System	1763489614		0	13	32425	\N	Linux: FS [/etc/hosts]: Filesystem has become read-only	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32425],"trigger":["add"],"trigger.comments":["add","The filesystem has become read-only, possibly due to an I/O error. Available only for Zabbix agents 6.4 and higher."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.recovery_mode":["add",1],"trigger.manual_close":["add",1],"trigger.expression":["add","{48221}=0 and {48222}=1"],"trigger.recovery_expression":["add","{48222}=0"],"trigger.tags[20037]":["add"],"trigger.tags[20037].tag":["add","scope"],"trigger.tags[20037].value":["add","availability"],"trigger.tags[20038]":["add"],"trigger.tags[20038].tag":["add","scope"],"trigger.tags[20038].value":["add","performance"]}
-cmi4w6n3n000j13pm029j3t55	\N	System	1763489614		0	15	69107	\N	FS [/etc/hosts]: Space: Total	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69107],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Space: Total"],"item.key_":["add","vfs.fs.dependent.size[/etc/hosts,total]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Total space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132258]":["add"],"item.preprocessing[132258].step":["add",1],"item.preprocessing[132258].type":["add",12],"item.preprocessing[132258].params":["add","$.bytes.total"],"item.tag[81425]":["add"],"item.tag[81425].tag":["add","component"],"item.tag[81425].value":["add","storage"],"item.tag[81426]":["add"],"item.tag[81426].tag":["add","filesystem"],"item.tag[81426].value":["add","/etc/hosts"],"item.tag[81427]":["add"],"item.tag[81427].tag":["add","fstype"],"item.tag[81427].value":["add","ext4"]}
-cmi4w6n4q000z13pm9vl6g1t4	\N	System	1763489614		0	13	32423	\N	Linux: FS [/etc/resolv.conf]: Filesystem has become read-only	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32423],"trigger":["add"],"trigger.comments":["add","The filesystem has become read-only, possibly due to an I/O error. Available only for Zabbix agents 6.4 and higher."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.recovery_mode":["add",1],"trigger.manual_close":["add",1],"trigger.expression":["add","{48217}=0 and {48218}=1"],"trigger.recovery_expression":["add","{48218}=0"],"trigger.tags[20033]":["add"],"trigger.tags[20033].tag":["add","scope"],"trigger.tags[20033].value":["add","availability"],"trigger.tags[20034]":["add"],"trigger.tags[20034].tag":["add","scope"],"trigger.tags[20034].value":["add","performance"]}
-cmi4w6n4q000n13pmy03evh9l	\N	System	1763489614		0	13	32411	\N	Linux: FS [/etc/resolv.conf]: Running out of free inodes	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32411],"trigger":["add"],"trigger.event_name":["add","Linux: /etc/resolv.conf: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/resolv.conf\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.expression":["add","{48205}<{$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/resolv.conf\\"}"],"trigger.tags[20009]":["add"],"trigger.tags[20009].tag":["add","scope"],"trigger.tags[20009].value":["add","capacity"],"trigger.tags[20010]":["add"],"trigger.tags[20010].tag":["add","scope"],"trigger.tags[20010].value":["add","performance"]}
-cmi4w6n4q000x13pm7ka50052	\N	System	1763489614		0	13	32421	\N	Linux: FS [/etc/hostname]: Space is low	cmi4w6n5p001813pmhqttexzs	{"trigger.triggerid":["add",32421],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hostname]: Space is low (used > {$VFS.FS.PUSED.MAX.WARN:\\"/etc/hostname\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/hostname,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.WARN:\\"/etc/hostname\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.manual_close":["add",1],"trigger.expression":["add","{48215}>{$VFS.FS.PUSED.MAX.WARN:\\"/etc/hostname\\"}"],"trigger.dependencies[53274]":["add"],"trigger.dependencies[53274].dependsOnTriggerid":["add",32418],"trigger.tags[20029]":["add"],"trigger.tags[20029].tag":["add","scope"],"trigger.tags[20029].value":["add","availability"],"trigger.tags[20030]":["add"],"trigger.tags[20030].tag":["add","scope"],"trigger.tags[20030].value":["add","capacity"]}
-cmi4w6n3n000k13pmacw8ghs7	\N	System	1763489614		0	15	69108	\N	FS [/etc/hosts]: Space: Used, in %	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69108],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Space: Used, in %"],"item.key_":["add","vfs.fs.dependent.size[/etc/hosts,pused]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Calculated as the percentage of currently used space compared to the maximum available space."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132259]":["add"],"item.preprocessing[132259].step":["add",1],"item.preprocessing[132259].type":["add",12],"item.preprocessing[132259].params":["add","$.bytes.pused"],"item.tag[81428]":["add"],"item.tag[81428].tag":["add","component"],"item.tag[81428].value":["add","storage"],"item.tag[81429]":["add"],"item.tag[81429].tag":["add","filesystem"],"item.tag[81429].value":["add","/etc/hosts"],"item.tag[81430]":["add"],"item.tag[81430].tag":["add","fstype"],"item.tag[81430].value":["add","ext4"]}
-cmi4w6n3n000913pmnzvutsk2	\N	System	1763489614		0	15	69097	\N	FS [/etc/hostname]: Get data	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69097],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Get data"],"item.key_":["add","vfs.fs.dependent[/etc/hostname,data]"],"item.type":["add",18],"item.value_type":["add",4],"item.history":["add","1h"],"item.trends":["add","0"],"item.description":["add","Intermediate data of `/etc/hostname` filesystem."],"item.flags":["add",4],"item.master_itemid":["add",44437],"item.preprocessing[132246]":["add"],"item.preprocessing[132246].step":["add",1],"item.preprocessing[132246].type":["add",12],"item.preprocessing[132246].params":["add","$.[?(@.fsname=='/etc/hostname')].first()"],"item.tag[81393]":["add"],"item.tag[81393].tag":["add","component"],"item.tag[81393].value":["add","raw"],"item.tag[81394]":["add"],"item.tag[81394].tag":["add","component"],"item.tag[81394].value":["add","storage"],"item.tag[81395]":["add"],"item.tag[81395].tag":["add","filesystem"],"item.tag[81395].value":["add","/etc/hostname"],"item.tag[81396]":["add"],"item.tag[81396].tag":["add","fstype"],"item.tag[81396].value":["add","ext4"]}
-cmi4w6n3n000e13pmy89g2dx8	\N	System	1763489614		0	15	69102	\N	FS [/etc/hostname]: Space: Available	cmi4w6n5p001813pmhqttexzs	{"item.itemid":["add",69102],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Space: Available"],"item.key_":["add","vfs.fs.dependent.size[/etc/hostname,free]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Available storage space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132252]":["add"],"item.preprocessing[132252].step":["add",1],"item.preprocessing[132252].type":["add",12],"item.preprocessing[132252].params":["add","$.bytes.free"],"item.tag[81409]":["add"],"item.tag[81409].tag":["add","component"],"item.tag[81409].value":["add","storage"],"item.tag[81410]":["add"],"item.tag[81410].tag":["add","filesystem"],"item.tag[81410].value":["add","/etc/hostname"],"item.tag[81411]":["add"],"item.tag[81411].tag":["add","fstype"],"item.tag[81411].value":["add","ext4"]}
+cmi6tvw4m00020vs0s20t0p3h	\N	System	1763606686		0	47	\N	cmi6tvw4l00010vs0p3b15pvf		cmi6tvw4n00030vs0yx1t1srf	{"hanode.ha_nodeid":["add","cmi6tvw4l00010vs0p3b15pvf"],"hanode.name":["add",""],"hanode.status":["add",1]}
+cmi6tvw4r00040vs0g49voj91	\N	System	1763606686		1	47	\N	cmi6tvw4l00010vs0p3b15pvf		cmi6tvw4t00050vs0rods85gw	{"hanode.status":["update",3,1],"hanode.address":["update","localhost",""]}
+cmi6tya9o00011ir7big87op2	1	Admin	1763606797	172.18.0.1	8	0	1	\N		cmi6tya9o00001ir7rnyyglf2	
+cmi6tys9e000121r72bsowfwt	1	Admin	1763606821	172.18.0.1	0	50	22	\N	My Templates	cmi6tys9e000021r7uppa7n3m	{"templategroup.uuid":["add","62e2e55eec8c400cbceed6c4f1a110d4"],"templategroup.name":["add","My Templates"],"templategroup.groupid":["add","22"]}
+cmi6tyseu000221r7fxpdd4qf	1	Admin	1763606821	172.18.0.1	0	30	10770	\N	My Website	cmi6tys9e000021r7uppa7n3m	{"template.uuid":["add","7d52b88907d747d889992c76fcb26b15"],"template.groups[676]":["add"],"template.groups[676].groupid":["add","22"],"template.groups[676].hostgroupid":["add","676"],"template.host":["add","My Website"],"template.name":["add","My Website"],"template.templateid":["add","10770"]}
+cmi6tysi6000321r7ok1ev3ip	1	Admin	1763606821	172.18.0.1	0	15	69077	\N	Download speed for scenario "My Website".	cmi6tys9e000021r7uppa7n3m	{"item.hostid":["add","10770"],"item.name":["add","Download speed for scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.in[My Website,,bps]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.units":["add","Bps"],"item.itemid":["add","69077"]}
+cmi6tysi7000421r7ye0kkda5	1	Admin	1763606821	172.18.0.1	0	15	69078	\N	Failed step of scenario "My Website".	cmi6tys9e000021r7uppa7n3m	{"item.hostid":["add","10770"],"item.name":["add","Failed step of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.fail[My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.value_type":["add","3"],"item.itemid":["add","69078"]}
+cmi6tysi8000521r7fpk05zja	1	Admin	1763606821	172.18.0.1	0	15	69079	\N	Last error message of scenario "My Website".	cmi6tys9e000021r7uppa7n3m	{"item.hostid":["add","10770"],"item.name":["add","Last error message of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.error[My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.value_type":["add","1"],"item.itemid":["add","69079"]}
+cmi6tysjg000621r7yyttv0iv	1	Admin	1763606821	172.18.0.1	0	15	69080	\N	Response code for step "My Website" of scenario "My Website".	cmi6tys9e000021r7uppa7n3m	{"item.hostid":["add","10770"],"item.name":["add","Response code for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.rspcode[My Website,My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.value_type":["add","3"],"item.itemid":["add","69080"]}
+cmi6tysjg000721r7neb714ay	1	Admin	1763606821	172.18.0.1	0	15	69081	\N	Response time for step "My Website" of scenario "My Website".	cmi6tys9e000021r7uppa7n3m	{"item.hostid":["add","10770"],"item.name":["add","Response time for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.time[My Website,My Website,resp]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.units":["add","s"],"item.itemid":["add","69081"]}
+cmi6tysjg000821r72jwccvhj	1	Admin	1763606821	172.18.0.1	0	15	69082	\N	Download speed for step "My Website" of scenario "My Website".	cmi6tys9e000021r7uppa7n3m	{"item.hostid":["add","10770"],"item.name":["add","Download speed for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.in[My Website,My Website,bps]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.units":["add","Bps"],"item.itemid":["add","69082"]}
+cmi6tyskg000a21r7jh5nck7a	1	Admin	1763606821	172.18.0.1	0	22	1	\N	My Website	cmi6tyskg000921r7xci21bl9	
+cmi6tyspl000b21r73emmyycy	1	Admin	1763606821	172.18.0.1	0	13	32408	\N	The website stopped working	cmi6tyskg000921r7xci21bl9	
+cmi6tzkv500021yr7b1fdjmhk	1	Admin	1763606858	172.18.0.1	0	4	10771	\N	RandomQuotesApp	cmi6tzkv500011yr7ot14xggd	
+cmi6tzkv700031yr7jtj6lbvo	1	Admin	1763606858	172.18.0.1	1	14	19	\N	Applications	cmi6tzktu00001yr78j1zn5ml	{"hostgroup.hosts[677]":["add"],"hostgroup.hosts[677].hostgroupid":["add","677"],"hostgroup.hosts[677].hostid":["add","10771"]}
+cmi6tzkz800041yr7e6zqgyds	1	Admin	1763606858	172.18.0.1	0	15	69083	\N	Download speed for scenario "My Website".	cmi6tzktu00001yr78j1zn5ml	{"item.hostid":["add","10771"],"item.name":["add","Download speed for scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.in[My Website,,bps]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69077"],"item.units":["add","Bps"],"item.itemid":["add","69083"]}
+cmi6tzkz800051yr76ovmfq2q	1	Admin	1763606858	172.18.0.1	0	15	69084	\N	Failed step of scenario "My Website".	cmi6tzktu00001yr78j1zn5ml	{"item.hostid":["add","10771"],"item.name":["add","Failed step of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.fail[My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69078"],"item.value_type":["add","3"],"item.itemid":["add","69084"]}
+cmi6tzkz800061yr7nxvif2k8	1	Admin	1763606858	172.18.0.1	0	15	69085	\N	Last error message of scenario "My Website".	cmi6tzktu00001yr78j1zn5ml	{"item.hostid":["add","10771"],"item.name":["add","Last error message of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.error[My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69079"],"item.value_type":["add","1"],"item.itemid":["add","69085"]}
+cmi6tzl2t00071yr73l7cph8e	1	Admin	1763606858	172.18.0.1	0	15	69086	\N	Response code for step "My Website" of scenario "My Website".	cmi6tzktu00001yr78j1zn5ml	{"item.hostid":["add","10771"],"item.name":["add","Response code for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.rspcode[My Website,My Website]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69080"],"item.value_type":["add","3"],"item.itemid":["add","69086"]}
+cmi6tzl2t00081yr7supa890u	1	Admin	1763606858	172.18.0.1	0	15	69087	\N	Response time for step "My Website" of scenario "My Website".	cmi6tzktu00001yr78j1zn5ml	{"item.hostid":["add","10771"],"item.name":["add","Response time for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.time[My Website,My Website,resp]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69081"],"item.units":["add","s"],"item.itemid":["add","69087"]}
+cmi6tzl2t00091yr767ovvqey	1	Admin	1763606858	172.18.0.1	0	15	69088	\N	Download speed for step "My Website" of scenario "My Website".	cmi6tzktu00001yr78j1zn5ml	{"item.hostid":["add","10771"],"item.name":["add","Download speed for step \\"My Website\\" of scenario \\"My Website\\"."],"item.type":["add","9"],"item.key_":["add","web.test.in[My Website,My Website,bps]"],"item.history":["add","30d"],"item.trends":["add","90d"],"item.delay":["add","1m"],"item.templateid":["add","69082"],"item.units":["add","Bps"],"item.itemid":["add","69088"]}
+cmi6tzl9o000a1yr76pmhau1m	1	Admin	1763606858	172.18.0.1	0	15	69089	\N	Flask /health check	cmi6tzktu00001yr78j1zn5ml	{"item.name":["add","Flask \\/health check"],"item.type":["add","19"],"item.delay":["add","30s"],"item.trends":["add","0"],"item.url":["add","http:\\/\\/web:5000\\/health"],"item.value_type":["add","3"],"item.ssl_key_password":["add","******"],"item.key_":["add","flask.health"],"item.hostid":["add","10771"],"item.itemid":["add","69089"]}
+cmi6tzlb6000b1yr7smdhe6b8	1	Admin	1763606858	172.18.0.1	0	13	32410	\N	The site doesn't return "200" for a long time	cmi6tzkv500011yr7ot14xggd	
+cmi6tzleh000c1yr7z50itgv3	1	Admin	1763606858	172.18.0.1	0	6	5215	\N	Download speed for Website	cmi6tzkv500011yr7ot14xggd	
+cmi6tzleh000d1yr75mmmt0u2	1	Admin	1763606858	172.18.0.1	0	6	5216	\N	Response time for Website	cmi6tzkv500011yr7ot14xggd	
+cmi6u29x8000c15s0ja89uaqe	\N	System	1763606984		0	15	69100	\N	FS [/etc/hostname]: Space: Total	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69100],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Space: Total"],"item.key_":["add","vfs.fs.dependent.size[/etc/hostname,total]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Total space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132250]":["add"],"item.preprocessing[132250].step":["add",1],"item.preprocessing[132250].type":["add",12],"item.preprocessing[132250].params":["add","$.bytes.total"],"item.tag[81403]":["add"],"item.tag[81403].tag":["add","component"],"item.tag[81403].value":["add","storage"],"item.tag[81404]":["add"],"item.tag[81404].tag":["add","filesystem"],"item.tag[81404].value":["add","/etc/hostname"],"item.tag[81405]":["add"],"item.tag[81405].tag":["add","fstype"],"item.tag[81405].value":["add","ext4"]}
+cmi6u2a3c001215s09877m2b0	\N	System	1763606984		0	6	5217	\N	FS [ext4(/etc/resolv.conf)]: Space usage graph, in % (relative to max available)	cmi6u2a44001815s0awnc9aek	{"graph.graphid":["add",5217],"graph":["add"],"graph.name":["add","FS [ext4(/etc/resolv.conf)]: Space usage graph, in % (relative to max available)"],"graph.width":["add",600],"graph.height":["add",340],"graph.ymin_type":["add",1],"graph.ymax_type":["add",1],"graph.flags":["add",4],"graph.gitems[322157]":["add"],"graph.gitems[322157].drawtype":["add",1],"graph.gitems[322157].color":["add","F63100"],"graph.gitems[322157].calc_fnc":["add",7],"graph.gitems[322157].itemid":["add",69094]}
+cmi6u2a3w001615s0y47mfz6v	\N	System	1763606984		0	6	5221	\N	FS [ext4(/etc/hostname)]: Space utilization chart (relative to total)	cmi6u2a44001815s0awnc9aek	{"graph.graphid":["add",5221],"graph":["add"],"graph.name":["add","FS [ext4(/etc/hostname)]: Space utilization chart (relative to total)"],"graph.width":["add",600],"graph.height":["add",340],"graph.graphtype":["add",2],"graph.show_3d":["add",1],"graph.flags":["add",4],"graph.gitems[322163]":["add"],"graph.gitems[322163].color":["add","787878"],"graph.gitems[322163].calc_fnc":["add",9],"graph.gitems[322163].type":["add",2],"graph.gitems[322163].itemid":["add",69100],"graph.gitems[322164]":["add"],"graph.gitems[322164].sortorder":["add",1],"graph.gitems[322164].color":["add","F63100"],"graph.gitems[322164].calc_fnc":["add",9],"graph.gitems[322164].itemid":["add",69099],"graph.gitems[322165]":["add"],"graph.gitems[322165].sortorder":["add",2],"graph.gitems[322165].color":["add","199C09"],"graph.gitems[322165].calc_fnc":["add",9],"graph.gitems[322165].itemid":["add",69102]}
+cmi6u2a2m000u15s0k7wrdwjd	\N	System	1763606984		0	13	32418	\N	Linux: FS [/etc/hostname]: Space is critically low	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32418],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hostname]: Space is critically low (used > {$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hostname\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/hostname,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hostname\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.manual_close":["add",1],"trigger.expression":["add","{48212}>{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hostname\\"}"],"trigger.tags[20023]":["add"],"trigger.tags[20023].tag":["add","scope"],"trigger.tags[20023].value":["add","availability"],"trigger.tags[20024]":["add"],"trigger.tags[20024].tag":["add","scope"],"trigger.tags[20024].value":["add","capacity"]}
+cmi6u2a2m001015s0wsn7iizr	\N	System	1763606984		0	13	32424	\N	Linux: FS [/etc/hostname]: Filesystem has become read-only	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32424],"trigger":["add"],"trigger.comments":["add","The filesystem has become read-only, possibly due to an I/O error. Available only for Zabbix agents 6.4 and higher."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.recovery_mode":["add",1],"trigger.manual_close":["add",1],"trigger.expression":["add","{48219}=0 and {48220}=1"],"trigger.recovery_expression":["add","{48220}=0"],"trigger.tags[20035]":["add"],"trigger.tags[20035].tag":["add","scope"],"trigger.tags[20035].value":["add","availability"],"trigger.tags[20036]":["add"],"trigger.tags[20036].tag":["add","scope"],"trigger.tags[20036].value":["add","performance"]}
+cmi6u29x8000g15s0on5m3kg5	\N	System	1763606984		0	15	69104	\N	FS [/etc/hosts]: Get data	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69104],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Get data"],"item.key_":["add","vfs.fs.dependent[/etc/hosts,data]"],"item.type":["add",18],"item.value_type":["add",4],"item.history":["add","1h"],"item.trends":["add","0"],"item.description":["add","Intermediate data of `/etc/hosts` filesystem."],"item.flags":["add",4],"item.master_itemid":["add",44437],"item.preprocessing[132254]":["add"],"item.preprocessing[132254].step":["add",1],"item.preprocessing[132254].type":["add",12],"item.preprocessing[132254].params":["add","$.[?(@.fsname=='/etc/hosts')].first()"],"item.tag[81415]":["add"],"item.tag[81415].tag":["add","component"],"item.tag[81415].value":["add","raw"],"item.tag[81416]":["add"],"item.tag[81416].tag":["add","component"],"item.tag[81416].value":["add","storage"],"item.tag[81417]":["add"],"item.tag[81417].tag":["add","filesystem"],"item.tag[81417].value":["add","/etc/hosts"],"item.tag[81418]":["add"],"item.tag[81418].tag":["add","fstype"],"item.tag[81418].value":["add","ext4"]}
+cmi6u29x8000815s0xuqbx2rf	\N	System	1763606984		0	15	69096	\N	FS [/etc/resolv.conf]: Inodes: Free, in %	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69096],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Inodes: Free, in %"],"item.key_":["add","vfs.fs.dependent.inode[/etc/resolv.conf,pfree]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Free metadata space expressed in %."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132245]":["add"],"item.preprocessing[132245].step":["add",1],"item.preprocessing[132245].type":["add",12],"item.preprocessing[132245].params":["add","$.inodes.pfree"],"item.tag[81390]":["add"],"item.tag[81390].tag":["add","component"],"item.tag[81390].value":["add","storage"],"item.tag[81391]":["add"],"item.tag[81391].tag":["add","filesystem"],"item.tag[81391].value":["add","/etc/resolv.conf"],"item.tag[81392]":["add"],"item.tag[81392].tag":["add","fstype"],"item.tag[81392].value":["add","ext4"]}
+cmi6u29x8000415s0g49voj91	\N	System	1763606984		0	15	69092	\N	FS [/etc/resolv.conf]: Space: Used	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69092],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Space: Used"],"item.key_":["add","vfs.fs.dependent.size[/etc/resolv.conf,used]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Used storage expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132241]":["add"],"item.preprocessing[132241].step":["add",1],"item.preprocessing[132241].type":["add",12],"item.preprocessing[132241].params":["add","$.bytes.used"],"item.tag[81378]":["add"],"item.tag[81378].tag":["add","component"],"item.tag[81378].value":["add","storage"],"item.tag[81379]":["add"],"item.tag[81379].tag":["add","filesystem"],"item.tag[81379].value":["add","/etc/resolv.conf"],"item.tag[81380]":["add"],"item.tag[81380].tag":["add","fstype"],"item.tag[81380].value":["add","ext4"]}
+cmi6u29xa000h15s0gwv3it5m	\N	System	1763606984		0	15	69105	\N	FS [/etc/hosts]: Option: Read-only	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69105],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Option: Read-only"],"item.key_":["add","vfs.fs.dependent[/etc/hosts,readonly]"],"item.type":["add",18],"item.value_type":["add",3],"item.description":["add","The filesystem is mounted as read-only. It is available only for Zabbix agents 6.4 and higher."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132255]":["add"],"item.preprocessing[132255].step":["add",1],"item.preprocessing[132255].type":["add",12],"item.preprocessing[132255].params":["add","$.options"],"item.preprocessing[132255].error_handler":["add",1],"item.preprocessing[132256]":["add"],"item.preprocessing[132256].step":["add",2],"item.preprocessing[132256].type":["add",5],"item.preprocessing[132256].params":["add","(?:^|,)ro\\\\b\\n1"],"item.preprocessing[132256].error_handler":["add",2],"item.preprocessing[132256].error_handler_params":["add","0"],"item.tag[81419]":["add"],"item.tag[81419].tag":["add","component"],"item.tag[81419].value":["add","storage"],"item.tag[81420]":["add"],"item.tag[81420].tag":["add","filesystem"],"item.tag[81420].value":["add","/etc/hosts"],"item.tag[81421]":["add"],"item.tag[81421].tag":["add","fstype"],"item.tag[81421].value":["add","ext4"]}
+cmi6u2a2m000t15s03xhc670o	\N	System	1763606984		0	13	32417	\N	Linux: FS [/etc/resolv.conf]: Space is critically low	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32417],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/resolv.conf]: Space is critically low (used > {$VFS.FS.PUSED.MAX.CRIT:\\"/etc/resolv.conf\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/resolv.conf,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/resolv.conf\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.manual_close":["add",1],"trigger.expression":["add","{48211}>{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/resolv.conf\\"}"],"trigger.tags[20021]":["add"],"trigger.tags[20021].tag":["add","scope"],"trigger.tags[20021].value":["add","availability"],"trigger.tags[20022]":["add"],"trigger.tags[20022].tag":["add","scope"],"trigger.tags[20022].value":["add","capacity"]}
+cmi6u29x8000215s0s20t0p3h	\N	System	1763606984		0	15	69090	\N	FS [/etc/resolv.conf]: Get data	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69090],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Get data"],"item.key_":["add","vfs.fs.dependent[/etc/resolv.conf,data]"],"item.type":["add",18],"item.value_type":["add",4],"item.history":["add","1h"],"item.trends":["add","0"],"item.description":["add","Intermediate data of `/etc/resolv.conf` filesystem."],"item.flags":["add",4],"item.master_itemid":["add",44437],"item.preprocessing[132238]":["add"],"item.preprocessing[132238].step":["add",1],"item.preprocessing[132238].type":["add",12],"item.preprocessing[132238].params":["add","$.[?(@.fsname=='/etc/resolv.conf')].first()"],"item.tag[81371]":["add"],"item.tag[81371].tag":["add","component"],"item.tag[81371].value":["add","raw"],"item.tag[81372]":["add"],"item.tag[81372].tag":["add","component"],"item.tag[81372].value":["add","storage"],"item.tag[81373]":["add"],"item.tag[81373].tag":["add","filesystem"],"item.tag[81373].value":["add","/etc/resolv.conf"],"item.tag[81374]":["add"],"item.tag[81374].tag":["add","fstype"],"item.tag[81374].value":["add","ext4"]}
+cmi6u2a3w001515s0c8zip58t	\N	System	1763606984		0	6	5220	\N	FS [ext4(/etc/resolv.conf)]: Space utilization chart (relative to total)	cmi6u2a44001815s0awnc9aek	{"graph.graphid":["add",5220],"graph":["add"],"graph.name":["add","FS [ext4(/etc/resolv.conf)]: Space utilization chart (relative to total)"],"graph.width":["add",600],"graph.height":["add",340],"graph.graphtype":["add",2],"graph.show_3d":["add",1],"graph.flags":["add",4],"graph.gitems[322160]":["add"],"graph.gitems[322160].color":["add","787878"],"graph.gitems[322160].calc_fnc":["add",9],"graph.gitems[322160].type":["add",2],"graph.gitems[322160].itemid":["add",69093],"graph.gitems[322161]":["add"],"graph.gitems[322161].sortorder":["add",1],"graph.gitems[322161].color":["add","F63100"],"graph.gitems[322161].calc_fnc":["add",9],"graph.gitems[322161].itemid":["add",69092],"graph.gitems[322162]":["add"],"graph.gitems[322162].sortorder":["add",2],"graph.gitems[322162].color":["add","199C09"],"graph.gitems[322162].calc_fnc":["add",9],"graph.gitems[322162].itemid":["add",69095]}
+cmi6u2a3c001415s05zx9gw9g	\N	System	1763606984		0	6	5219	\N	FS [ext4(/etc/hosts)]: Space usage graph, in % (relative to max available)	cmi6u2a44001815s0awnc9aek	{"graph.graphid":["add",5219],"graph":["add"],"graph.name":["add","FS [ext4(/etc/hosts)]: Space usage graph, in % (relative to max available)"],"graph.width":["add",600],"graph.height":["add",340],"graph.ymin_type":["add",1],"graph.ymax_type":["add",1],"graph.flags":["add",4],"graph.gitems[322159]":["add"],"graph.gitems[322159].drawtype":["add",1],"graph.gitems[322159].color":["add","F63100"],"graph.gitems[322159].calc_fnc":["add",7],"graph.gitems[322159].itemid":["add",69108]}
+cmi6u29x8000f15s0261cu5d0	\N	System	1763606984		0	15	69103	\N	FS [/etc/hostname]: Inodes: Free, in %	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69103],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Inodes: Free, in %"],"item.key_":["add","vfs.fs.dependent.inode[/etc/hostname,pfree]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Free metadata space expressed in %."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132253]":["add"],"item.preprocessing[132253].step":["add",1],"item.preprocessing[132253].type":["add",12],"item.preprocessing[132253].params":["add","$.inodes.pfree"],"item.tag[81412]":["add"],"item.tag[81412].tag":["add","component"],"item.tag[81412].value":["add","storage"],"item.tag[81413]":["add"],"item.tag[81413].tag":["add","filesystem"],"item.tag[81413].value":["add","/etc/hostname"],"item.tag[81414]":["add"],"item.tag[81414].tag":["add","fstype"],"item.tag[81414].value":["add","ext4"]}
+cmi6u2a2m000y15s0fd5t7jvh	\N	System	1763606984		0	13	32422	\N	Linux: FS [/etc/hosts]: Space is low	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32422],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hosts]: Space is low (used > {$VFS.FS.PUSED.MAX.WARN:\\"/etc/hosts\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/hosts,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.WARN:\\"/etc/hosts\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.manual_close":["add",1],"trigger.expression":["add","{48216}>{$VFS.FS.PUSED.MAX.WARN:\\"/etc/hosts\\"}"],"trigger.dependencies[53275]":["add"],"trigger.dependencies[53275].dependsOnTriggerid":["add",32419],"trigger.tags[20031]":["add"],"trigger.tags[20031].tag":["add","scope"],"trigger.tags[20031].value":["add","availability"],"trigger.tags[20032]":["add"],"trigger.tags[20032].tag":["add","scope"],"trigger.tags[20032].value":["add","capacity"]}
+cmi6u2a2m000q15s0nb3mi2b7	\N	System	1763606984		0	13	32414	\N	Linux: FS [/etc/resolv.conf]: Running out of free inodes	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32414],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/resolv.conf]: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/resolv.conf\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.expression":["add","{48208}<{$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/resolv.conf\\"}"],"trigger.dependencies[53270]":["add"],"trigger.dependencies[53270].dependsOnTriggerid":["add",32411],"trigger.tags[20015]":["add"],"trigger.tags[20015].tag":["add","scope"],"trigger.tags[20015].value":["add","capacity"],"trigger.tags[20016]":["add"],"trigger.tags[20016].tag":["add","scope"],"trigger.tags[20016].value":["add","performance"]}
+cmi6u29x8000515s0rods85gw	\N	System	1763606984		0	15	69093	\N	FS [/etc/resolv.conf]: Space: Total	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69093],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Space: Total"],"item.key_":["add","vfs.fs.dependent.size[/etc/resolv.conf,total]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Total space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132242]":["add"],"item.preprocessing[132242].step":["add",1],"item.preprocessing[132242].type":["add",12],"item.preprocessing[132242].params":["add","$.bytes.total"],"item.tag[81381]":["add"],"item.tag[81381].tag":["add","component"],"item.tag[81381].value":["add","storage"],"item.tag[81382]":["add"],"item.tag[81382].tag":["add","filesystem"],"item.tag[81382].value":["add","/etc/resolv.conf"],"item.tag[81383]":["add"],"item.tag[81383].tag":["add","fstype"],"item.tag[81383].value":["add","ext4"]}
+cmi6u29xa000l15s06z0x37yy	\N	System	1763606984		0	15	69109	\N	FS [/etc/hosts]: Space: Available	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69109],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Space: Available"],"item.key_":["add","vfs.fs.dependent.size[/etc/hosts,free]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Available storage space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132260]":["add"],"item.preprocessing[132260].step":["add",1],"item.preprocessing[132260].type":["add",12],"item.preprocessing[132260].params":["add","$.bytes.free"],"item.tag[81431]":["add"],"item.tag[81431].tag":["add","component"],"item.tag[81431].value":["add","storage"],"item.tag[81432]":["add"],"item.tag[81432].tag":["add","filesystem"],"item.tag[81432].value":["add","/etc/hosts"],"item.tag[81433]":["add"],"item.tag[81433].tag":["add","fstype"],"item.tag[81433].value":["add","ext4"]}
+cmi6u2a2m000s15s04noqvyvq	\N	System	1763606984		0	13	32416	\N	Linux: FS [/etc/hosts]: Running out of free inodes	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32416],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hosts]: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/hosts\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.expression":["add","{48210}<{$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/hosts\\"}"],"trigger.dependencies[53272]":["add"],"trigger.dependencies[53272].dependsOnTriggerid":["add",32413],"trigger.tags[20019]":["add"],"trigger.tags[20019].tag":["add","scope"],"trigger.tags[20019].value":["add","capacity"],"trigger.tags[20020]":["add"],"trigger.tags[20020].tag":["add","scope"],"trigger.tags[20020].value":["add","performance"]}
+cmi6u2a2m000r15s0blumrl80	\N	System	1763606984		0	13	32415	\N	Linux: FS [/etc/hostname]: Running out of free inodes	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32415],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hostname]: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/hostname\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.expression":["add","{48209}<{$VFS.FS.INODE.PFREE.MIN.WARN:\\"/etc/hostname\\"}"],"trigger.dependencies[53271]":["add"],"trigger.dependencies[53271].dependsOnTriggerid":["add",32412],"trigger.tags[20017]":["add"],"trigger.tags[20017].tag":["add","scope"],"trigger.tags[20017].value":["add","capacity"],"trigger.tags[20018]":["add"],"trigger.tags[20018].tag":["add","scope"],"trigger.tags[20018].value":["add","performance"]}
+cmi6u2a2m000o15s0k0jfpalv	\N	System	1763606984		0	13	32412	\N	Linux: FS [/etc/hostname]: Running out of free inodes	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32412],"trigger":["add"],"trigger.event_name":["add","Linux: /etc/hostname: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/hostname\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.expression":["add","{48206}<{$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/hostname\\"}"],"trigger.tags[20011]":["add"],"trigger.tags[20011].tag":["add","scope"],"trigger.tags[20011].value":["add","capacity"],"trigger.tags[20012]":["add"],"trigger.tags[20012].tag":["add","scope"],"trigger.tags[20012].value":["add","performance"]}
+cmi6u29x8000615s078jhilf5	\N	System	1763606984		0	15	69094	\N	FS [/etc/resolv.conf]: Space: Used, in %	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69094],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Space: Used, in %"],"item.key_":["add","vfs.fs.dependent.size[/etc/resolv.conf,pused]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Calculated as the percentage of currently used space compared to the maximum available space."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132243]":["add"],"item.preprocessing[132243].step":["add",1],"item.preprocessing[132243].type":["add",12],"item.preprocessing[132243].params":["add","$.bytes.pused"],"item.tag[81384]":["add"],"item.tag[81384].tag":["add","component"],"item.tag[81384].value":["add","storage"],"item.tag[81385]":["add"],"item.tag[81385].tag":["add","filesystem"],"item.tag[81385].value":["add","/etc/resolv.conf"],"item.tag[81386]":["add"],"item.tag[81386].tag":["add","fstype"],"item.tag[81386].value":["add","ext4"]}
+cmi6u29x8000b15s0zsz2t3tt	\N	System	1763606984		0	15	69099	\N	FS [/etc/hostname]: Space: Used	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69099],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Space: Used"],"item.key_":["add","vfs.fs.dependent.size[/etc/hostname,used]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Used storage expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132249]":["add"],"item.preprocessing[132249].step":["add",1],"item.preprocessing[132249].type":["add",12],"item.preprocessing[132249].params":["add","$.bytes.used"],"item.tag[81400]":["add"],"item.tag[81400].tag":["add","component"],"item.tag[81400].value":["add","storage"],"item.tag[81401]":["add"],"item.tag[81401].tag":["add","filesystem"],"item.tag[81401].value":["add","/etc/hostname"],"item.tag[81402]":["add"],"item.tag[81402].tag":["add","fstype"],"item.tag[81402].value":["add","ext4"]}
+cmi6u2a2m000v15s0um1hsn62	\N	System	1763606984		0	13	32419	\N	Linux: FS [/etc/hosts]: Space is critically low	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32419],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hosts]: Space is critically low (used > {$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hosts\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/hosts,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hosts\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.manual_close":["add",1],"trigger.expression":["add","{48213}>{$VFS.FS.PUSED.MAX.CRIT:\\"/etc/hosts\\"}"],"trigger.tags[20025]":["add"],"trigger.tags[20025].tag":["add","scope"],"trigger.tags[20025].value":["add","availability"],"trigger.tags[20026]":["add"],"trigger.tags[20026].tag":["add","scope"],"trigger.tags[20026].value":["add","capacity"]}
+cmi6u2a2m000p15s0l0wxhsln	\N	System	1763606984		0	13	32413	\N	Linux: FS [/etc/hosts]: Running out of free inodes	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32413],"trigger":["add"],"trigger.event_name":["add","Linux: /etc/hosts: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/hosts\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.expression":["add","{48207}<{$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/hosts\\"}"],"trigger.tags[20013]":["add"],"trigger.tags[20013].tag":["add","scope"],"trigger.tags[20013].value":["add","capacity"],"trigger.tags[20014]":["add"],"trigger.tags[20014].tag":["add","scope"],"trigger.tags[20014].value":["add","performance"]}
+cmi6u29x8000a15s0jooi7lsd	\N	System	1763606984		0	15	69098	\N	FS [/etc/hostname]: Option: Read-only	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69098],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Option: Read-only"],"item.key_":["add","vfs.fs.dependent[/etc/hostname,readonly]"],"item.type":["add",18],"item.value_type":["add",3],"item.description":["add","The filesystem is mounted as read-only. It is available only for Zabbix agents 6.4 and higher."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132247]":["add"],"item.preprocessing[132247].step":["add",1],"item.preprocessing[132247].type":["add",12],"item.preprocessing[132247].params":["add","$.options"],"item.preprocessing[132247].error_handler":["add",1],"item.preprocessing[132248]":["add"],"item.preprocessing[132248].step":["add",2],"item.preprocessing[132248].type":["add",5],"item.preprocessing[132248].params":["add","(?:^|,)ro\\\\b\\n1"],"item.preprocessing[132248].error_handler":["add",2],"item.preprocessing[132248].error_handler_params":["add","0"],"item.tag[81397]":["add"],"item.tag[81397].tag":["add","component"],"item.tag[81397].value":["add","storage"],"item.tag[81398]":["add"],"item.tag[81398].tag":["add","filesystem"],"item.tag[81398].value":["add","/etc/hostname"],"item.tag[81399]":["add"],"item.tag[81399].tag":["add","fstype"],"item.tag[81399].value":["add","ext4"]}
+cmi6u29xa000i15s0p3fdpvwp	\N	System	1763606984		0	15	69106	\N	FS [/etc/hosts]: Space: Used	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69106],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Space: Used"],"item.key_":["add","vfs.fs.dependent.size[/etc/hosts,used]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Used storage expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132257]":["add"],"item.preprocessing[132257].step":["add",1],"item.preprocessing[132257].type":["add",12],"item.preprocessing[132257].params":["add","$.bytes.used"],"item.tag[81422]":["add"],"item.tag[81422].tag":["add","component"],"item.tag[81422].value":["add","storage"],"item.tag[81423]":["add"],"item.tag[81423].tag":["add","filesystem"],"item.tag[81423].value":["add","/etc/hosts"],"item.tag[81424]":["add"],"item.tag[81424].tag":["add","fstype"],"item.tag[81424].value":["add","ext4"]}
+cmi6u2a2m000w15s0d3q8ame8	\N	System	1763606984		0	13	32420	\N	Linux: FS [/etc/resolv.conf]: Space is low	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32420],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/resolv.conf]: Space is low (used > {$VFS.FS.PUSED.MAX.WARN:\\"/etc/resolv.conf\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/resolv.conf,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.WARN:\\"/etc/resolv.conf\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.manual_close":["add",1],"trigger.expression":["add","{48214}>{$VFS.FS.PUSED.MAX.WARN:\\"/etc/resolv.conf\\"}"],"trigger.dependencies[53273]":["add"],"trigger.dependencies[53273].dependsOnTriggerid":["add",32417],"trigger.tags[20027]":["add"],"trigger.tags[20027].tag":["add","scope"],"trigger.tags[20027].value":["add","availability"],"trigger.tags[20028]":["add"],"trigger.tags[20028].tag":["add","scope"],"trigger.tags[20028].value":["add","capacity"]}
+cmi6u2a3w001715s0w7lbd3py	\N	System	1763606984		0	6	5222	\N	FS [ext4(/etc/hosts)]: Space utilization chart (relative to total)	cmi6u2a44001815s0awnc9aek	{"graph.graphid":["add",5222],"graph":["add"],"graph.name":["add","FS [ext4(/etc/hosts)]: Space utilization chart (relative to total)"],"graph.width":["add",600],"graph.height":["add",340],"graph.graphtype":["add",2],"graph.show_3d":["add",1],"graph.flags":["add",4],"graph.gitems[322166]":["add"],"graph.gitems[322166].color":["add","787878"],"graph.gitems[322166].calc_fnc":["add",9],"graph.gitems[322166].type":["add",2],"graph.gitems[322166].itemid":["add",69107],"graph.gitems[322167]":["add"],"graph.gitems[322167].sortorder":["add",1],"graph.gitems[322167].color":["add","F63100"],"graph.gitems[322167].calc_fnc":["add",9],"graph.gitems[322167].itemid":["add",69106],"graph.gitems[322168]":["add"],"graph.gitems[322168].sortorder":["add",2],"graph.gitems[322168].color":["add","199C09"],"graph.gitems[322168].calc_fnc":["add",9],"graph.gitems[322168].itemid":["add",69109]}
+cmi6u29x8000315s0yx1t1srf	\N	System	1763606984		0	15	69091	\N	FS [/etc/resolv.conf]: Option: Read-only	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69091],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Option: Read-only"],"item.key_":["add","vfs.fs.dependent[/etc/resolv.conf,readonly]"],"item.type":["add",18],"item.value_type":["add",3],"item.description":["add","The filesystem is mounted as read-only. It is available only for Zabbix agents 6.4 and higher."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132239]":["add"],"item.preprocessing[132239].step":["add",1],"item.preprocessing[132239].type":["add",12],"item.preprocessing[132239].params":["add","$.options"],"item.preprocessing[132239].error_handler":["add",1],"item.preprocessing[132240]":["add"],"item.preprocessing[132240].step":["add",2],"item.preprocessing[132240].type":["add",5],"item.preprocessing[132240].params":["add","(?:^|,)ro\\\\b\\n1"],"item.preprocessing[132240].error_handler":["add",2],"item.preprocessing[132240].error_handler_params":["add","0"],"item.tag[81375]":["add"],"item.tag[81375].tag":["add","component"],"item.tag[81375].value":["add","storage"],"item.tag[81376]":["add"],"item.tag[81376].tag":["add","filesystem"],"item.tag[81376].value":["add","/etc/resolv.conf"],"item.tag[81377]":["add"],"item.tag[81377].tag":["add","fstype"],"item.tag[81377].value":["add","ext4"]}
+cmi6u29x8000715s0suas1c5m	\N	System	1763606984		0	15	69095	\N	FS [/etc/resolv.conf]: Space: Available	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69095],"item.hostid":["add",10084],"item.name":["add","FS [/etc/resolv.conf]: Space: Available"],"item.key_":["add","vfs.fs.dependent.size[/etc/resolv.conf,free]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Available storage space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69090],"item.preprocessing[132244]":["add"],"item.preprocessing[132244].step":["add",1],"item.preprocessing[132244].type":["add",12],"item.preprocessing[132244].params":["add","$.bytes.free"],"item.tag[81387]":["add"],"item.tag[81387].tag":["add","component"],"item.tag[81387].value":["add","storage"],"item.tag[81388]":["add"],"item.tag[81388].tag":["add","filesystem"],"item.tag[81388].value":["add","/etc/resolv.conf"],"item.tag[81389]":["add"],"item.tag[81389].tag":["add","fstype"],"item.tag[81389].value":["add","ext4"]}
+cmi6u2a3c001315s0hsfwokfu	\N	System	1763606984		0	6	5218	\N	FS [ext4(/etc/hostname)]: Space usage graph, in % (relative to max available)	cmi6u2a44001815s0awnc9aek	{"graph.graphid":["add",5218],"graph":["add"],"graph.name":["add","FS [ext4(/etc/hostname)]: Space usage graph, in % (relative to max available)"],"graph.width":["add",600],"graph.height":["add",340],"graph.ymin_type":["add",1],"graph.ymax_type":["add",1],"graph.flags":["add",4],"graph.gitems[322158]":["add"],"graph.gitems[322158].drawtype":["add",1],"graph.gitems[322158].color":["add","F63100"],"graph.gitems[322158].calc_fnc":["add",7],"graph.gitems[322158].itemid":["add",69101]}
+cmi6u29xa000m15s0gr1teg4h	\N	System	1763606984		0	15	69110	\N	FS [/etc/hosts]: Inodes: Free, in %	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69110],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Inodes: Free, in %"],"item.key_":["add","vfs.fs.dependent.inode[/etc/hosts,pfree]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Free metadata space expressed in %."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132261]":["add"],"item.preprocessing[132261].step":["add",1],"item.preprocessing[132261].type":["add",12],"item.preprocessing[132261].params":["add","$.inodes.pfree"],"item.tag[81434]":["add"],"item.tag[81434].tag":["add","component"],"item.tag[81434].value":["add","storage"],"item.tag[81435]":["add"],"item.tag[81435].tag":["add","filesystem"],"item.tag[81435].value":["add","/etc/hosts"],"item.tag[81436]":["add"],"item.tag[81436].tag":["add","fstype"],"item.tag[81436].value":["add","ext4"]}
+cmi6u29x8000d15s08046a3y0	\N	System	1763606984		0	15	69101	\N	FS [/etc/hostname]: Space: Used, in %	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69101],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Space: Used, in %"],"item.key_":["add","vfs.fs.dependent.size[/etc/hostname,pused]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Calculated as the percentage of currently used space compared to the maximum available space."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132251]":["add"],"item.preprocessing[132251].step":["add",1],"item.preprocessing[132251].type":["add",12],"item.preprocessing[132251].params":["add","$.bytes.pused"],"item.tag[81406]":["add"],"item.tag[81406].tag":["add","component"],"item.tag[81406].value":["add","storage"],"item.tag[81407]":["add"],"item.tag[81407].tag":["add","filesystem"],"item.tag[81407].value":["add","/etc/hostname"],"item.tag[81408]":["add"],"item.tag[81408].tag":["add","fstype"],"item.tag[81408].value":["add","ext4"]}
+cmi6u2a2m001115s08zp5hhas	\N	System	1763606984		0	13	32425	\N	Linux: FS [/etc/hosts]: Filesystem has become read-only	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32425],"trigger":["add"],"trigger.comments":["add","The filesystem has become read-only, possibly due to an I/O error. Available only for Zabbix agents 6.4 and higher."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.recovery_mode":["add",1],"trigger.manual_close":["add",1],"trigger.expression":["add","{48221}=0 and {48222}=1"],"trigger.recovery_expression":["add","{48222}=0"],"trigger.tags[20037]":["add"],"trigger.tags[20037].tag":["add","scope"],"trigger.tags[20037].value":["add","availability"],"trigger.tags[20038]":["add"],"trigger.tags[20038].tag":["add","scope"],"trigger.tags[20038].value":["add","performance"]}
+cmi6u29xa000j15s0eovswvkm	\N	System	1763606984		0	15	69107	\N	FS [/etc/hosts]: Space: Total	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69107],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Space: Total"],"item.key_":["add","vfs.fs.dependent.size[/etc/hosts,total]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Total space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132258]":["add"],"item.preprocessing[132258].step":["add",1],"item.preprocessing[132258].type":["add",12],"item.preprocessing[132258].params":["add","$.bytes.total"],"item.tag[81425]":["add"],"item.tag[81425].tag":["add","component"],"item.tag[81425].value":["add","storage"],"item.tag[81426]":["add"],"item.tag[81426].tag":["add","filesystem"],"item.tag[81426].value":["add","/etc/hosts"],"item.tag[81427]":["add"],"item.tag[81427].tag":["add","fstype"],"item.tag[81427].value":["add","ext4"]}
+cmi6u2a2m000z15s0uvmg4eut	\N	System	1763606984		0	13	32423	\N	Linux: FS [/etc/resolv.conf]: Filesystem has become read-only	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32423],"trigger":["add"],"trigger.comments":["add","The filesystem has become read-only, possibly due to an I/O error. Available only for Zabbix agents 6.4 and higher."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.recovery_mode":["add",1],"trigger.manual_close":["add",1],"trigger.expression":["add","{48217}=0 and {48218}=1"],"trigger.recovery_expression":["add","{48218}=0"],"trigger.tags[20033]":["add"],"trigger.tags[20033].tag":["add","scope"],"trigger.tags[20033].value":["add","availability"],"trigger.tags[20034]":["add"],"trigger.tags[20034].tag":["add","scope"],"trigger.tags[20034].value":["add","performance"]}
+cmi6u2a2m000n15s0t67m9ahx	\N	System	1763606984		0	13	32411	\N	Linux: FS [/etc/resolv.conf]: Running out of free inodes	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32411],"trigger":["add"],"trigger.event_name":["add","Linux: /etc/resolv.conf: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/resolv.conf\\"}%)"],"trigger.opdata":["add","Free inodes: {ITEM.LASTVALUE1}"],"trigger.comments":["add","Disk writing may fail if index nodes are exhausted, leading to error messages like \\"No space left on device\\" or \\"Disk is full\\", despite available free space."],"trigger.flags":["add",4],"trigger.priority":["add",3],"trigger.expression":["add","{48205}<{$VFS.FS.INODE.PFREE.MIN.CRIT:\\"/etc/resolv.conf\\"}"],"trigger.tags[20009]":["add"],"trigger.tags[20009].tag":["add","scope"],"trigger.tags[20009].value":["add","capacity"],"trigger.tags[20010]":["add"],"trigger.tags[20010].tag":["add","scope"],"trigger.tags[20010].value":["add","performance"]}
+cmi6u2a2m000x15s0e0g2nemn	\N	System	1763606984		0	13	32421	\N	Linux: FS [/etc/hostname]: Space is low	cmi6u2a44001815s0awnc9aek	{"trigger.triggerid":["add",32421],"trigger":["add"],"trigger.event_name":["add","Linux: FS [/etc/hostname]: Space is low (used > {$VFS.FS.PUSED.MAX.WARN:\\"/etc/hostname\\"}%, total {{?last(//vfs.fs.dependent.size[/etc/hostname,total])/1024/1024/1024}.fmtnum(1)}GB)"],"trigger.opdata":["add","Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%"],"trigger.comments":["add","The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.WARN:\\"/etc/hostname\\"}%` limit.\\r\\nThe trigger expression is based on the current used and maximum available spaces.\\r\\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type."],"trigger.flags":["add",4],"trigger.priority":["add",2],"trigger.manual_close":["add",1],"trigger.expression":["add","{48215}>{$VFS.FS.PUSED.MAX.WARN:\\"/etc/hostname\\"}"],"trigger.dependencies[53274]":["add"],"trigger.dependencies[53274].dependsOnTriggerid":["add",32418],"trigger.tags[20029]":["add"],"trigger.tags[20029].tag":["add","scope"],"trigger.tags[20029].value":["add","availability"],"trigger.tags[20030]":["add"],"trigger.tags[20030].tag":["add","scope"],"trigger.tags[20030].value":["add","capacity"]}
+cmi6u29xa000k15s0mq4bws23	\N	System	1763606984		0	15	69108	\N	FS [/etc/hosts]: Space: Used, in %	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69108],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hosts]: Space: Used, in %"],"item.key_":["add","vfs.fs.dependent.size[/etc/hosts,pused]"],"item.type":["add",18],"item.units":["add","%"],"item.description":["add","Calculated as the percentage of currently used space compared to the maximum available space."],"item.flags":["add",4],"item.master_itemid":["add",69104],"item.preprocessing[132259]":["add"],"item.preprocessing[132259].step":["add",1],"item.preprocessing[132259].type":["add",12],"item.preprocessing[132259].params":["add","$.bytes.pused"],"item.tag[81428]":["add"],"item.tag[81428].tag":["add","component"],"item.tag[81428].value":["add","storage"],"item.tag[81429]":["add"],"item.tag[81429].tag":["add","filesystem"],"item.tag[81429].value":["add","/etc/hosts"],"item.tag[81430]":["add"],"item.tag[81430].tag":["add","fstype"],"item.tag[81430].value":["add","ext4"]}
+cmi6u29x8000915s0gi68gf9d	\N	System	1763606984		0	15	69097	\N	FS [/etc/hostname]: Get data	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69097],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Get data"],"item.key_":["add","vfs.fs.dependent[/etc/hostname,data]"],"item.type":["add",18],"item.value_type":["add",4],"item.history":["add","1h"],"item.trends":["add","0"],"item.description":["add","Intermediate data of `/etc/hostname` filesystem."],"item.flags":["add",4],"item.master_itemid":["add",44437],"item.preprocessing[132246]":["add"],"item.preprocessing[132246].step":["add",1],"item.preprocessing[132246].type":["add",12],"item.preprocessing[132246].params":["add","$.[?(@.fsname=='/etc/hostname')].first()"],"item.tag[81393]":["add"],"item.tag[81393].tag":["add","component"],"item.tag[81393].value":["add","raw"],"item.tag[81394]":["add"],"item.tag[81394].tag":["add","component"],"item.tag[81394].value":["add","storage"],"item.tag[81395]":["add"],"item.tag[81395].tag":["add","filesystem"],"item.tag[81395].value":["add","/etc/hostname"],"item.tag[81396]":["add"],"item.tag[81396].tag":["add","fstype"],"item.tag[81396].value":["add","ext4"]}
+cmi6u29x8000e15s0c4su6fad	\N	System	1763606984		0	15	69102	\N	FS [/etc/hostname]: Space: Available	cmi6u2a44001815s0awnc9aek	{"item.itemid":["add",69102],"item.hostid":["add",10084],"item.name":["add","FS [/etc/hostname]: Space: Available"],"item.key_":["add","vfs.fs.dependent.size[/etc/hostname,free]"],"item.type":["add",18],"item.value_type":["add",3],"item.units":["add","B"],"item.description":["add","Available storage space expressed in bytes."],"item.flags":["add",4],"item.master_itemid":["add",69097],"item.preprocessing[132252]":["add"],"item.preprocessing[132252].step":["add",1],"item.preprocessing[132252].type":["add",12],"item.preprocessing[132252].params":["add","$.bytes.free"],"item.tag[81409]":["add"],"item.tag[81409].tag":["add","component"],"item.tag[81409].value":["add","storage"],"item.tag[81410]":["add"],"item.tag[81410].tag":["add","filesystem"],"item.tag[81410].value":["add","/etc/hostname"],"item.tag[81411]":["add"],"item.tag[81411].tag":["add","fstype"],"item.tag[81411].value":["add","ext4"]}
 \.
 
 
@@ -4827,243 +4827,244 @@ COPY public.autoreg_host (autoreg_hostid, proxyid, host, listen_ip, listen_port,
 --
 
 COPY public.changelog (changelogid, object, objectid, operation, clock) FROM stdin;
-98907	5	13482	2	1763489448
-98908	5	13563	2	1763489448
-98909	5	13436	2	1763489449
-98911	5	18983	2	1763489456
-98912	5	18533	2	1763489458
-98913	5	18532	2	1763489459
-98914	5	22391	2	1763489486
-98915	5	23225	2	1763489489
-98916	5	23226	2	1763489491
-98910	5	13537	2	1763489455
-98917	1	10770	1	1763489506
-98918	1	10770	2	1763489506
-98919	11	1	1	1763489506
-98920	3	69077	1	1763489506
-98921	3	69078	1	1763489506
-98922	3	69079	1	1763489506
-98923	13	1	1	1763489506
-98924	13	2	1	1763489506
-98925	13	3	1	1763489506
-98926	14	1	1	1763489506
-98927	3	69080	1	1763489506
-98928	3	69081	1	1763489506
-98929	3	69082	1	1763489506
-98930	16	1	1	1763489506
-98931	16	2	1	1763489506
-98932	16	3	1	1763489506
-98933	5	32408	1	1763489506
-98934	7	48201	1	1763489506
-98935	1	10771	1	1763489524
-98936	1	10771	2	1763489524
-98937	11	2	1	1763489524
-98938	3	69083	1	1763489524
-98939	3	69084	1	1763489524
-98940	3	69085	1	1763489524
-98941	13	4	1	1763489524
-98942	13	5	1	1763489524
-98943	13	6	1	1763489524
-98944	14	2	1	1763489524
-98945	3	69086	1	1763489524
-98946	3	69087	1	1763489524
-98947	3	69088	1	1763489524
-98948	16	4	1	1763489524
-98949	16	5	1	1763489524
-98950	16	6	1	1763489524
-98951	5	32409	1	1763489524
-98952	7	48202	1	1763489524
-98953	3	69089	1	1763489524
-98954	5	32410	1	1763489524
-98955	7	48203	1	1763489524
-98956	7	48204	1	1763489524
-98957	1	10084	2	1763489546
-98958	1	10084	2	1763489546
-98959	5	32409	2	1763489590
-98960	5	22395	2	1763489604
-98961	5	22391	2	1763489606
-98962	5	22392	2	1763489614
-98963	5	22393	2	1763489614
-98964	5	22393	2	1763489614
-98965	5	22395	2	1763489614
-99140	5	22389	2	1763489642
-98966	3	69090	1	1763489614
-98967	3	69091	1	1763489614
-98968	3	69092	1	1763489614
-98969	3	69093	1	1763489614
-98970	3	69094	1	1763489614
-98971	3	69095	1	1763489614
-98972	3	69096	1	1763489614
-98973	3	69097	1	1763489614
-98974	3	69098	1	1763489614
-98975	3	69099	1	1763489614
-98976	3	69100	1	1763489614
-98977	3	69101	1	1763489614
-98978	3	69102	1	1763489614
-98979	3	69103	1	1763489614
-98980	3	69104	1	1763489614
-98981	3	69105	1	1763489614
-98982	3	69106	1	1763489614
-98983	3	69107	1	1763489614
-98984	3	69108	1	1763489614
-98985	3	69109	1	1763489614
-98986	3	69110	1	1763489614
-98987	8	132238	1	1763489614
-98988	8	132239	1	1763489614
-98989	8	132240	1	1763489614
-98990	8	132241	1	1763489614
-98991	8	132242	1	1763489614
-98992	8	132243	1	1763489614
-98993	8	132244	1	1763489614
-98994	8	132245	1	1763489614
-98995	8	132246	1	1763489614
-98996	8	132247	1	1763489614
-98997	8	132248	1	1763489614
-98998	8	132249	1	1763489614
-98999	8	132250	1	1763489614
-99000	8	132251	1	1763489614
-99001	8	132252	1	1763489614
-99002	8	132253	1	1763489614
-99003	8	132254	1	1763489614
-99004	8	132255	1	1763489614
-99005	8	132256	1	1763489614
-99006	8	132257	1	1763489614
-99007	8	132258	1	1763489614
-99008	8	132259	1	1763489614
-99009	8	132260	1	1763489614
-99010	8	132261	1	1763489614
-99011	4	81371	1	1763489614
-99012	4	81372	1	1763489614
-99013	4	81373	1	1763489614
-99014	4	81374	1	1763489614
-99015	4	81375	1	1763489614
-99016	4	81376	1	1763489614
-99017	4	81377	1	1763489614
-99018	4	81378	1	1763489614
-99019	4	81379	1	1763489614
-99020	4	81380	1	1763489614
-99021	4	81381	1	1763489614
-99022	4	81382	1	1763489614
-99023	4	81383	1	1763489614
-99024	4	81384	1	1763489614
-99025	4	81385	1	1763489614
-99026	4	81386	1	1763489614
-99027	4	81387	1	1763489614
-99028	4	81388	1	1763489614
-99029	4	81389	1	1763489614
-99030	4	81390	1	1763489614
-99031	4	81391	1	1763489614
-99032	4	81392	1	1763489614
-99033	4	81393	1	1763489614
-99034	4	81394	1	1763489614
-99035	4	81395	1	1763489614
-99036	4	81396	1	1763489614
-99037	4	81397	1	1763489614
-99038	4	81398	1	1763489614
-99039	4	81399	1	1763489614
-99040	4	81400	1	1763489614
-99041	4	81401	1	1763489614
-99042	4	81402	1	1763489614
-99043	4	81403	1	1763489614
-99044	4	81404	1	1763489614
-99045	4	81405	1	1763489614
-99046	4	81406	1	1763489614
-99047	4	81407	1	1763489614
-99048	4	81408	1	1763489614
-99049	4	81409	1	1763489614
-99050	4	81410	1	1763489614
-99051	4	81411	1	1763489614
-99052	4	81412	1	1763489614
-99053	4	81413	1	1763489614
-99054	4	81414	1	1763489614
-99055	4	81415	1	1763489614
-99056	4	81416	1	1763489614
-99057	4	81417	1	1763489614
-99058	4	81418	1	1763489614
-99059	4	81419	1	1763489614
-99060	4	81420	1	1763489614
-99061	4	81421	1	1763489614
-99062	4	81422	1	1763489614
-99063	4	81423	1	1763489614
-99064	4	81424	1	1763489614
-99065	4	81425	1	1763489614
-99066	4	81426	1	1763489614
-99067	4	81427	1	1763489614
-99068	4	81428	1	1763489614
-99069	4	81429	1	1763489614
-99070	4	81430	1	1763489614
-99071	4	81431	1	1763489614
-99072	4	81432	1	1763489614
-99073	4	81433	1	1763489614
-99074	4	81434	1	1763489614
-99075	4	81435	1	1763489614
-99076	4	81436	1	1763489614
-99077	5	32411	1	1763489614
-99078	5	32412	1	1763489614
-99079	5	32413	1	1763489614
-99080	5	32414	1	1763489614
-99081	5	32415	1	1763489614
-99082	5	32416	1	1763489614
-99083	5	32417	1	1763489614
-99084	5	32418	1	1763489614
-99085	5	32419	1	1763489614
-99086	5	32420	1	1763489614
-99087	5	32421	1	1763489614
-99088	5	32422	1	1763489614
-99089	5	32423	1	1763489614
-99090	5	32424	1	1763489614
-99091	5	32425	1	1763489614
-99092	7	48205	1	1763489614
-99093	7	48206	1	1763489614
-99094	7	48207	1	1763489614
-99095	7	48208	1	1763489614
-99096	7	48209	1	1763489614
-99097	7	48210	1	1763489614
-99098	7	48211	1	1763489614
-99099	7	48212	1	1763489614
-99100	7	48213	1	1763489614
-99101	7	48214	1	1763489614
-99102	7	48215	1	1763489614
-99103	7	48216	1	1763489614
-99104	7	48217	1	1763489614
-99105	7	48218	1	1763489614
-99106	7	48219	1	1763489614
-99107	7	48220	1	1763489614
-99108	7	48221	1	1763489614
-99109	7	48222	1	1763489614
-99110	6	20009	1	1763489614
-99111	6	20010	1	1763489614
-99112	6	20011	1	1763489614
-99113	6	20012	1	1763489614
-99114	6	20013	1	1763489614
-99115	6	20014	1	1763489614
-99116	6	20015	1	1763489614
-99117	6	20016	1	1763489614
-99118	6	20017	1	1763489614
-99119	6	20018	1	1763489614
-99120	6	20019	1	1763489614
-99121	6	20020	1	1763489614
-99122	6	20021	1	1763489614
-99123	6	20022	1	1763489614
-99124	6	20023	1	1763489614
-99125	6	20024	1	1763489614
-99126	6	20025	1	1763489614
-99127	6	20026	1	1763489614
-99128	6	20027	1	1763489614
-99129	6	20028	1	1763489614
-99130	6	20029	1	1763489614
-99131	6	20030	1	1763489614
-99132	6	20031	1	1763489614
-99133	6	20032	1	1763489614
-99134	6	20033	1	1763489614
-99135	6	20034	1	1763489614
-99136	6	20035	1	1763489614
-99137	6	20036	1	1763489614
-99138	6	20037	1	1763489614
-99139	6	20038	1	1763489614
-99141	5	32409	2	1763489763
-98905	5	13476	2	1763489441
-98906	5	13477	2	1763489442
+98913	5	23225	2	1763606730
+98958	5	32409	2	1763606889
+98914	5	23226	2	1763606731
+98915	5	13476	2	1763606742
+98916	5	13477	2	1763606743
+98917	5	13483	2	1763606749
+98959	5	22391	2	1763606907
+98918	1	10770	1	1763606821
+98919	1	10770	2	1763606821
+98920	11	1	1	1763606821
+98921	3	69077	1	1763606821
+98922	3	69078	1	1763606821
+98923	3	69079	1	1763606821
+98924	13	1	1	1763606821
+98925	13	2	1	1763606821
+98926	13	3	1	1763606821
+98927	14	1	1	1763606821
+98928	3	69080	1	1763606821
+98929	3	69081	1	1763606821
+98930	3	69082	1	1763606821
+98931	16	1	1	1763606821
+98932	16	2	1	1763606821
+98933	16	3	1	1763606821
+98934	5	32408	1	1763606821
+98935	7	48201	1	1763606821
+98936	1	10771	1	1763606858
+98937	1	10771	2	1763606858
+98938	11	2	1	1763606858
+98939	3	69083	1	1763606858
+98940	3	69084	1	1763606858
+98941	3	69085	1	1763606858
+98942	13	4	1	1763606858
+98943	13	5	1	1763606858
+98944	13	6	1	1763606858
+98945	14	2	1	1763606858
+98946	3	69086	1	1763606858
+98947	3	69087	1	1763606858
+98948	3	69088	1	1763606858
+98949	16	4	1	1763606858
+98950	16	5	1	1763606858
+98951	16	6	1	1763606858
+98952	5	32409	1	1763606858
+98953	7	48202	1	1763606858
+98954	3	69089	1	1763606858
+98955	5	32410	1	1763606858
+98956	7	48203	1	1763606858
+98957	7	48204	1	1763606858
+98960	1	10084	2	1763606913
+98961	1	10084	2	1763606913
+98962	5	22394	2	1763606984
+98963	5	22395	2	1763606984
+98964	5	22392	2	1763606984
+98965	5	22394	2	1763606984
+98987	5	22395	2	1763606984
+99018	5	22395	2	1763606984
+98966	3	69090	1	1763606984
+98967	3	69091	1	1763606984
+98968	3	69092	1	1763606984
+98969	3	69093	1	1763606984
+98970	3	69094	1	1763606984
+98971	3	69095	1	1763606984
+98972	3	69096	1	1763606984
+98973	3	69097	1	1763606984
+98974	3	69098	1	1763606984
+98975	3	69099	1	1763606984
+98976	3	69100	1	1763606984
+98977	3	69101	1	1763606984
+98978	3	69102	1	1763606984
+98979	3	69103	1	1763606984
+98980	3	69104	1	1763606984
+98981	3	69105	1	1763606984
+98982	3	69106	1	1763606984
+98983	3	69107	1	1763606984
+98984	3	69108	1	1763606984
+98985	3	69109	1	1763606984
+98986	3	69110	1	1763606984
+98988	8	132238	1	1763606984
+98989	8	132239	1	1763606984
+98990	8	132240	1	1763606984
+98991	8	132241	1	1763606984
+98992	8	132242	1	1763606984
+98993	8	132243	1	1763606984
+98994	8	132244	1	1763606984
+98995	8	132245	1	1763606984
+98996	8	132246	1	1763606984
+98997	8	132247	1	1763606984
+98998	8	132248	1	1763606984
+98999	8	132249	1	1763606984
+99000	8	132250	1	1763606984
+99001	8	132251	1	1763606984
+99002	8	132252	1	1763606984
+99003	8	132253	1	1763606984
+99004	8	132254	1	1763606984
+99005	8	132255	1	1763606984
+99006	8	132256	1	1763606984
+99007	8	132257	1	1763606984
+99008	8	132258	1	1763606984
+99009	8	132259	1	1763606984
+99010	8	132260	1	1763606984
+99011	8	132261	1	1763606984
+99012	4	81371	1	1763606984
+99013	4	81372	1	1763606984
+99014	4	81373	1	1763606984
+99015	4	81374	1	1763606984
+99016	4	81375	1	1763606984
+99017	4	81376	1	1763606984
+99019	4	81377	1	1763606984
+99020	4	81378	1	1763606984
+99021	4	81379	1	1763606984
+99022	4	81380	1	1763606984
+99023	4	81381	1	1763606984
+99024	4	81382	1	1763606984
+99025	4	81383	1	1763606984
+99026	4	81384	1	1763606984
+99027	4	81385	1	1763606984
+99028	4	81386	1	1763606984
+99029	4	81387	1	1763606984
+99030	4	81388	1	1763606984
+99031	4	81389	1	1763606984
+99032	4	81390	1	1763606984
+99033	4	81391	1	1763606984
+99034	4	81392	1	1763606984
+99035	4	81393	1	1763606984
+99036	4	81394	1	1763606984
+99037	4	81395	1	1763606984
+99038	4	81396	1	1763606984
+99039	4	81397	1	1763606984
+99040	4	81398	1	1763606984
+99041	4	81399	1	1763606984
+99042	4	81400	1	1763606984
+99043	4	81401	1	1763606984
+99044	4	81402	1	1763606984
+99045	4	81403	1	1763606984
+99046	4	81404	1	1763606984
+99047	4	81405	1	1763606984
+99048	4	81406	1	1763606984
+99049	4	81407	1	1763606984
+99050	4	81408	1	1763606984
+99051	4	81409	1	1763606984
+99052	4	81410	1	1763606984
+99053	4	81411	1	1763606984
+99054	4	81412	1	1763606984
+99055	4	81413	1	1763606984
+99056	4	81414	1	1763606984
+99057	4	81415	1	1763606984
+99058	4	81416	1	1763606984
+99059	4	81417	1	1763606984
+99060	4	81418	1	1763606984
+99061	4	81419	1	1763606984
+99062	4	81420	1	1763606984
+99063	4	81421	1	1763606984
+99064	4	81422	1	1763606984
+99065	4	81423	1	1763606984
+99066	4	81424	1	1763606984
+99067	4	81425	1	1763606984
+99068	4	81426	1	1763606984
+99069	4	81427	1	1763606984
+99070	4	81428	1	1763606984
+99071	4	81429	1	1763606984
+99072	4	81430	1	1763606984
+99073	4	81431	1	1763606984
+99074	4	81432	1	1763606984
+99075	4	81433	1	1763606984
+99076	4	81434	1	1763606984
+99077	4	81435	1	1763606984
+99078	4	81436	1	1763606984
+99079	5	32411	1	1763606984
+99080	5	32412	1	1763606984
+99081	5	32413	1	1763606984
+99082	5	32414	1	1763606984
+99083	5	32415	1	1763606984
+99084	5	32416	1	1763606984
+99085	5	32417	1	1763606984
+99086	5	32418	1	1763606984
+99087	5	32419	1	1763606984
+99088	5	32420	1	1763606984
+99089	5	32421	1	1763606984
+99090	5	32422	1	1763606984
+99091	5	32423	1	1763606984
+99092	5	32424	1	1763606984
+99093	5	32425	1	1763606984
+99094	7	48205	1	1763606984
+99095	7	48206	1	1763606984
+99096	7	48207	1	1763606984
+99097	7	48208	1	1763606984
+99098	7	48209	1	1763606984
+99099	7	48210	1	1763606984
+99100	7	48211	1	1763606984
+99101	7	48212	1	1763606984
+99102	7	48213	1	1763606984
+99103	7	48214	1	1763606984
+99104	7	48215	1	1763606984
+99105	7	48216	1	1763606984
+99106	7	48217	1	1763606984
+99107	7	48218	1	1763606984
+99108	7	48219	1	1763606984
+99109	7	48220	1	1763606984
+99110	7	48221	1	1763606984
+99111	7	48222	1	1763606984
+99112	6	20009	1	1763606984
+99113	6	20010	1	1763606984
+99114	6	20011	1	1763606984
+99115	6	20012	1	1763606984
+99116	6	20013	1	1763606984
+99117	6	20014	1	1763606984
+99118	6	20015	1	1763606984
+99119	6	20016	1	1763606984
+99120	6	20017	1	1763606984
+99121	6	20018	1	1763606984
+99122	6	20019	1	1763606984
+99123	6	20020	1	1763606984
+99124	6	20021	1	1763606984
+99125	6	20022	1	1763606984
+99126	6	20023	1	1763606984
+99127	6	20024	1	1763606984
+99128	6	20025	1	1763606984
+99129	6	20026	1	1763606984
+99130	6	20027	1	1763606984
+99131	6	20028	1	1763606984
+99132	6	20029	1	1763606984
+99133	6	20030	1	1763606984
+99134	6	20031	1	1763606984
+99135	6	20032	1	1763606984
+99136	6	20033	1	1763606984
+99137	6	20034	1	1763606984
+99138	6	20035	1	1763606984
+99139	6	20036	1	1763606984
+99140	6	20037	1	1763606984
+99141	6	20038	1	1763606984
+99142	5	22391	2	1763607027
+98905	5	13482	2	1763606688
+98906	5	13563	2	1763606688
+98907	5	13436	2	1763606689
+98908	5	13483	2	1763606689
+98909	5	13537	2	1763606697
+98910	5	18983	2	1763606697
+98911	5	18533	2	1763606698
+98912	5	18532	2	1763606699
 \.
 
 
@@ -6184,8 +6185,8 @@ COPY public.escalations (escalationid, actionid, triggerid, eventid, r_eventid, 
 --
 
 COPY public.event_recovery (eventid, r_eventid, c_eventid, correlationid, userid) FROM stdin;
-18	26	\N	\N	\N
-24	32	\N	\N	\N
+7	24	\N	\N	\N
+26	32	\N	\N	\N
 \.
 
 
@@ -6210,14 +6211,28 @@ COPY public.event_symptom (eventid, cause_eventid) FROM stdin;
 --
 
 COPY public.event_tag (eventtagid, eventid, tag, value) FROM stdin;
-1	18	scope	availability
-2	18	component	system
-3	18	class	os
-4	18	target	linux
-5	26	scope	availability
-6	26	component	system
-7	26	class	os
-8	26	target	linux
+1	7	scope	performance
+2	7	component	internal-process
+3	7	class	software
+4	7	target	server
+5	7	target	zabbix
+6	7	subclass	logging
+7	7	subclass	monitoring
+8	24	scope	performance
+9	24	component	internal-process
+10	24	class	software
+11	24	target	server
+12	24	target	zabbix
+13	24	subclass	logging
+14	24	subclass	monitoring
+15	26	scope	availability
+16	26	component	system
+17	26	class	os
+18	26	target	linux
+19	32	scope	availability
+20	32	component	system
+21	32	class	os
+22	32	target	linux
 \.
 
 
@@ -6226,10 +6241,11 @@ COPY public.event_tag (eventtagid, eventid, tag, value) FROM stdin;
 --
 
 COPY public.events (eventid, source, object, objectid, clock, value, acknowledged, ns, name, severity) FROM stdin;
-18	0	0	22391	1763489486	1	0	363393556	Linux: Zabbix agent is not available (for 3m)	3
-24	0	0	32409	1763489589	1	0	977102685	The website stopped working	4
-26	0	0	22391	1763489606	0	0	259917226	Linux: Zabbix agent is not available (for 3m)	0
-32	0	0	32409	1763489762	0	0	532554862	The website stopped working	0
+7	0	0	13483	1763606688	1	0	686967127	Zabbix server: Utilization of timer processes over 75%	3
+24	0	0	13483	1763606748	0	0	874289905	Zabbix server: Utilization of timer processes over 75%	0
+25	0	0	32409	1763606889	1	0	57670211	The website stopped working	4
+26	0	0	22391	1763606906	1	0	728181350	Linux: Zabbix agent is not available (for 3m)	3
+32	0	0	22391	1763607026	0	0	530523885	Linux: Zabbix agent is not available (for 3m)	0
 \.
 
 
@@ -17077,12 +17093,12 @@ COPY public.globalvars (name, value) FROM stdin;
 --
 
 COPY public.graph_discovery (graphid, parent_graphid, lastcheck, ts_delete, status) FROM stdin;
-5217	4972	1763489614	0	0
-5218	4972	1763489614	0	0
-5219	4972	1763489614	0	0
-5220	4973	1763489614	0	0
-5221	4973	1763489614	0	0
-5222	4973	1763489614	0	0
+5217	4972	1763606983	0	0
+5218	4972	1763606983	0	0
+5219	4972	1763606983	0	0
+5220	4973	1763606983	0	0
+5221	4973	1763606983	0	0
+5222	4973	1763606983	0	0
 \.
 
 
@@ -24158,7 +24174,7 @@ COPY public.group_prototype (group_prototypeid, hostid, name, groupid, templatei
 --
 
 COPY public.ha_node (ha_nodeid, name, address, port, lastaccess, status, ha_sessionid) FROM stdin;
-cmi4w2qp900010upm0b7dy5mq		localhost	10051	1763489861	3	cmi4w2qj2000001pmo7zh5jnm
+cmi6tvw4l00010vs0p3b15pvf		localhost	10051	1763607095	3	cmi6tvw1v000001s0uyqoqqbh
 \.
 
 
@@ -24215,519 +24231,431 @@ COPY public.hgset_group (hgsetid, groupid) FROM stdin;
 --
 
 COPY public.history (itemid, clock, value, ns) FROM stdin;
-23256	1763489436	0	167624589
-28536	1763489436	0	167650338
-23257	1763489437	25.185185185185187	176849868
-45517	1763489437	0	172576986
-23258	1763489438	0	189827613
-28538	1763489438	0	189836399
-45518	1763489438	0	189806143
-23259	1763489439	0	195728368
-23260	1763489440	0.1984126984126984	196638334
-23620	1763489440	0.21487286450420448	196667759
-39823	1763489443	0.865265760197775	207048930
-23264	1763489444	0.6243114212265883	210095419
-23265	1763489445	3.9309683604985617	210973334
-23266	1763489446	0	215137413
-25667	1763489447	0.0835421888053467	219254233
-23268	1763489448	3.451043338683788	220734727
-25668	1763489448	0	220975679
-23269	1763489449	2.0752089136490253	223493181
-23270	1763489450	0.13271400132714	230334900
-25371	1763489451	1.4267185473411155	235927622
-23273	1763489453	24.044513702392578	242903839
-23274	1763489454	0	244189840
-23275	1763489455	0.4255708772940483	244981144
-35275	1763489455	0	244966366
-23276	1763489456	0.08563995361328125	249735409
-35277	1763489457	0	253055093
-47460	1763489460	0.03990422984836393	271583738
-47461	1763489461	0.15255530129672007	273621799
-47462	1763489462	0.11057869517139697	278592159
-29823	1763489463	0.07077140835102619	286055876
-47463	1763489463	0	286031000
-45498	1763489478	0.3989673785496362	317575870
-45499	1763489479	0	322044470
-23664	1763489484	0.7074994946432182	356591079
-33024	1763489484	0	356613982
-33025	1763489485	0	357915333
-33026	1763489486	0.3913894324853229	363355434
-33027	1763489487	0.5347593582887701	369239221
-46048	1763489488	0	378432105
-23252	1763489492	0	389141096
-23253	1763489493	1.0564599930723935	393767612
-23256	1763489496	0.8701586759938577	403792029
-28536	1763489496	0.01688333614722269	403806917
-23257	1763489497	0.5341296210623712	406093264
-45517	1763489497	0.01694053870913095	406068177
-23258	1763489498	0	411116413
-28538	1763489498	0.08476012883539583	411122684
-45518	1763489498	0	410416992
-23259	1763489499	0	416626255
-23260	1763489500	0	418628409
-23620	1763489500	0.29221946597464826	418610966
-39823	1763489503	0	450581064
-23264	1763489504	0.016728935482072157	452085637
-23265	1763489505	0	454917917
-23625	1763489505	0.9129548287578062	454934448
-23266	1763489506	0.016886187098953058	456665765
-25667	1763489507	0.08512087163772557	458535260
-23268	1763489508	0.0336417157275021	477515772
-23628	1763489508	0.03319127150437934	477501766
-25668	1763489508	0	477476137
-23269	1763489509	0.016893033313061693	482512446
-23270	1763489510	0	490579177
-25371	1763489511	0	491378217
-10073	1763489513	0.7136813893709332	493771208
-23273	1763489513	24.047565460205078	493910335
-10074	1763489514	0.016597060078538124	495783106
-23274	1763489514	0	495766886
-10075	1763489515	0	497349243
-23275	1763489515	0.4255708772940483	500184841
-35275	1763489515	0.3036949552893538	500179882
-46315	1763489515	0.8795912310974862	500167929
-10076	1763489516	0.11616584332903807	506892688
-23276	1763489516	0.1422882080078125	506900062
-10077	1763489517	0.06637996951942687	510409302
-23277	1763489517	0.9791333140402726	510434008
-35277	1763489517	0.03430531732418525	510394594
-10078	1763489518	0.19913959401833142	516709517
-47460	1763489520	0	518311440
-47461	1763489521	0	525422735
-47462	1763489522	0.08438818565400844	533519758
-29823	1763489523	0.1512350865400773	534321502
-47463	1763489523	0	534338554
-51791	1763489526	22.724338803342196	542855158
-68778	1763489526	0	542855158
-68779	1763489526	0	542855158
-68780	1763489526	0.2655875974094048	542855158
-45498	1763489538	0	564956962
-45499	1763489539	0	568744881
-23664	1763489544	0.06767044493317544	601394648
-33024	1763489544	0	601412071
-33025	1763489545	0	604412903
-33026	1763489546	0.04999166805532411	610367761
-33027	1763489547	0.0033846674564224064	615279490
-46048	1763489548	0	617402285
-23252	1763489552	0	679106305
-23253	1763489553	1.4568863289852618	704261886
-23256	1763489556	0.2694509936005389	715697499
-28536	1763489556	0	715712017
-23257	1763489557	0.46930492135971585	720439682
-45517	1763489557	0	720412361
-23258	1763489558	0	727643274
-28538	1763489558	0	727658223
-45518	1763489558	0	727663893
-23259	1763489559	0	729464424
-23260	1763489560	0	736668764
-23620	1763489560	0.3032826050259078	736690285
-39823	1763489563	0.01665278934221482	745095155
-23264	1763489564	0	748257815
-23265	1763489565	0	749861382
-23625	1763489565	1.6419287840306944	749875960
-23266	1763489566	0	753466903
-25667	1763489567	0.08433125316242199	754586633
-23268	1763489568	0.03374388392103931	761113851
-23628	1763489568	0	761137466
-25668	1763489568	0.0010541406645302748	770434229
-23269	1763489569	0.006729475100942127	775375195
-23270	1763489570	0	776379457
-25371	1763489571	0.03361909564632711	785090211
-10073	1763489573	0.9121754381450276	789189940
-23273	1763489573	24.095654487609863	789271984
-10074	1763489574	0	791141297
-23274	1763489574	0	791124827
-10075	1763489575	0	792805163
-23275	1763489575	0.4255708772940483	793072013
-35275	1763489575	0	792790335
-46315	1763489575	1.0449023967240492	792880624
-10076	1763489576	0.13269351395928303	796199688
-23276	1763489576	0.16956329345703125	796112344
-10077	1763489577	0.0663414565268376	804533209
-23277	1763489577	1.1112182389070582	804620743
-35277	1763489577	0.03317299718029524	804613740
-10078	1763489578	0.1824302213400501	813736617
-47460	1763489580	0	820090683
-47461	1763489581	0.03386960203217612	824473761
-47462	1763489582	0.06746500252993759	827362449
-29823	1763489583	0.1008233910267182	829428944
-47463	1763489583	0	829413245
-51791	1763489586	22.681743968662627	899766068
-68778	1763489586	0	899766068
-68779	1763489586	0	899766068
-68780	1763489586	0.2650897761129306	899766068
-45498	1763489598	0	185414644
-45499	1763489599	0	190277432
-33025	1763489605	0	244004329
-33026	1763489606	0.0169061707523246	259939338
-33027	1763489607	0	260911306
-46048	1763489608	0	264744119
-23252	1763489612	0	272803191
-23253	1763489613	0.639300134589502	274991814
-42230	1763489614	5.604177	135227915
-42246	1763489614	0	135490878
-42247	1763489614	5.254836	135520183
-42248	1763489614	0	134192934
-42259	1763489614	3.038086	134251123
-42264	1763489614	79.241745	135330848
-42269	1763489614	20.758255000000005	135330848
-42229	1763489614	9.560933	138678505
-42244	1763489614	34.739015	143255207
-42258	1763489614	0.33831	143199502
-42262	1763489614	0	145702767
-42263	1763489614	0	143282568
-42265	1763489614	0	143386413
-42270	1763489614	65.260985	143255207
-42236	1763489614	85.24238	150336666
-42249	1763489614	2.664062	150281212
-23256	1763489616	0.2690884628321561	284199886
-28536	1763489616	0	284182804
-69094	1763489617	57.347195	161993058
-69096	1763489617	86.182658	161993058
-69101	1763489617	57.347195	161993058
-69103	1763489617	86.182658	161993058
-69108	1763489617	57.347195	161993058
-69110	1763489617	86.182658	161993058
-69083	1763489589	0	977102685
-23664	1763489604	0.08305647840531562	226797333
-33024	1763489604	0	226818342
-42257	1763489604	4.549316	243005655
-23257	1763489617	0.4973253092611167	291340951
-45517	1763489617	0	288217214
-23258	1763489618	0	294632433
-28538	1763489618	0.13438602385351922	294627103
-45518	1763489618	0.016963528413910092	294605312
-23259	1763489619	12.03020134228188	297863784
-23260	1763489620	0	299120128
-23620	1763489620	0.3871144949057106	299134845
-39823	1763489623	0	310285656
-23264	1763489624	0	330041291
-23265	1763489625	0.016644474034620507	333323676
-23625	1763489625	2.9202732961522475	333340367
-23266	1763489626	0	355429768
-25667	1763489627	0.10063737001006373	360734145
-23268	1763489628	0.03341687552213868	369355762
-23628	1763489628	0.08388252360522541	368309319
-25668	1763489628	0.0032396227962990833	370562404
-42229	1763489629	9.47226	119110882
-23269	1763489629	0.013448090371167294	371873467
-42230	1763489630	5.059047	132631637
-23270	1763489630	0	372214653
-25371	1763489631	0.01675603217158177	376122344
-10073	1763489633	1.3592472201996042	380998403
-23273	1763489633	24.2020845413208	381071440
-10074	1763489634	0.016779775492891957	386694314
-23274	1763489634	0	386680568
-23275	1763489635	0.42290032943115424	388900526
-35275	1763489635	0	388921675
-10075	1763489635	0	388926154
-46315	1763489635	2.013585844850815	388055226
-10076	1763489636	0.5873055739464726	390389753
-23276	1763489636	0.2742767333984375	390403970
-42236	1763489636	86.449048	104800939
-10077	1763489637	0.15104026167101034	391294384
-23277	1763489637	2.131352624256081	391194337
-35277	1763489637	0.017064846416382253	391285668
-10078	1763489638	0.18462247044439165	394783136
-47460	1763489640	0	403957875
-47461	1763489641	0	409215003
-47462	1763489642	0.03356831151393085	415742243
-29823	1763489643	0.15077902496230525	431848716
-47463	1763489643	0	431864786
-42244	1763489644	51.596521	118764162
-42270	1763489644	48.403479	118764162
-42246	1763489646	0	104237527
-51791	1763489646	280.8684339017518	440098770
-68778	1763489646	0	440098770
-68779	1763489646	0	440098770
-68780	1763489646	0.43667878260153964	440098770
-42247	1763489647	4.736934	131736187
-42248	1763489648	0	147641572
-42249	1763489649	2.456543	112367265
-69083	1763489649	0	234545240
-42256	1763489656	2589.7193523141614	157114665
-42257	1763489657	4.133789	112407752
-42258	1763489658	1.381586	162640587
-45498	1763489658	0	478203348
-42259	1763489659	2.980957	108087501
-45499	1763489659	0	526682183
-42261	1763489661	2068.5656808566973	126997730
-42262	1763489662	0	117544784
-42263	1763489663	0	123231558
-42264	1763489664	85.239478	98641668
-42269	1763489664	14.760521999999995	98641668
-23664	1763489664	0.05077860528097495	537267202
-33024	1763489664	0	537282621
-42265	1763489665	0	144121900
-33025	1763489665	0	548071431
-33026	1763489666	0	552289390
-33027	1763489667	0	568438052
-46048	1763489668	0	576720352
-23252	1763489672	0	614038710
-23253	1763489673	0.6055508830950378	625553542
-23256	1763489676	0.26986001011975036	660058454
-28536	1763489676	0	660073733
-69094	1763489677	57.347363	111397642
-69096	1763489677	86.182481	111397642
-69101	1763489677	57.347363	111397642
-69103	1763489677	86.182481	111397642
-69108	1763489677	57.347363	111397642
-69110	1763489677	86.182481	111397642
-23257	1763489677	0.5573147561747942	666384076
-45517	1763489677	0.2500416736122687	666376913
-23258	1763489678	0	668471310
-28538	1763489678	0	668485526
-45518	1763489678	0.016663889351774704	668491167
-23259	1763489679	11.668355285376562	670090566
-23260	1763489680	0	676563273
-23620	1763489680	0.4000850717244287	676578061
-39823	1763489683	0	695068934
-23264	1763489684	0	705524084
-23265	1763489685	0	711672610
-23625	1763489685	4.024621631470262	711687017
-23266	1763489686	0.01682085786375105	715007261
-25667	1763489687	0.1336675020885547	716049347
-23268	1763489688	0.01678133915086424	718495692
-23628	1763489688	0.01656995332300437	718509498
-25668	1763489688	0	718469703
-42229	1763489689	3.423952	122591628
-23269	1763489689	0.0033518804049071527	719074683
-42230	1763489690	1.584974	144195002
-23270	1763489690	0	729015049
-25371	1763489691	0.0335795836131632	734801589
-10073	1763489693	1.341760853766171	749431252
-23273	1763489693	24.202513694763184	749466789
-10074	1763489694	0.04969690761934757	752623377
-23274	1763489694	0	752652632
-10075	1763489695	0	754040294
-23275	1763489695	0.42404484994382313	754110676
-35275	1763489695	0	754026729
-46315	1763489695	2.004437329134117	754123170
-42236	1763489696	86.449048	131489753
-10076	1763489696	0.5632235632731052	757182297
-23276	1763489696	0.28057098388671875	757167288
-35277	1763489697	0.03367003367003367	767455521
-10077	1763489697	0.13250281174043063	767371653
-23277	1763489697	2.103475493278049	767462283
-10078	1763489698	0.18219432283486484	769880608
-47460	1763489700	0	806117517
-47461	1763489701	0	867301747
-47462	1763489702	0.050462573591253154	878363541
-29823	1763489703	0.06828269033799932	881333700
-47463	1763489703	0	881316517
-42244	1763489704	51.640322	119121078
-42270	1763489704	48.359678	119121078
-42246	1763489706	0	129208916
-51791	1763489706	151.20713186522093	900209925
-68778	1763489706	0	900209925
-68779	1763489706	0	900209925
-68780	1763489706	0.3804161051083003	900209925
-42247	1763489707	2.079278	137687564
-42248	1763489708	0	111792758
-42249	1763489709	0.958496	112241038
-42257	1763489717	3.393555	163599843
-42258	1763489718	0.095576	133012346
-42259	1763489719	2.796875	120583322
-69083	1763489709	0	795122129
-42256	1763489716	2082.9821914886234	114900435
-45498	1763489718	0	924910101
-45499	1763489719	0	931462574
-42261	1763489721	1536.8664700597546	109437191
-42262	1763489722	0	117442210
-42263	1763489723	0	161878205
-42264	1763489724	93.245373	152484471
-42269	1763489724	6.754626999999999	152484471
-23664	1763489724	0.01690045631232043	939324622
-33024	1763489724	0	939303032
-42265	1763489725	0	129599657
-33025	1763489725	0	947674183
-33026	1763489727	0	3144725
-33027	1763489727	0.0033791775081945053	3149985
-46048	1763489728	0	41398216
-23252	1763489732	0	50003482
-23253	1763489733	0.5047955577990914	58420305
-23256	1763489736	0.15182186234817813	65288859
-28536	1763489736	0	65305520
-23257	1763489737	0.43076143418218676	67358841
-45517	1763489737	0.3553299492385787	67338142
-69094	1763489737	57.347769	115366168
-69096	1763489737	86.182039	115366168
-69101	1763489737	57.347769	115366168
-69103	1763489737	86.182039	115366168
-69108	1763489737	57.347769	115366168
-69110	1763489737	86.182039	115366168
-23258	1763489738	0	70793276
-28538	1763489738	0	70771896
-45518	1763489738	0	70788147
-23259	1763489739	12.039517749497655	71909660
-23260	1763489740	0	73645444
-23620	1763489740	0.45253961032953843	73660362
-39823	1763489743	0	84534543
-23264	1763489744	0	85983685
-23265	1763489745	0	91138156
-23625	1763489745	5.0017289174898085	91154577
-23266	1763489746	0	93103681
-25667	1763489747	0.10104412260020208	100130747
-23268	1763489748	0.016980811682798438	111198933
-23628	1763489748	0	120390769
-25668	1763489748	0.014830704825426064	120368747
-23269	1763489749	0.0033790633236466853	123947367
-42229	1763489749	3.496875	142253565
-23270	1763489750	0	126286935
-42230	1763489750	1.687975	110329072
-25371	1763489751	0.0169548999660902	136961506
-10073	1763489753	1.3637213052448132	145731426
-23273	1763489753	24.202513694763184	145781470
-10074	1763489754	0.016835557061117373	150717326
-23274	1763489754	0	150969619
-23275	1763489755	0.4255708772940483	157572420
-35275	1763489755	0.016611295681063124	157568463
-10075	1763489755	0	157559796
-46315	1763489755	1.986418407508267	157519531
-10076	1763489756	0.5554675143566361	166597154
-23276	1763489756	0.28057098388671875	166608575
-42236	1763489756	86.455715	106856264
-35277	1763489757	0	182021145
-10077	1763489757	0.13464691024674882	182028739
-23277	1763489757	2.0533718803788137	181931316
-10078	1763489758	0.18505365674096583	212099658
-47460	1763489760	0	287671116
-47461	1763489761	0	290617581
-47462	1763489762	0.06731740154830024	303167374
-69083	1763489762	13734	532554862
-69087	1763489762	0.161496	530198814
-69088	1763489762	13734	530198814
-29823	1763489763	0.1000667111407605	309575130
-47463	1763489763	0	309558499
-42244	1763489764	51.928975	113604604
-42270	1763489764	48.071025	113604604
-42246	1763489766	0	114537122
-51791	1763489766	152.24332682104452	364228408
-68778	1763489766	0	364228408
-68779	1763489766	0	364228408
-68780	1763489766	0.369971632614932	364228408
-42247	1763489767	2.254654	103748351
-42248	1763489768	0	123696597
-42249	1763489769	0.931641	115979948
-42256	1763489776	2150.579597766493	148484002
-42257	1763489777	2.925781	126486258
-42258	1763489778	0.095435	114457773
-45498	1763489778	0	408458411
-42259	1763489779	2.699707	104761175
-45499	1763489779	0	418367797
-42261	1763489781	1831.838657536234	110900501
-42262	1763489782	0	99102529
-42263	1763489783	0	111428612
-42264	1763489784	88.93116	171401140
-42269	1763489784	11.068839999999994	171401140
-23664	1763489784	0.0497677504976775	424582250
-33024	1763489784	0	424566421
-42265	1763489785	0	158414419
-33025	1763489785	0	435742131
-33026	1763489786	0	438377384
-33027	1763489787	0.0033234736947057066	446985504
-46048	1763489788	0	450288869
-23252	1763489792	0	459992105
-23253	1763489793	0.8726296358449405	462995306
-23256	1763489796	0.26472534745201853	489160590
-28536	1763489796	0	489177793
-69094	1763489797	57.348068	156469120
-69096	1763489797	86.181198	156469120
-69101	1763489797	57.348068	156469120
-69103	1763489797	86.181198	156469120
-69108	1763489797	57.348068	156469120
-69110	1763489797	86.181198	156469120
-23257	1763489797	0.45973168387177665	493534452
-45517	1763489797	0.2498334443704197	497743835
-23258	1763489798	0	499055594
-28538	1763489798	0	499060854
-45518	1763489798	0.0333889816360601	499040696
-23259	1763489799	0.2853306478684122	501247695
-23260	1763489800	0	504473729
-23620	1763489800	0.4601693613993726	504490671
-39823	1763489803	0	566584733
-23264	1763489804	0	567875243
-23265	1763489805	0	569433655
-23625	1763489805	5.820270077693134	569447732
-23266	1763489806	0	569940214
-25667	1763489807	0.06724949562878278	570928257
-23268	1763489808	0	574822229
-23628	1763489808	0	574176457
-25668	1763489808	0.012630875653511363	574801580
-42229	1763489809	4.561233	111396772
-23269	1763489809	0.006712310377231843	576752108
-42230	1763489810	2.391199	132627012
-23270	1763489810	0	582499776
-25371	1763489811	0.06720430107526881	592068149
-10073	1763489813	1.3729663407579804	598779353
-23273	1763489813	24.202513694763184	599056612
-10074	1763489814	0	609099834
-23274	1763489814	0	609084455
-10075	1763489815	0	624079674
-23275	1763489815	0.42290032943115424	623182512
-35275	1763489815	0	623202469
-46315	1763489815	1.9845963703074767	623215123
-23276	1763489816	0.28057098388671875	645991081
-10076	1763489816	0.5621774465274616	645722046
-35277	1763489817	0.016786973308712438	655397431
-10077	1763489817	0.13228966620887833	655384136
-23277	1763489817	2.0670262238752235	655281173
-10078	1763489818	0.16541809774079805	664977164
-42244	1763489824	51.71286	121291841
-42270	1763489824	48.28714	121291841
-51791	1763489826	149.8938158516166	766987178
-68778	1763489826	0	766987178
-68779	1763489826	0	766987178
-68780	1763489826	0.36422177476646406	766987178
-42256	1763489836	2256.328009610019	112726534
-45498	1763489838	0	785150397
-45499	1763489839	0	803862345
-42261	1763489841	1675.6946473493908	203591111
-42263	1763489843	0	137764925
-42264	1763489844	92.265314	163939718
-42269	1763489844	7.734685999999996	163939718
-42265	1763489845	0	118697220
-33025	1763489845	0	811582681
-46048	1763489848	0	839385581
-23256	1763489856	0.2680515999329871	879389349
-28536	1763489856	0	879375113
-69094	1763489857	57.348402	162327334
-69096	1763489857	86.180756	162327334
-69101	1763489857	57.348402	162327334
-69103	1763489857	86.180756	162327334
-69108	1763489857	57.348402	162327334
-69110	1763489857	86.180756	162327334
-42236	1763489816	86.469048	100095521
-42246	1763489826	0	115363444
-42247	1763489827	2.867337	132544046
-42248	1763489828	0	114356151
-42249	1763489829	0.971191	112785255
-23664	1763489844	0.067374094660603	810512174
-33024	1763489844	0	810493559
-33026	1763489846	0	829269477
-23257	1763489857	0.39971978406890013	880815184
-45517	1763489857	0.28328611898017	880830753
-23258	1763489858	0	887510248
-28538	1763489858	0	887525637
-45518	1763489858	0.016849199663016005	887531197
-23259	1763489859	0.1979544704717915	894451463
-23260	1763489860	0	896155879
-23620	1763489860	0.5011792733997312	896133517
-47460	1763489820	0	705507494
-47461	1763489821	0	717846022
-47462	1763489822	0.1178252819390675	718989054
-69083	1763489822	19666	972095029
-69087	1763489822	0.112781	970286308
-69088	1763489822	19666	970286308
-29823	1763489823	0.06721559401781213	721228905
-47463	1763489823	0	721248021
-42257	1763489837	2.628906	108693081
-42258	1763489838	0.139078	128039189
-42259	1763489839	2.589355	103579673
-42262	1763489842	0	147387229
-33027	1763489847	0	833326795
-23252	1763489852	0	858290546
-23253	1763489853	0.6737880032867708	865477012
+25667	1763606687	0	681105370
+23268	1763606688	100	686967127
+25668	1763606688	0	689904089
+23269	1763606689	5.722326454033771	691714032
+23270	1763606690	0	733056569
+25371	1763606691	9.734513274336283	735178761
+23273	1763606693	24.043607711791992	800480826
+23274	1763606694	0	900793342
+23275	1763606695	0.4255708772940483	939650987
+35275	1763606695	0	939644622
+23276	1763606696	0.054168701171875	944997946
+35277	1763606698	0	41458941
+47460	1763606700	0.15117157974300832	87818393
+47461	1763606701	0.0715307582260372	141582864
+47462	1763606702	0.06915629322268327	160783392
+29823	1763606703	0.13012361743656473	164782424
+47463	1763606703	0	164756833
+45498	1763606718	0	232033394
+45499	1763606719	0	277729099
+23664	1763606724	0.5357621216180016	338181543
+33024	1763606724	0	338204848
+33025	1763606725	0	530827491
+33026	1763606726	0.44041450777202074	577665535
+33027	1763606727	0.3467921724052514	580157745
+46048	1763606728	0	596088843
+23252	1763606732	0	691659263
+23253	1763606733	1.3510568751361953	694807728
+23256	1763606736	0.4519309778142975	740218584
+28536	1763606736	0	752434651
+23257	1763606737	0.6491219242187893	757092784
+45517	1763606737	0	756713726
+23258	1763606738	0	768777849
+28538	1763606738	0.039401103230890466	768772045
+45518	1763606738	0	768757911
+23259	1763606739	0.39115978877371405	774466283
+23260	1763606740	0	779346514
+23620	1763606740	0.27905814537918433	779367645
+39823	1763606743	0.03526714865103157	828133180
+23264	1763606744	0.07545417609843869	828903037
+23265	1763606745	0.27327070879590093	832388842
+23266	1763606746	0	864696672
+25667	1763606747	0.04968532626697582	870661681
+23268	1763606748	0	874289905
+23628	1763606748	0.04984439891725648	874297062
+25668	1763606748	0	874260505
+23269	1763606749	0	875857893
+23270	1763606750	0.08237232289950576	877983394
+25371	1763606751	0.0667779632721202	880100776
+10073	1763606753	0.698291393733594	947255231
+23273	1763606753	24.047565460205078	948075736
+10074	1763606754	0.016652533012172906	951687311
+23274	1763606754	0	951672787
+10075	1763606755	0	956268211
+23275	1763606755	0.4255708772940483	956369551
+35275	1763606755	0.16647244880972198	955643451
+46315	1763606755	0.883090338972382	955666635
+23276	1763606756	0.14019012451171875	961127110
+10076	1763606756	0.13329766810928076	961008499
+10077	1763606757	0.0667489931337616	967422436
+23277	1763606757	0.9845238127016204	968912799
+35277	1763606757	0.01677289500167729	967407301
+10078	1763606758	0.16411655930290872	977312742
+47460	1763606760	0	980447487
+47461	1763606761	0	981302948
+47462	1763606762	0.08358408559010365	987287374
+29823	1763606763	0.0998003992015968	989107822
+47463	1763606763	0	989090311
+51791	1763606767	22.496735605999724	5231039
+68778	1763606767	0	5231039
+68779	1763606767	0	5231039
+68780	1763606767	0.26311971469005524	5231039
+45498	1763606778	0	139655837
+45499	1763606779	0	144660193
+23664	1763606784	0.033085194375516956	162967030
+33024	1763606784	0	162982245
+33025	1763606785	0	165771439
+33026	1763606786	0.016385384237260363	179324108
+33027	1763606787	0	180123163
+46048	1763606788	0	189929372
+23252	1763606792	0	209894698
+23253	1763606793	0.36315615714757343	213009313
+23256	1763606796	0.3107113654946852	218943106
+28536	1763606796	0	218960608
+23257	1763606797	0.2223045572434235	222638791
+45517	1763606797	0	222620668
+23258	1763606798	0	228759463
+28538	1763606798	0	228754110
+45518	1763606798	0	228739225
+23259	1763606799	0	232603087
+23260	1763606800	0	233764742
+23620	1763606800	0.29221946597464826	233746038
+39823	1763606803	0	245363705
+23264	1763606804	0	255716428
+23265	1763606805	0	264090031
+23625	1763606805	1.3629064643336923	264122528
+23266	1763606806	0	271947631
+25667	1763606807	0.049091801669121256	274174000
+23268	1763606808	0	275269069
+23628	1763606808	0	275149014
+25668	1763606808	0	276453236
+23269	1763606809	0.029471478158360077	313983285
+23270	1763606810	0	317613833
+25371	1763606811	0.016276041666666668	319511413
+10073	1763606813	0.9262622180238406	325689253
+23273	1763606813	24.047565460205078	325719665
+10074	1763606814	0	327906600
+23274	1763606814	0	327892777
+10075	1763606815	0	335178951
+23275	1763606815	0.4255708772940483	335273896
+35275	1763606815	0.016404199475065617	335251483
+46315	1763606815	1.0441297829639362	335258149
+10076	1763606816	0.11789015440266205	338316430
+23276	1763606816	0.1590728759765625	338309785
+10077	1763606817	0.06734312325195964	364726969
+23277	1763606817	1.1111449969181653	367101319
+35277	1763606817	0.04919645785503444	367093791
+10078	1763606818	0.1851981095532773	373167411
+47460	1763606820	0	382255929
+47461	1763606821	0	384651731
+47462	1763606822	0.03256798567008631	393252202
+29823	1763606823	0.09847365829640571	394333227
+47463	1763606823	0	394356542
+51791	1763606826	23.04674914178211	406233392
+68778	1763606826	0	406233392
+68779	1763606826	0	406233392
+68780	1763606826	0.26935572408218683	406233392
+45498	1763606838	0	428861586
+45499	1763606839	0	437058109
+23664	1763606844	0.05015045135406219	445054072
+33024	1763606844	0	445070641
+33025	1763606845	0	446252093
+33026	1763606846	0.017024174327545116	449058329
+33027	1763606847	0	449785644
+46048	1763606848	0	452967828
+23252	1763606852	0	460887189
+23253	1763606853	1.12152661533311	464324369
+23256	1763606856	0.3592814371257485	472159739
+28536	1763606856	0	472145436
+23257	1763606857	0.3185514292899656	473159721
+45517	1763606857	0	473144414
+23258	1763606858	0	482331886
+28538	1763606858	0	482304751
+45518	1763606858	0	482343072
+23259	1763606859	0	487242810
+23260	1763606860	0.01713208840157615	491783415
+23620	1763606860	0.32655334578890194	491799904
+39823	1763606863	0	499387980
+23264	1763606864	0	504710058
+23265	1763606865	0	507761424
+23625	1763606865	2.0251094667656147	507779477
+23266	1763606866	0	517184664
+25667	1763606867	0.06808510638297872	519853493
+23268	1763606868	0	526544699
+23628	1763606868	0	526560246
+25668	1763606868	0.001059322033898305	530801449
+23269	1763606869	0	555280769
+23270	1763606870	0	561490093
+25371	1763606871	0.1006036217303823	566449220
+10073	1763606873	0.9129399482805831	570615662
+23273	1763606873	24.137115478515625	570646214
+10074	1763606874	0	572685591
+23274	1763606874	0	572671828
+46315	1763606875	1.0291430992813244	579552692
+10075	1763606875	0	582428229
+23275	1763606875	0.42404484994382313	582414265
+35275	1763606875	0	582446372
+10076	1763606876	0.1161908125348346	584043672
+23276	1763606876	0.16956329345703125	584029538
+10077	1763606877	0.06642226243718433	585500144
+23277	1763606877	1.0794051370265167	585454716
+35277	1763606877	0.03375527426160337	585491684
+10078	1763606878	0.18267267478914134	590164905
+47460	1763606880	0	593201629
+47461	1763606881	0	597997301
+47462	1763606882	0.06755615605472048	601966172
+29823	1763606883	0.11729222520107238	604147445
+47463	1763606883	0	604131006
+51791	1763606886	22.73410862796301	624121078
+68778	1763606886	0	624121078
+68779	1763606886	0	624121078
+68780	1763606886	0.2657017808965728	624121078
+69083	1763606889	0	57670211
+45498	1763606898	0	652624501
+45499	1763606899	0	654359516
+23664	1763606904	0.08447372867038351	721360075
+33024	1763606904	0	721375992
+33025	1763606905	0	727302212
+33026	1763606906	0	728212695
+33027	1763606907	0	730615001
+46048	1763606908	0	732939715
+23252	1763606912	0	747998703
+23253	1763606913	1.1078915970683485	749560849
+23256	1763606916	0.30349013657056145	764583338
+28536	1763606916	0	764600629
+23257	1763606917	0.497030453645592	772488098
+45517	1763606917	0	770468379
+23258	1763606918	0	781022070
+28538	1763606918	0	781029458
+45518	1763606918	0.016761649346295676	777138235
+23259	1763606919	11.480413769713413	804484323
+23260	1763606920	0	806969133
+23620	1763606920	0.3366627659564322	806952543
+39823	1763606923	0	818174743
+23264	1763606924	0	831642370
+23265	1763606925	0	833727017
+23625	1763606925	2.8345270237665714	835304516
+23266	1763606926	0	840203471
+25667	1763606927	0	840954032
+23268	1763606928	0.033709758975223325	845050005
+23628	1763606928	0	844989101
+25668	1763606928	0	844971279
+23269	1763606929	0.01359064963305246	847158355
+23270	1763606930	0	851187978
+25371	1763606931	0.06844626967830253	960717832
+10073	1763606933	0.9271912975095201	968076413
+23273	1763606933	24.095702171325684	968107137
+10074	1763606934	0.016556233463099045	972896921
+23274	1763606934	0	972881143
+10075	1763606935	0	977115874
+23275	1763606935	0.42290032943115424	980068082
+35275	1763606935	0	980082787
+46315	1763606935	1.1092617129159688	980086867
+10076	1763606936	0.1655544110409566	987145813
+23276	1763606936	0.16956329345703125	987152480
+10077	1763606937	0.06622010483063986	990116087
+23277	1763606937	1.1919603366137768	990149225
+35277	1763606937	0.08383635144198524	990143401
+10078	1763606939	0.198613572058115	8996688
+47460	1763606940	0	19929947
+47461	1763606941	0.01694053870913095	31103907
+47462	1763606942	0.05047955577990914	33338574
+29823	1763606943	0.10265183917878529	35612667
+47463	1763606943	0	35630750
+51791	1763606946	23.03883320635199	45533080
+68778	1763606946	0	45533080
+68779	1763606946	0	45533080
+68780	1763606946	0.26926320767102396	45533080
+69083	1763606949	0	248441941
+45498	1763606958	0	109346184
+45499	1763606959	0	122509190
+23664	1763606964	0.08448800270361609	131863237
+33024	1763606964	0	131847740
+33025	1763606965	0	146426242
+33026	1763606966	0.06753334458889076	147448218
+33027	1763606967	0	152288986
+46048	1763606968	0	158497474
+23252	1763606972	0	174157415
+23253	1763606973	1.2491672218520986	178100614
+42230	1763606973	6.455667	701288153
+23256	1763606976	0.2528658125421443	189776948
+28536	1763606976	0.016823687752355317	189760820
+23257	1763606977	0.5304593104028965	198643851
+45517	1763606977	0	198628474
+23258	1763606978	0	200409148
+28538	1763606978	0	200394112
+45518	1763606978	0.0339097999321804	200415222
+23259	1763606979	11.269946808510639	204231270
+23260	1763606980	0	205578986
+23620	1763606980	0.3709966457706859	205560773
+39823	1763606983	0	265335608
+42229	1763606983	10.912871	703650762
+42236	1763606983	90.63749	703958221
+42244	1763606983	48.174988	704218418
+42246	1763606983	0	699221752
+42258	1763606983	0.44604	703893588
+42259	1763606983	2.34668	693809893
+42262	1763606983	0	699189204
+42265	1763606983	0	703749365
+42270	1763606983	51.825012	704218418
+42247	1763606983	5.847666	711089436
+42248	1763606983	0	715149250
+42257	1763606983	3.625488	703195924
+42263	1763606983	0	711042294
+42264	1763606983	76.443016	713350084
+42269	1763606983	23.556984	713350084
+42249	1763606983	4.333496	704096288
+23265	1763606985	0	281913662
+23625	1763606985	3.8521952250330753	281928226
+23266	1763606986	0	286155971
+25667	1763606987	0.05089058524173028	287892550
+23268	1763606988	0	289326412
+23628	1763606988	0.08411239955658213	289256847
+25668	1763606988	0.0010611205432937182	289712538
+23269	1763606989	0.02691065662002153	313374100
+23270	1763606990	0	314455385
+25371	1763606991	0.08376612497905847	318788428
+10073	1763606993	1.2633071640262143	336060808
+23273	1763606993	24.2020845413208	336087642
+10074	1763606994	0.016843866969658113	341686867
+23274	1763606994	0	341670318
+10075	1763606995	0	362465626
+23275	1763606995	0.42290032943115424	362459432
+35275	1763606995	0	363773807
+46315	1763606995	1.6672548561039384	359131191
+10076	1763606996	0.3873369936477593	366963329
+23276	1763606996	0.2742767333984375	369102530
+10077	1763606997	0.0841453631488687	411096791
+23277	1763606997	1.750225634056844	411059293
+35277	1763606997	0.06735140596059942	411090276
+10078	1763606998	0.1851626851227992	416214685
+47460	1763607000	0	474437429
+47461	1763607001	0.017035775127768313	477660471
+23264	1763606984	0	281123065
+42230	1763606990	4.479897	685346408
+42229	1763606989	8.56434	677229585
+42236	1763606996	90.63749	711344640
+47462	1763607002	0.08555783709787816	478728023
+29823	1763607003	0.08373806732540613	481248309
+47463	1763607003	0	481233515
+42244	1763607004	48.337624	680606098
+42270	1763607004	51.662376	680606098
+51791	1763607006	151.18897568398822	493062132
+68778	1763607006	0	493062132
+68779	1763607006	0	493062132
+68780	1763607006	0.38049528840482866	493062132
+42246	1763607006	0	690986350
+42247	1763607007	4.182866	667180387
+42248	1763607008	0	708830112
+69083	1763607009	0	416910547
+42249	1763607009	3.334473	675487635
+42256	1763607016	2237.2233023359545	692627871
+42257	1763607017	3.398438	686877141
+42258	1763607018	0.217909	665354170
+45498	1763607018	0	508675148
+42259	1763607019	2.317871	679459610
+45499	1763607019	0	510474914
+42261	1763607021	1691.126156043702	682707934
+42262	1763607022	0	696278205
+42263	1763607023	0	684730603
+23664	1763607024	0.05069280162216965	515267306
+33024	1763607024	0	515250196
+42264	1763607024	87.80764	674248286
+42269	1763607024	12.192359999999994	674248286
+33025	1763607025	0	527718213
+42265	1763607025	0	694452834
+33026	1763607026	0.033921302578018994	530506193
+33027	1763607027	0	535869770
+46048	1763607028	0	543118596
+23252	1763607032	0	551104965
+23253	1763607033	0.6723819129265423	584694031
+23256	1763607036	0.28576231299378047	593323694
+28536	1763607036	0	593306583
+23257	1763607037	0.46685733512786004	610251815
+45517	1763607037	0.24987506246876562	607992499
+69094	1763607037	59.173108	689808648
+69096	1763607037	86.072397	689808648
+69101	1763607037	59.173108	689808648
+69103	1763607037	86.072397	689808648
+69108	1763607037	59.173108	689808648
+69110	1763607037	86.072397	689808648
+23258	1763607038	0	619286644
+28538	1763607038	0.03362474781439139	619683425
+45518	1763607038	0.03334444814938313	619676659
+23259	1763607039	11.516709511568124	621202207
+23260	1763607040	0	622120185
+23620	1763607040	0.4290781257897985	622103375
+39823	1763607043	0	672416943
+23264	1763607044	0	672858323
+23265	1763607045	0	674307969
+23625	1763607045	4.950954570027817	674322414
+23266	1763607046	0	675089925
+25667	1763607047	0.10195412064570943	685284143
+23268	1763607048	0.017015484090522375	703772701
+23628	1763607048	0	712533600
+25668	1763607048	0.007420895782835936	712513412
+23269	1763607049	0.013508037282182899	719215431
+42229	1763607049	3.431494	721354163
+42230	1763607050	1.366679	672640546
+23270	1763607050	0	723064307
+25371	1763607051	0.033596505963379805	772659668
+23273	1763607053	24.2020845413208	783759113
+10073	1763607053	1.3400021664953201	783724271
+10074	1763607054	0.01654415933955684	785978987
+23274	1763607054	0	786002864
+10075	1763607055	0	834392635
+23275	1763607055	0.42404484994382313	834461307
+35275	1763607055	0.01691761123329386	834378772
+46315	1763607055	1.9512086718959971	834467171
+42236	1763607056	90.63749	693834469
+23276	1763607056	0.278472900390625	837085763
+10076	1763607056	0.5457237790927814	837115564
+10077	1763607057	0.13236813622434776	848602585
+23277	1763607057	2.051706028815075	848567522
+35277	1763607057	0.017061934823408974	848596391
+10078	1763607058	0.182012986728762	851462728
+47460	1763607060	0	861068252
+47461	1763607061	0	863843642
+47462	1763607062	0.03367570298029971	878277963
+29823	1763607063	0.10095911155981828	883096887
+47463	1763607063	0	883112084
+42244	1763607064	48.58916	695473442
+42270	1763607064	51.41084	695473442
+42246	1763607066	0	674028980
+51791	1763607066	149.83812201740102	904924468
+68778	1763607066	0	904924468
+68779	1763607066	0	904924468
+68780	1763607066	0.36416688956946774	904924468
+42247	1763607067	2.395791	663508032
+42248	1763607068	0.003131	667686990
+42249	1763607069	2.12207	673397298
+69083	1763607069	0	592934157
+42256	1763607076	2244.3490063138674	681960912
+42257	1763607077	3.097168	691145457
+42258	1763607078	0.097552	664779657
+45498	1763607078	0	938577016
+42259	1763607079	2.280762	693316065
+45499	1763607079	0	975333600
+42261	1763607081	1806.6553099982416	679210532
+42262	1763607082	0	682121556
+42263	1763607083	0	666611501
+42264	1763607084	91.670362	665668808
+42269	1763607084	8.329638000000003	665668808
+23664	1763607085	0.08435970980259828	905782
+33024	1763607085	0	888250
+33025	1763607085	0	1506786
+33026	1763607086	0	2430999
+42265	1763607085	0	675697113
+33027	1763607087	0.0033702942266859897	3525496
+46048	1763607088	0	50777451
+23252	1763607092	0	90948115
+23253	1763607093	0.5807994533652203	106161080
+23256	1763607096	0.2193722578467769	126317038
+28536	1763607096	0	126302974
+23257	1763607097	0.36721256120209356	127853714
+45517	1763607097	0.23720772619451033	127862294
 \.
 
 
@@ -24752,12 +24680,11 @@ COPY public.history_log (itemid, clock, "timestamp", source, severity, value, lo
 --
 
 COPY public.history_str (itemid, clock, value, ns) FROM stdin;
-35276	1763489456	7.4.5	249714640
-69085	1763489589	Failed to connect to 185.184.120.240 port 5000 after 2375 ms: Could not connect to server	977102685
-42239	1763489639	Linux daf4516fcf6a 6.8.0-87-generic #88~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 14 14:03:14 UTC 2 x86_64	117395576
-42242	1763489642	19408e0ee4a050a7c2e5ed70c15e4b8c00614db9f9ecdb4fe74ea9edde4e1400	146531991
-69085	1763489649	Failed to connect to 185.184.120.240 port 5000 after 2266 ms: Could not connect to server	234545240
-69085	1763489709	Failed to connect to 185.184.120.240 port 5000 after 2326 ms: Could not connect to server	795122129
+35276	1763606696	7.4.5	944985076
+69085	1763606889	Failed to connect to 185.184.120.240 port 80 after 2237 ms: Could not connect to server	57670211
+69085	1763606949	Failed to connect to 185.184.120.240 port 80 after 2251 ms: Could not connect to server	248441941
+69085	1763607009	Failed to connect to 185.184.120.240 port 80 after 2226 ms: Could not connect to server	416910547
+69085	1763607069	Failed to connect to 185.184.120.240 port 80 after 2237 ms: Could not connect to server	592934157
 \.
 
 
@@ -24766,21 +24693,9 @@ COPY public.history_str (itemid, clock, value, ns) FROM stdin;
 --
 
 COPY public.history_text (itemid, clock, value, ns) FROM stdin;
-69090	1763489617	{"fsname":"/etc/resolv.conf","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653451776,"free":14617538560,"total":36139761664,"pused":57.347195,"pfree":42.652805},"fstype":"ext4","inodes":{"used":312409,"free":1948583,"total":2260992,"pused":13.817342,"pfree":86.182658}}	161993058
-69097	1763489617	{"fsname":"/etc/hostname","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653451776,"free":14617538560,"total":36139761664,"pused":57.347195,"pfree":42.652805},"fstype":"ext4","inodes":{"used":312409,"free":1948583,"total":2260992,"pused":13.817342,"pfree":86.182658}}	161993058
-69104	1763489617	{"fsname":"/etc/hosts","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653451776,"free":14617538560,"total":36139761664,"pused":57.347195,"pfree":42.652805},"fstype":"ext4","inodes":{"used":312409,"free":1948583,"total":2260992,"pused":13.817342,"pfree":86.182658}}	161993058
-69090	1763489677	{"fsname":"/etc/resolv.conf","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653509120,"free":14617481216,"total":36139761664,"pused":57.347363,"pfree":42.652637},"fstype":"ext4","inodes":{"used":312413,"free":1948579,"total":2260992,"pused":13.817519,"pfree":86.182481}}	111397642
-69097	1763489677	{"fsname":"/etc/hostname","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653509120,"free":14617481216,"total":36139761664,"pused":57.347363,"pfree":42.652637},"fstype":"ext4","inodes":{"used":312413,"free":1948579,"total":2260992,"pused":13.817519,"pfree":86.182481}}	111397642
-69104	1763489677	{"fsname":"/etc/hosts","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653509120,"free":14617481216,"total":36139761664,"pused":57.347363,"pfree":42.652637},"fstype":"ext4","inodes":{"used":312413,"free":1948579,"total":2260992,"pused":13.817519,"pfree":86.182481}}	111397642
-69090	1763489737	{"fsname":"/etc/resolv.conf","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653648384,"free":14617341952,"total":36139761664,"pused":57.347769,"pfree":42.652231},"fstype":"ext4","inodes":{"used":312423,"free":1948569,"total":2260992,"pused":13.817961,"pfree":86.182039}}	115366168
-69097	1763489737	{"fsname":"/etc/hostname","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653648384,"free":14617341952,"total":36139761664,"pused":57.347769,"pfree":42.652231},"fstype":"ext4","inodes":{"used":312423,"free":1948569,"total":2260992,"pused":13.817961,"pfree":86.182039}}	115366168
-69104	1763489737	{"fsname":"/etc/hosts","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653648384,"free":14617341952,"total":36139761664,"pused":57.347769,"pfree":42.652231},"fstype":"ext4","inodes":{"used":312423,"free":1948569,"total":2260992,"pused":13.817961,"pfree":86.182039}}	115366168
-69090	1763489797	{"fsname":"/etc/resolv.conf","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653750784,"free":14617239552,"total":36139761664,"pused":57.348068,"pfree":42.651932},"fstype":"ext4","inodes":{"used":312442,"free":1948550,"total":2260992,"pused":13.818802,"pfree":86.181198}}	156469120
-69097	1763489797	{"fsname":"/etc/hostname","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653750784,"free":14617239552,"total":36139761664,"pused":57.348068,"pfree":42.651932},"fstype":"ext4","inodes":{"used":312442,"free":1948550,"total":2260992,"pused":13.818802,"pfree":86.181198}}	156469120
-69104	1763489797	{"fsname":"/etc/hosts","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653750784,"free":14617239552,"total":36139761664,"pused":57.348068,"pfree":42.651932},"fstype":"ext4","inodes":{"used":312442,"free":1948550,"total":2260992,"pused":13.818802,"pfree":86.181198}}	156469120
-69090	1763489857	{"fsname":"/etc/resolv.conf","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653865472,"free":14617124864,"total":36139761664,"pused":57.348402,"pfree":42.651598},"fstype":"ext4","inodes":{"used":312452,"free":1948540,"total":2260992,"pused":13.819244,"pfree":86.180756}}	162327334
-69097	1763489857	{"fsname":"/etc/hostname","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653865472,"free":14617124864,"total":36139761664,"pused":57.348402,"pfree":42.651598},"fstype":"ext4","inodes":{"used":312452,"free":1948540,"total":2260992,"pused":13.819244,"pfree":86.180756}}	162327334
-69104	1763489857	{"fsname":"/etc/hosts","options":"rw,relatime,errors=remount-ro","bytes":{"used":19653865472,"free":14617124864,"total":36139761664,"pused":57.348402,"pfree":42.651598},"fstype":"ext4","inodes":{"used":312452,"free":1948540,"total":2260992,"pused":13.819244,"pfree":86.180756}}	162327334
+69090	1763607037	{"fsname":"/etc/resolv.conf","options":"rw,relatime,errors=remount-ro","bytes":{"used":20279209984,"free":13991780352,"total":36139761664,"pused":59.173108,"pfree":40.826892},"fstype":"ext4","inodes":{"used":314902,"free":1946090,"total":2260992,"pused":13.927603,"pfree":86.072397}}	689808648
+69097	1763607037	{"fsname":"/etc/hostname","options":"rw,relatime,errors=remount-ro","bytes":{"used":20279209984,"free":13991780352,"total":36139761664,"pused":59.173108,"pfree":40.826892},"fstype":"ext4","inodes":{"used":314902,"free":1946090,"total":2260992,"pused":13.927603,"pfree":86.072397}}	689808648
+69104	1763607037	{"fsname":"/etc/hosts","options":"rw,relatime,errors=remount-ro","bytes":{"used":20279209984,"free":13991780352,"total":36139761664,"pused":59.173108,"pfree":40.826892},"fstype":"ext4","inodes":{"used":314902,"free":1946090,"total":2260992,"pused":13.927603,"pfree":86.072397}}	689808648
 \.
 
 
@@ -24789,191 +24704,113 @@ COPY public.history_text (itemid, clock, value, ns) FROM stdin;
 --
 
 COPY public.history_uint (itemid, clock, value, ns) FROM stdin;
-28534	1763489434	0	162625405
-49297	1763489437	1	176726928
-23271	1763489451	0	235962497
-23272	1763489452	0	239517639
-28249	1763489466	0	299078129
-45497	1763489477	0	315789921
-23662	1763489482	0	353339993
-42266	1763489486	0	363393556
-28534	1763489494	0	400092430
-23271	1763489511	0	491361165
-23272	1763489512	0	492275559
-28249	1763489526	0	542855158
-45497	1763489537	0	564546727
-23662	1763489542	0	597219355
-42266	1763489546	0	610340980
-69089	1763489549	200	48454332
-28534	1763489554	0	711592296
-23271	1763489571	0	785113895
-23272	1763489572	0	787306488
-69089	1763489579	200	32685692
-28249	1763489586	0	899766068
-69084	1763489589	1	977102685
-45497	1763489598	0	185396300
-23662	1763489602	0	223722196
-42266	1763489606	1	259917226
-69089	1763489609	200	40131989
-42232	1763489614	1763489614	134225235
-42240	1763489614	7893	135065100
-42228	1763489614	3351863296	150437034
-42237	1763489614	1	150226259
-42238	1763489614	3932155904	150311379
-42243	1763489614	1426100224	150371662
-42253	1763489614	13	143332772
-42254	1763489614	5	138736153
-42260	1763489614	6	145731090
-28534	1763489614	0	281440376
-42245	1763489614	4105183232	152236178
-42241	1763489614	0	347490462
-69091	1763489617	0	161993058
-69092	1763489617	19653451776	161993058
-69093	1763489617	36139761664	161993058
-69095	1763489617	14617538560	161993058
-69098	1763489617	0	161993058
-69099	1763489617	19653451776	161993058
-69100	1763489617	36139761664	161993058
-69102	1763489617	14617538560	161993058
-69105	1763489617	0	161993058
-69106	1763489617	19653451776	161993058
-69107	1763489617	36139761664	161993058
-69109	1763489617	14617538560	161993058
-42228	1763489628	3399311360	112307484
-23271	1763489631	0	376105703
-42232	1763489632	1763489632	147367939
-23272	1763489632	0	378122350
-42237	1763489637	1	153465071
-42238	1763489638	3932155904	116353270
-69089	1763489639	200	53545776
-42240	1763489640	7919	115852787
-42241	1763489641	0	143375773
-42243	1763489643	2117754880	118218188
-42245	1763489645	4105183232	151048229
-28249	1763489646	0	440098770
-69084	1763489649	1	234545240
-42253	1763489653	13	120011982
-42254	1763489654	2	137887410
-42255	1763489655	1763481721	146272914
-45497	1763489657	0	467417201
-23662	1763489662	0	534785397
-42266	1763489666	1	552305531
-69089	1763489669	200	43552943
-42240	1763489670	7949	104793383
-28534	1763489674	0	632930600
-69091	1763489677	0	111397642
-69092	1763489677	19653509120	111397642
-69093	1763489677	36139761664	111397642
-69095	1763489677	14617481216	111397642
-69098	1763489677	0	111397642
-69099	1763489677	19653509120	111397642
-69100	1763489677	36139761664	111397642
-69102	1763489677	14617481216	111397642
-69105	1763489677	0	111397642
-69106	1763489677	19653509120	111397642
-69107	1763489677	36139761664	111397642
-69109	1763489677	14617481216	111397642
-42228	1763489688	3399311360	126113206
-23271	1763489691	0	733117312
-42232	1763489692	1763489692	105595797
-23272	1763489692	0	740540461
-42237	1763489697	1	107694022
-42238	1763489698	3932155904	135101465
-69089	1763489699	200	47644038
-42240	1763489700	7979	141426676
-42241	1763489701	0	158056800
-42243	1763489703	2119925760	136486501
-42245	1763489705	4105183232	122569466
-28249	1763489706	0	900209925
-69084	1763489709	1	795122129
-42253	1763489713	13	101166291
-42254	1763489714	2	134046075
-45497	1763489717	0	924220881
-23662	1763489722	0	936304397
-42266	1763489727	1	3125850
-69089	1763489729	200	58196179
-42240	1763489730	8009	108274675
-28534	1763489734	0	63129034
-69091	1763489737	0	115366168
-69092	1763489737	19653648384	115366168
-69093	1763489737	36139761664	115366168
-69095	1763489737	14617341952	115366168
-69098	1763489737	0	115366168
-69099	1763489737	19653648384	115366168
-69100	1763489737	36139761664	115366168
-69102	1763489737	14617341952	115366168
-69105	1763489737	0	115366168
-69106	1763489737	19653648384	115366168
-69107	1763489737	36139761664	115366168
-69109	1763489737	14617341952	115366168
-42228	1763489748	3399573504	139343519
-23271	1763489751	0	136987756
-23272	1763489752	0	139568530
-42232	1763489752	1763489752	130606405
-42237	1763489757	1	136455573
-42238	1763489758	3932155904	164940236
-69089	1763489759	200	55122812
-42240	1763489760	8039	125463090
-42241	1763489761	0	180339171
-69084	1763489762	0	532554862
-69086	1763489762	200	530198814
-42243	1763489763	2131918848	121204154
-42245	1763489765	4105183232	103598661
-28249	1763489766	0	364228408
-42253	1763489773	13	114036704
-42254	1763489774	2	119955321
-45497	1763489777	0	403340765
-23662	1763489782	0	421232108
-42266	1763489786	1	438393384
-69089	1763489789	200	43856144
-42240	1763489790	8069	120307933
-28534	1763489794	0	479648413
-69091	1763489797	0	156469120
-69092	1763489797	19653750784	156469120
-69093	1763489797	36139761664	156469120
-69095	1763489797	14617239552	156469120
-69098	1763489797	0	156469120
-69099	1763489797	19653750784	156469120
-69100	1763489797	36139761664	156469120
-69102	1763489797	14617239552	156469120
-69105	1763489797	0	156469120
-69106	1763489797	19653750784	156469120
-69107	1763489797	36139761664	156469120
-69109	1763489797	14617239552	156469120
-42228	1763489808	3400097792	116798882
-23271	1763489811	0	592094688
-42232	1763489812	1763489812	163491708
-23272	1763489812	0	596271340
-42237	1763489817	1	126432721
-42238	1763489818	3932155904	133214423
-69089	1763489819	200	48423716
-42240	1763489820	8099	123313749
-42241	1763489821	0	119504466
-69084	1763489822	0	972095029
-69086	1763489822	200	970286308
-42243	1763489823	2122895360	119370508
-42245	1763489825	4105183232	127368071
-28249	1763489826	0	766987178
-42253	1763489833	13	116591873
-42254	1763489834	2	103816628
-45497	1763489837	0	784483126
-23662	1763489842	0	808254722
-42266	1763489846	1	829286078
-69089	1763489849	200	304455617
-42240	1763489850	8129	102527299
-28534	1763489854	0	877294482
-69091	1763489857	0	162327334
-69092	1763489857	19653865472	162327334
-69093	1763489857	36139761664	162327334
-69095	1763489857	14617124864	162327334
-69098	1763489857	0	162327334
-69099	1763489857	19653865472	162327334
-69100	1763489857	36139761664	162327334
-69102	1763489857	14617124864	162327334
-69105	1763489857	0	162327334
-69106	1763489857	19653865472	162327334
-69107	1763489857	36139761664	162327334
-69109	1763489857	14617124864	162327334
+23271	1763606691	0	735388448
+23272	1763606692	0	784532086
+28249	1763606706	0	196408641
+45497	1763606717	0	229764412
+23662	1763606722	0	302685094
+42266	1763606726	2	577690916
+28534	1763606734	0	726911655
+49297	1763606737	1	757071344
+23271	1763606751	0	880084948
+23272	1763606752	0	945717686
+28249	1763606767	0	5231039
+45497	1763606777	0	39541360
+23662	1763606782	0	148767396
+42266	1763606786	0	179306506
+28534	1763606794	0	216642589
+23271	1763606811	0	319536232
+23272	1763606812	0	322901983
+28249	1763606826	0	406233392
+45497	1763606837	0	423001382
+23662	1763606842	0	440947933
+42266	1763606846	0	449220503
+28534	1763606854	0	465758700
+23271	1763606871	0	566431467
+23272	1763606872	0	567632660
+69089	1763606879	200	707335415
+28249	1763606886	0	624121078
+69084	1763606889	1	57670211
+45497	1763606897	0	651205425
+23662	1763606902	0	718304598
+42266	1763606906	0	728181350
+69089	1763606909	200	666071644
+28534	1763606914	0	759879353
+23271	1763606931	0	960747673
+23272	1763606932	0	965248046
+69089	1763606939	200	665464180
+28249	1763606946	0	45533080
+69084	1763606949	1	248441941
+45497	1763606957	0	104032717
+23662	1763606962	0	124876720
+42266	1763606966	0	147466902
+69089	1763606969	200	664653601
+28534	1763606974	0	185232243
+42232	1763606983	1763606983	703600543
+42237	1763606983	1	703237733
+42245	1763606983	4105175040	703828363
+42228	1763606983	3564007424	708363373
+42238	1763606983	3932155904	710595636
+42240	1763606983	728	707677336
+42243	1763606983	1977413632	710304595
+42253	1763606983	14	707706917
+42254	1763606983	2	715612869
+42241	1763606983	0	840474899
+42260	1763606983	6	710565595
+42228	1763606988	3564007424	668340853
+23271	1763606991	0	318771959
+23272	1763606992	0	321754362
+42232	1763606992	1763606992	670634848
+42237	1763606997	1	678421327
+42238	1763606998	3932155904	681490403
+69089	1763606999	200	696372233
+42240	1763607000	745	713445317
+42241	1763607001	0	674215432
+42243	1763607003	1984442368	665726082
+42245	1763607005	4105175040	692441667
+28249	1763607006	0	493062132
+69084	1763607009	1	416910547
+42253	1763607013	13	668960350
+42254	1763607014	2	678074909
+45497	1763607017	0	504829037
+23662	1763607022	0	513251332
+42266	1763607026	1	530523885
+69089	1763607029	200	652738966
+42240	1763607030	775	691682748
+28534	1763607034	0	588563686
+69091	1763607037	0	689808648
+69092	1763607037	20279209984	689808648
+69093	1763607037	36139761664	689808648
+69095	1763607037	13991780352	689808648
+69098	1763607037	0	689808648
+69099	1763607037	20279209984	689808648
+69100	1763607037	36139761664	689808648
+69102	1763607037	13991780352	689808648
+69105	1763607037	0	689808648
+69106	1763607037	20279209984	689808648
+69107	1763607037	36139761664	689808648
+69109	1763607037	13991780352	689808648
+42228	1763607048	3564007424	678444520
+23271	1763607051	0	772644311
+42232	1763607052	1763607052	690418264
+23272	1763607052	0	774815540
+42237	1763607057	1	685014983
+42238	1763607058	3932155904	676179931
+69089	1763607059	200	662757596
+42240	1763607060	805	673074326
+42241	1763607061	0	689920028
+42243	1763607063	1995644928	669317325
+42245	1763607065	4105175040	678569121
+28249	1763607066	0	904924468
+69084	1763607069	1	592934157
+42253	1763607073	13	671765347
+42254	1763607074	1	688459823
+45497	1763607077	0	938364129
+23662	1763607082	0	998913093
+42266	1763607086	1	2412375
+69089	1763607089	200	688574539
+42240	1763607090	835	687020786
+28534	1763607094	0	109565072
 \.
 
 
@@ -36575,8 +36412,8 @@ COPY public.hstgrp (groupid, name, flags, uuid, type) FROM stdin;
 --
 
 COPY public.httpstep (httpstepid, httptestid, name, no, url, timeout, posts, required, status_codes, follow_redirects, retrieve_mode, post_type) FROM stdin;
-1	1	My Website	1	http://185.184.120.240:5000/	15s		Случайная цитата	200	0	0	1
-2	2	My Website	1	http://185.184.120.240:5000/	15s		Случайная цитата	200	0	0	1
+1	1	My Website	1	http://185.184.120.240/	15s		Случайная цитата	200	0	0	1
+2	2	My Website	1	http://185.184.120.240/	15s		Случайная цитата	200	0	0	1
 \.
 
 
@@ -36672,7 +36509,7 @@ httptest	httptestid	2
 httptestitem	httptestitemid	6
 httpstep	httpstepid	2
 httpstepitem	httpstepitemid	6
-profiles	profileid	12
+profiles	profileid	19
 items	itemid	69110
 item_discovery	itemdiscoveryid	25784
 item_preproc	item_preprocid	132261
@@ -47785,27 +47622,27 @@ COPY public.item_discovery (itemdiscoveryid, itemid, parent_itemid, key_, lastch
 25761	69074	\N		0	0	0	0	0	69020
 25762	69075	\N		0	0	0	0	0	69021
 25763	69076	\N		0	0	0	0	0	69021
-25764	69090	66394	vfs.fs.dependent[{#FSNAME},data]	1763489614	0	0	0	0	\N
-25765	69091	66406	vfs.fs.dependent[{#FSNAME},readonly]	1763489614	0	0	0	0	\N
-25766	69092	66405	vfs.fs.dependent.size[{#FSNAME},used]	1763489614	0	0	0	0	\N
-25767	69093	66404	vfs.fs.dependent.size[{#FSNAME},total]	1763489614	0	0	0	0	\N
-25768	69094	66403	vfs.fs.dependent.size[{#FSNAME},pused]	1763489614	0	0	0	0	\N
-25769	69095	66402	vfs.fs.dependent.size[{#FSNAME},free]	1763489614	0	0	0	0	\N
-25770	69096	66401	vfs.fs.dependent.inode[{#FSNAME},pfree]	1763489614	0	0	0	0	\N
-25771	69097	66394	vfs.fs.dependent[{#FSNAME},data]	1763489614	0	0	0	0	\N
-25772	69098	66406	vfs.fs.dependent[{#FSNAME},readonly]	1763489614	0	0	0	0	\N
-25773	69099	66405	vfs.fs.dependent.size[{#FSNAME},used]	1763489614	0	0	0	0	\N
-25774	69100	66404	vfs.fs.dependent.size[{#FSNAME},total]	1763489614	0	0	0	0	\N
-25775	69101	66403	vfs.fs.dependent.size[{#FSNAME},pused]	1763489614	0	0	0	0	\N
-25776	69102	66402	vfs.fs.dependent.size[{#FSNAME},free]	1763489614	0	0	0	0	\N
-25777	69103	66401	vfs.fs.dependent.inode[{#FSNAME},pfree]	1763489614	0	0	0	0	\N
-25778	69104	66394	vfs.fs.dependent[{#FSNAME},data]	1763489614	0	0	0	0	\N
-25779	69105	66406	vfs.fs.dependent[{#FSNAME},readonly]	1763489614	0	0	0	0	\N
-25780	69106	66405	vfs.fs.dependent.size[{#FSNAME},used]	1763489614	0	0	0	0	\N
-25781	69107	66404	vfs.fs.dependent.size[{#FSNAME},total]	1763489614	0	0	0	0	\N
-25782	69108	66403	vfs.fs.dependent.size[{#FSNAME},pused]	1763489614	0	0	0	0	\N
-25783	69109	66402	vfs.fs.dependent.size[{#FSNAME},free]	1763489614	0	0	0	0	\N
-25784	69110	66401	vfs.fs.dependent.inode[{#FSNAME},pfree]	1763489614	0	0	0	0	\N
+25764	69090	66394	vfs.fs.dependent[{#FSNAME},data]	1763606983	0	0	0	0	\N
+25765	69091	66406	vfs.fs.dependent[{#FSNAME},readonly]	1763606983	0	0	0	0	\N
+25766	69092	66405	vfs.fs.dependent.size[{#FSNAME},used]	1763606983	0	0	0	0	\N
+25767	69093	66404	vfs.fs.dependent.size[{#FSNAME},total]	1763606983	0	0	0	0	\N
+25768	69094	66403	vfs.fs.dependent.size[{#FSNAME},pused]	1763606983	0	0	0	0	\N
+25769	69095	66402	vfs.fs.dependent.size[{#FSNAME},free]	1763606983	0	0	0	0	\N
+25770	69096	66401	vfs.fs.dependent.inode[{#FSNAME},pfree]	1763606983	0	0	0	0	\N
+25771	69097	66394	vfs.fs.dependent[{#FSNAME},data]	1763606983	0	0	0	0	\N
+25772	69098	66406	vfs.fs.dependent[{#FSNAME},readonly]	1763606983	0	0	0	0	\N
+25773	69099	66405	vfs.fs.dependent.size[{#FSNAME},used]	1763606983	0	0	0	0	\N
+25774	69100	66404	vfs.fs.dependent.size[{#FSNAME},total]	1763606983	0	0	0	0	\N
+25775	69101	66403	vfs.fs.dependent.size[{#FSNAME},pused]	1763606983	0	0	0	0	\N
+25776	69102	66402	vfs.fs.dependent.size[{#FSNAME},free]	1763606983	0	0	0	0	\N
+25777	69103	66401	vfs.fs.dependent.inode[{#FSNAME},pfree]	1763606983	0	0	0	0	\N
+25778	69104	66394	vfs.fs.dependent[{#FSNAME},data]	1763606983	0	0	0	0	\N
+25779	69105	66406	vfs.fs.dependent[{#FSNAME},readonly]	1763606983	0	0	0	0	\N
+25780	69106	66405	vfs.fs.dependent.size[{#FSNAME},used]	1763606983	0	0	0	0	\N
+25781	69107	66404	vfs.fs.dependent.size[{#FSNAME},total]	1763606983	0	0	0	0	\N
+25782	69108	66403	vfs.fs.dependent.size[{#FSNAME},pused]	1763606983	0	0	0	0	\N
+25783	69109	66402	vfs.fs.dependent.size[{#FSNAME},free]	1763606983	0	0	0	0	\N
+25784	69110	66401	vfs.fs.dependent.inode[{#FSNAME},pfree]	1763606983	0	0	0	0	\N
 \.
 
 
@@ -72915,8 +72752,6 @@ COPY public.item_rtdata (itemid, lastlogsize, state, mtime, error) FROM stdin;
 68778	0	0	0	
 68779	0	0	0	
 68780	0	0	0	
-23261	0	1	0	No "ipmi poller" processes started.
-23262	0	1	0	No "java poller" processes started.
 23267	0	1	0	No "snmp trapper" processes started.
 25367	0	1	0	No "ipmi manager" processes started.
 23328	0	1	0	No "vmware collector" processes started.
@@ -72926,6 +72761,8 @@ COPY public.item_rtdata (itemid, lastlogsize, state, mtime, error) FROM stdin;
 44788	0	1	0	connector is not initialized: please check "StartConnectors" configuration parameter
 44789	0	1	0	No "connector manager" processes started.
 44790	0	1	0	No "connector worker" processes started.
+23261	0	1	0	No "ipmi poller" processes started.
+23262	0	1	0	No "java poller" processes started.
 69083	0	0	0	
 69084	0	0	0	
 69085	0	0	0	
@@ -123162,8 +122999,9 @@ COPY public.permission (ugsetid, hgsetid, permission) FROM stdin;
 --
 
 COPY public.problem (eventid, source, object, objectid, clock, ns, r_eventid, r_clock, r_ns, correlationid, userid, name, acknowledged, severity, cause_eventid) FROM stdin;
-18	0	0	22391	1763489486	363393556	26	1763489606	259917226	\N	0	Linux: Zabbix agent is not available (for 3m)	0	3	\N
-24	0	0	32409	1763489589	977102685	32	1763489762	532554862	\N	0	The website stopped working	0	4	\N
+7	0	0	13483	1763606688	686967127	24	1763606748	874289905	\N	0	Zabbix server: Utilization of timer processes over 75%	0	3	\N
+25	0	0	32409	1763606889	57670211	\N	0	0	\N	\N	The website stopped working	0	4	\N
+26	0	0	22391	1763606906	728181350	32	1763607026	530523885	\N	0	Linux: Zabbix agent is not available (for 3m)	0	3	\N
 \.
 
 
@@ -123172,10 +123010,17 @@ COPY public.problem (eventid, source, object, objectid, clock, ns, r_eventid, r_
 --
 
 COPY public.problem_tag (problemtagid, eventid, tag, value) FROM stdin;
-1	18	scope	availability
-2	18	component	system
-3	18	class	os
-4	18	target	linux
+1	7	scope	performance
+2	7	component	internal-process
+3	7	class	software
+4	7	target	server
+5	7	target	zabbix
+6	7	subclass	logging
+7	7	subclass	monitoring
+8	26	scope	availability
+9	26	component	system
+10	26	class	os
+11	26	target	linux
 \.
 
 
@@ -123187,15 +123032,22 @@ COPY public.profiles (profileid, userid, idx, idx2, value_id, value_int, value_s
 1	1	web.dashboard.dashboardid	0	1	0			1
 2	1	web.dashboard.filter.from	1	0	0	now-1h		3
 3	1	web.dashboard.filter.to	1	0	0	now		3
-4	1	web.hosts.sort	0	0	0	name		3
-5	1	web.hosts.sortorder	0	0	0	ASC		3
+4	1	web.templates.sort	0	0	0	name		3
+5	1	web.templates.sortorder	0	0	0	ASC		3
 7	1	web.pager.page	0	0	1			2
-8	1	web.templates.sort	0	0	0	name		3
-9	1	web.templates.sortorder	0	0	0	ASC		3
-10	1	web.hosts.graph.list.sort	0	0	0	name		3
-11	1	web.hosts.graph.list.sortorder	0	0	0	ASC		3
-12	1	web.hosts.graph.list.filter_hostids	0	10771	0			1
-6	1	web.pager.entity	0	0	0	graph.list		3
+8	1	web.hosts.sort	0	0	0	name		3
+9	1	web.hosts.sortorder	0	0	0	ASC		3
+10	1	web.hosts.httpconf.php.sort	0	0	0	name		3
+11	1	web.hosts.httpconf.php.sortorder	0	0	0	ASC		3
+12	1	web.hosts.httpconf.filter_status	0	0	-1			2
+13	1	web.hosts.httpconf.filter_hostids	0	10771	0			1
+14	1	web.hosts.httpconf.filter.evaltype	0	0	0			2
+15	1	web.paging.lastpage	0	0	0	httpconf.php		3
+6	1	web.pager.entity	0	0	0	httpconf.php		3
+16	1	web.monitoring.problem.properties	0	0	0	{"filter_name":"","hostids":["10771"]}		3
+17	1	web.monitoring.problem.selected	0	0	0			2
+18	1	web.monitoring.problem.expanded	0	0	1			2
+19	1	web.monitoring.problem.expanded_timeselector	0	0	0			2
 \.
 
 
@@ -123443,7 +123295,7 @@ COPY public.services_links (linkid, serviceupid, servicedownid) FROM stdin;
 --
 
 COPY public.sessions (sessionid, userid, lastaccess, status, secret) FROM stdin;
-03b1e0da4730603054e5a37f5d285a79	1	1763489840	0	ad4df6392ebfb092545351af2be8a79b
+8b6e32cd96375fee364412987496fd7f	1	1763607097	0	ce6af25fdfa6c93d71bc18fc3b4e7de7
 \.
 
 
@@ -123566,10 +123418,10 @@ vault_provider	2		0	\N	\N	\N	\N
 work_period	1	1-5,09:00-18:00	0	\N	\N	\N	\N
 x_frame_options	1	SAMEORIGIN	0	\N	\N	\N	\N
 dbversion_status	1	[{"database":"PostgreSQL","current_version":"15.15","min_version":"10.9","max_version":"18.x","history_pk":1,"min_supported_version":"13.0","flag":0}]	0	\N	\N	\N	\N
-software_update_checkid	1	1ed3e55d995b31e451cee5f66fa4bb05	0	\N	\N	\N	\N
+software_update_checkid	1	fa7e13443019c5794c95897af5fe340b	0	\N	\N	\N	\N
 server_status	1	{"version":"7.4.5","configuration":{"enable_global_scripts":true,"allow_software_update_check":true}}	0	\N	\N	\N	\N
-instanceid	1	61f99a8069a3d146bd924eba142131fd	0	\N	\N	\N	\N
-software_update_check_data	1	{"lastcheck":1763489474,"lastcheck_success":1763489474,"nextcheck":1763518274,"lastcheck_success_version":"7.4.5","versions":[{"version":"5.0","end_of_full_support":true,"latest_release":{"created":"1747736949","release":"5.0.47"}},{"version":"6.0","end_of_full_support":true,"latest_release":{"created":"1759156423","release":"6.0.42"}},{"version":"6.4","end_of_full_support":true,"latest_release":{"created":"1737976274","release":"6.4.21"}},{"version":"7.0","end_of_full_support":false,"latest_release":{"created":"1761921544","release":"7.0.21"}},{"version":"7.2","end_of_full_support":true,"latest_release":{"created":"1761651717","release":"7.2.14"}},{"version":"7.4","end_of_full_support":false,"latest_release":{"created":"1761921553","release":"7.4.5"}}]}	0	\N	\N	\N	\N
+instanceid	1	79d682c226e263d3df4d397020a93729	0	\N	\N	\N	\N
+software_update_check_data	1	{"lastcheck":1763606806,"lastcheck_success":1763606806,"nextcheck":1763635606,"lastcheck_success_version":"7.4.5","versions":[{"version":"5.0","end_of_full_support":true,"latest_release":{"created":"1747736949","release":"5.0.47"}},{"version":"6.0","end_of_full_support":true,"latest_release":{"created":"1759156423","release":"6.0.42"}},{"version":"6.4","end_of_full_support":true,"latest_release":{"created":"1737976274","release":"6.4.21"}},{"version":"7.0","end_of_full_support":false,"latest_release":{"created":"1761921544","release":"7.0.21"}},{"version":"7.2","end_of_full_support":true,"latest_release":{"created":"1761651717","release":"7.2.14"}},{"version":"7.4","end_of_full_support":false,"latest_release":{"created":"1761921553","release":"7.4.5"}}]}	0	\N	\N	\N	\N
 \.
 
 
@@ -125727,21 +125579,21 @@ COPY public.trigger_depends (triggerdepid, triggerid_down, triggerid_up) FROM st
 --
 
 COPY public.trigger_discovery (triggerid, parent_triggerid, lastcheck, ts_delete, status, disable_source, ts_disable) FROM stdin;
-32411	31109	1763489614	0	0	0	0
-32412	31109	1763489614	0	0	0	0
-32413	31109	1763489614	0	0	0	0
-32414	31110	1763489614	0	0	0	0
-32415	31110	1763489614	0	0	0	0
-32416	31110	1763489614	0	0	0	0
-32417	31111	1763489614	0	0	0	0
-32418	31111	1763489614	0	0	0	0
-32419	31111	1763489614	0	0	0	0
-32420	31112	1763489614	0	0	0	0
-32421	31112	1763489614	0	0	0	0
-32422	31112	1763489614	0	0	0	0
-32423	31113	1763489614	0	0	0	0
-32424	31113	1763489614	0	0	0	0
-32425	31113	1763489614	0	0	0	0
+32411	31109	1763606983	0	0	0	0
+32412	31109	1763606983	0	0	0	0
+32413	31109	1763606983	0	0	0	0
+32414	31110	1763606983	0	0	0	0
+32415	31110	1763606983	0	0	0	0
+32416	31110	1763606983	0	0	0	0
+32417	31111	1763606983	0	0	0	0
+32418	31111	1763606983	0	0	0	0
+32419	31111	1763606983	0	0	0	0
+32420	31112	1763606983	0	0	0	0
+32421	31112	1763606983	0	0	0	0
+32422	31112	1763606983	0	0	0	0
+32423	31113	1763606983	0	0	0	0
+32424	31113	1763606983	0	0	0	0
+32425	31113	1763606983	0	0	0	0
 \.
 
 
@@ -139969,7 +139821,6 @@ COPY public.triggers (triggerid, expression, description, url, status, value, pr
 30928	{$PAN.PA440.IF.HW.CONTROL:"{#IFNAME}"}=1 and {46181}="down" and ({46181}<>{46182})	PA-440: Interface [{#IFNAME}]: Link down		0	0	3	0	This trigger expression works as follows:\r\n1. It can be triggered if the operational status is "down".\r\n2. `{$PAN.PA440.IF.HW.CONTROL:"{#IFNAME}"}=1` - a user can redefine the context macro to "0", marking this interface as not important. No new trigger will be fired if this interface is down.\r\n3. `last(/TEMPLATE_NAME/METRIC)<>last(/TEMPLATE_NAME/METRIC,#2)` - the trigger fires only if the operational status has changed to "down" from some other state (it does not fire for "eternal off" interfaces).\r\n\r\nWARNING: if closed manually - it will not fire again on the next poll because of `last(/TEMPLATE_NAME/METRIC)<>last(/TEMPLATE_NAME/METRIC,#2)`.		\N	0	0	2	1	{46181}<>"down" or {$PAN.PA440.IF.HW.CONTROL:"{#IFNAME}"}=0	0		1	Current state: {ITEM.LASTVALUE}	0		a32d21255ee641329da2e64900862d83	
 30929	{46183}>{$PAN.PA440.IF.SW.ERRORS.WARN:"{#IFNAME}"}	PA-440: VSYS [{#VSYS}]: Interface [{#IFNAME}]: High error rate		0	0	2	0	It recovers when it is below 80% of the `{$PAN.PA440.IF.SW.ERRORS.WARN:"{#IFNAME}"}` threshold.		\N	0	0	2	1	{46184}<{$PAN.PA440.IF.SW.ERRORS.WARN:"{#IFNAME}"}*0.8	0		1	Errors in: {ITEM.LASTVALUE}	0	PA-440: VSYS [{#VSYS}]: Interface [{#IFNAME}]: High error rate (>{$PAN.PA440.IF.SW.ERRORS.WARN:"{#IFNAME}"} for 5m)	0d56493b020a42e2b967c183384437ac	
 30930	{46185}=1	PA-440: License [{#FEATURE}]: Has expired		0	0	4	0	The license `{#DESCRIPTION}` has expired.		\N	0	0	2	0		0		1	Current license state: {ITEM.LASTVALUE}	0		7afa85f66ba8421d89dde638c55ac051	
-32409	{48202}=1	The website stopped working		0	0	4	1763489762			32408	0	0	0	1	{48202}=0	0		0	Необходимо проверить работаспособность сайта	0			
 30931	({46186} - now())<{$PAN.PA440.LICENSE.EXPIRY.WARN:"{#FEATURE}"}	PA-440: License [{#FEATURE}]: Expires soon		0	0	2	0	The license will expire in less than `{$PAN.PA440.LICENSE.EXPIRY.WARN:"{#FEATURE}"}`.		\N	0	0	2	0		0		0	License expires on: {ITEM.LASTVALUE}	0	PA-440: License [{#FEATURE}]: Expires soon (less than {$PAN.PA440.LICENSE.EXPIRY.WARN:"{#FEATURE}"} until it expires)	5613f1f1fa5943669eb07010e04dee80	
 30932	{$PAN.PA440.OSPF.CONTROL:"{#NEIGHBORADDR}"}=1 and {46187}=1	PA-440: OSPF neighbor [{#NEIGHBORADDR}]: Neighbor is not found anymore		0	0	4	0	The neighbor is not found anymore and the neighborship is gone. Please investigate if this is planned.		\N	0	0	2	0		0		0		0		25be340cf3f446dda2497627bb228e8b	
 30933	{$PAN.PA440.OSPF.CONTROL:"{#NEIGHBORADDR}"}=1 and {46188}<>"full" and {46188}<>"2way"	PA-440: OSPF neighbor [{#NEIGHBORADDR}]: Status is not full or 2way		0	0	4	0	The status of the neighbor is not "full" or "2way". This may indicate issues with the OSPF session.		\N	0	0	2	0		0		0	Current status: {ITEM.LASTVALUE}	0		b8b45278b4e8421b8c7289dfb54f331e	
@@ -141423,11 +141274,11 @@ COPY public.triggers (triggerid, expression, description, url, status, value, pr
 13479	{33835}>{$ZABBIX.SERVER.UTIL.MAX:"poller"}	Zabbix server: Utilization of poller processes is high		0	0	3	0	Indicates potential performance issues with the poller, which may affect monitoring efficiency and response times.		13091	0	0	0	1	{33835}<{$ZABBIX.SERVER.UTIL.MIN:"poller"}	0		0		0	Zabbix server: Utilization of poller processes over {$ZABBIX.SERVER.UTIL.MAX:"poller"}%		
 13480	{33838}>{$ZABBIX.SERVER.UTIL.MAX:"proxy poller"}	Zabbix server: Utilization of proxy poller processes is high		0	0	3	0	Indicates potential performance issues with the proxy poller, which may affect monitoring efficiency and response times.		13092	0	0	0	1	{33838}<{$ZABBIX.SERVER.UTIL.MIN:"proxy poller"}	0		0		0	Zabbix server: Utilization of proxy poller processes over {$ZABBIX.SERVER.UTIL.MAX:"proxy poller"}%		
 13481	{33841}>{$ZABBIX.SERVER.UTIL.MAX:"self-monitoring"}	Zabbix server: Utilization of self-monitoring processes is high		0	0	3	0	Indicates potential performance issues with the self-monitoring, which may affect monitoring efficiency and response times.		13093	0	0	0	1	{33841}<{$ZABBIX.SERVER.UTIL.MIN:"self-monitoring"}	0		0		0	Zabbix server: Utilization of self-monitoring processes over {$ZABBIX.SERVER.UTIL.MAX:"self-monitoring"}%		
-13483	{33846}>{$ZABBIX.SERVER.UTIL.MAX:"timer"}	Zabbix server: Utilization of timer processes is high		0	0	3	0	Indicates potential performance issues with the timer, which may affect monitoring efficiency and response times.		13094	0	0	0	1	{33846}<{$ZABBIX.SERVER.UTIL.MIN:"timer"}	0		0		0	Zabbix server: Utilization of timer processes over {$ZABBIX.SERVER.UTIL.MAX:"timer"}%		
 13484	{33847}>{$ZABBIX.SERVER.UTIL.MAX:"trapper"}	Zabbix server: Utilization of trapper processes is high		0	0	3	0	Indicates potential performance issues with the trapper, which may affect monitoring efficiency and response times.		13095	0	0	0	1	{33847}<{$ZABBIX.SERVER.UTIL.MIN:"trapper"}	0		0		0	Zabbix server: Utilization of trapper processes over {$ZABBIX.SERVER.UTIL.MAX:"trapper"}%		
 29131	{42508}=-1	Zabbix server: Proxy group [{#PROXY.GROUP.NAME}]: Failover invalid value		0	0	2	0	Proxy group failover has an invalid value.		29110	0	0	2	0		0		0	Current value: {ITEM.LASTVALUE1}	0			
+13476	{33830}>{$ZABBIX.SERVER.UTIL.MAX:"ipmi poller"}	Zabbix server: Utilization of ipmi poller processes is high		0	0	3	0	Indicates potential performance issues with the ipmi poller, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,ipmi poller,avg,busy],10m): item is not supported.	13089	0	1	0	1	{33830}<{$ZABBIX.SERVER.UTIL.MIN:"ipmi poller"}	0		0		0	Zabbix server: Utilization of ipmi poller processes over {$ZABBIX.SERVER.UTIL.MAX:"ipmi poller"}%		
 13477	{33831}>{$ZABBIX.SERVER.UTIL.MAX:"java poller"}	Zabbix server: Utilization of java poller processes is high		0	0	3	0	Indicates potential performance issues with the java poller, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,java poller,avg,busy],10m): item is not supported.	13275	0	1	0	1	{33831}<{$ZABBIX.SERVER.UTIL.MIN:"java poller"}	0		0		0	Zabbix server: Utilization of java poller processes over {$ZABBIX.SERVER.UTIL.MAX:"java poller"}%		
-13436	{33850}>{$ZABBIX.SERVER.UTIL.MAX:"vmware collector"}	Zabbix server: Utilization of vmware collector processes is high		0	0	3	0	Indicates potential performance issues with the vmware collector, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,vmware collector,avg,busy],10m): item is not supported.	13097	0	1	0	1	{33850}<{$ZABBIX.SERVER.UTIL.MIN:"vmware collector"}	0		0		0	Zabbix server: Utilization of vmware collector processes over {$ZABBIX.SERVER.UTIL.MAX:"vmware collector"}%		
+13483	{33846}>{$ZABBIX.SERVER.UTIL.MAX:"timer"}	Zabbix server: Utilization of timer processes is high		0	0	3	1763606748	Indicates potential performance issues with the timer, which may affect monitoring efficiency and response times.		13094	0	0	0	1	{33846}<{$ZABBIX.SERVER.UTIL.MIN:"timer"}	0		0		0	Zabbix server: Utilization of timer processes over {$ZABBIX.SERVER.UTIL.MAX:"timer"}%		
 13485	{33849}>{$ZABBIX.SERVER.UTIL.MAX:"unreachable poller"}	Zabbix server: Utilization of unreachable poller processes is high		0	0	3	0	Indicates potential performance issues with the unreachable poller, which may affect monitoring efficiency and response times.		13096	0	0	0	1	{33849}<{$ZABBIX.SERVER.UTIL.MIN:"unreachable poller"}	0		0		0	Zabbix server: Utilization of unreachable poller processes over {$ZABBIX.SERVER.UTIL.MAX:"unreachable poller"}%		
 13486	{12895}>100	Zabbix server: More than 100 items have been missing data for over 10 minutes		0	0	2	0	Indicates potential issues with network connectivity, agent failures, or unresponsive monitored resources that require attention.		13023	0	0	0	0		0		0		0			
 13487	{33851}>{$ZABBIX.SERVER.UTIL.MAX:"configuration cache"}	Zabbix server: Excessive configuration cache usage		0	0	3	0	Consider increasing `CacheSize` in the `zabbix_server.conf` configuration file.		13015	0	0	0	0		0		0		0	Zabbix server: More than {$ZABBIX.SERVER.UTIL.MAX:"configuration cache"}% used in the configuration cache		
@@ -141456,14 +141307,14 @@ COPY public.triggers (triggerid, expression, description, url, status, value, pr
 22386	{33947}=0	Linux: System time is out of sync		0	0	2	0	The host's system time is different from Zabbix server time.		22372	0	0	0	1	{33948}=1	0		1		0	Linux: System time is out of sync (diff with Zabbix server > {$SYSTEM.FUZZYTIME.MAX})		
 22387	{32785} and length({32786})>0	Linux: Operating system description has changed		0	0	1	0	The description of the operating system has changed. Possible reasons are that the system has been updated or replaced. Acknowledge to close the problem manually.		22373	0	0	0	0		0		1		0			
 22388	{30615}<10m	Linux: {HOST.NAME} has been restarted		0	0	2	0	The host uptime is less than 10 minutes.		22374	0	0	0	0		0		1		0	Linux: {HOST.NAME} has been restarted (uptime < 10m)		
+22389	{30616}<>{30617}	Linux: /etc/passwd has been changed		0	0	1	0			22375	0	0	0	0		0		1		0			
 22390	{30618}>{$MEMORY.UTIL.MAX}	Linux: High memory utilization		0	0	3	0	The system is running out of free memory.		22376	0	0	0	0		0		0		0	Linux: High memory utilization (>{$MEMORY.UTIL.MAX}% for 5m)		
-22394	{30957}<{$MEMORY.AVAILABLE.MIN} and {30958}>0	Linux: Lack of available memory		0	0	3	0	The system is running out of memory.		22380	0	0	0	0		0		0	Available: {ITEM.LASTVALUE1}, total: {ITEM.LASTVALUE2}	0	Linux: Lack of available memory (<{$MEMORY.AVAILABLE.MIN} of {ITEM.VALUE2})		
+22393	{30955}<{$SWAP.PFREE.MIN.WARN} and {30956}>0	Linux: High swap space usage		0	0	2	0	If there is no swap configured, this trigger is ignored.		22379	0	0	0	0		0		0	Free: {ITEM.LASTVALUE1}, total: {ITEM.LASTVALUE2}	0	Linux: High swap space usage (less than {$SWAP.PFREE.MIN.WARN}% free)		
 23162	{32788}<>0	Linux: Number of installed packages has been changed		0	0	2	0			23161	0	0	0	0		0		1		0			
 18532	{33839}>{$ZABBIX.SERVER.UTIL.MAX:"report manager"}	Zabbix server: Utilization of report manager processes is high		0	0	3	0	Indicates potential performance issues with the report manager, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,report manager,avg,busy],10m): item is not supported.	18530	0	1	0	1	{33839}<{$ZABBIX.SERVER.UTIL.MIN:"report manager"}	0		0		0	Zabbix server: Utilization of report manager processes over {$ZABBIX.SERVER.UTIL.MAX:"report manager"}%		
-22389	{30616}<>{30617}	Linux: /etc/passwd has been changed		0	0	1	0		Cannot evaluate function last(/Zabbix server/vfs.file.cksum[/etc/passwd,sha256],#2): not enough data.	22375	0	1	0	0		0		1		0			
-22391	{30619}=0	Linux: Zabbix agent is not available		0	0	3	1763489606	For passive agents only, host availability is used with `{$AGENT.TIMEOUT}` as a time threshold.		22377	0	0	0	0		0		1		0	Linux: Zabbix agent is not available (for {$AGENT.TIMEOUT})		
+22391	{30619}=0	Linux: Zabbix agent is not available		0	0	3	1763607026	For passive agents only, host availability is used with `{$AGENT.TIMEOUT}` as a time threshold.		22377	0	0	0	0		0		1		0	Linux: Zabbix agent is not available (for {$AGENT.TIMEOUT})		
 22392	{30620}/{30621}*100>80	Linux: Getting closer to process limit		0	0	2	0		Cannot evaluate function last(/Zabbix server/kernel.maxproc): not enough data.	22378	0	1	0	0		0		0	{ITEM.LASTVALUE1} active, {ITEM.LASTVALUE2} limit.	0	Linux: Getting closer to process limit (over 80% used)		
-22393	{30955}<{$SWAP.PFREE.MIN.WARN} and {30956}>0	Linux: High swap space usage		0	0	2	0	If there is no swap configured, this trigger is ignored.		22379	0	0	0	0		0		0	Free: {ITEM.LASTVALUE1}, total: {ITEM.LASTVALUE2}	0	Linux: High swap space usage (less than {$SWAP.PFREE.MIN.WARN}% free)		
+22394	{30957}<{$MEMORY.AVAILABLE.MIN} and {30958}>0	Linux: Lack of available memory		0	0	3	0	The system is running out of memory.		22380	0	0	0	0		0		0	Available: {ITEM.LASTVALUE1}, total: {ITEM.LASTVALUE2}	0	Linux: Lack of available memory (<{$MEMORY.AVAILABLE.MIN} of {ITEM.VALUE2})		
 23288	{33820}>{$ZABBIX.SERVER.UTIL.MAX:"discovery manager"}	Zabbix server: Utilization of discovery manager processes is high		0	0	3	0	Indicates potential performance issues with the discovery manager, which may affect monitoring efficiency and response times.		23286	0	0	0	1	{33820}<{$ZABBIX.SERVER.UTIL.MIN:"discovery manager"}	0		0		0	Zabbix server: Utilization of discovery manager processes over {$ZABBIX.SERVER.UTIL.MAX:"discovery manager"}%		
 23289	{33821}>{$ZABBIX.SERVER.UTIL.MAX:"discovery worker"}	Zabbix server: Utilization of discovery worker processes is high		0	0	3	0	Indicates potential performance issues with the discovery worker, which may affect monitoring efficiency and response times.		23287	0	0	0	1	{33821}<{$ZABBIX.SERVER.UTIL.MIN:"discovery worker"}	0		0		0	Zabbix server: Utilization of discovery worker processes over {$ZABBIX.SERVER.UTIL.MAX:"discovery worker"}%		
 23299	{33812}>{$ZABBIX.SERVER.UTIL.MAX:"agent poller"}	Zabbix server: Utilization of agent poller processes is high		0	0	3	0	Indicates potential performance issues with the agent poller, which may affect monitoring efficiency and response times.		23297	0	0	0	1	{33812}<{$ZABBIX.SERVER.UTIL.MIN:"agent poller"}	0		0		0	Zabbix server: Utilization of agent poller processes over {$ZABBIX.SERVER.UTIL.MAX:"agent poller"}%		
@@ -141493,16 +141344,17 @@ COPY public.triggers (triggerid, expression, description, url, status, value, pr
 31111	{46502}>{$VFS.FS.PUSED.MAX.CRIT:"{#FSNAME}"}	Linux: FS [{#FSNAME}]: Space is critically low		0	0	3	0	The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.CRIT:"{#FSNAME}"}%` limit.\r\nThe trigger expression is based on the current used and maximum available spaces.\r\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type.		31101	0	0	2	0		0		1	Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%	0	Linux: FS [{#FSNAME}]: Space is critically low (used > {$VFS.FS.PUSED.MAX.CRIT:"{#FSNAME}"}%, total {{?last(//vfs.fs.dependent.size[{#FSNAME},total])/1024/1024/1024}.fmtnum(1)}GB)		
 31112	{46503}>{$VFS.FS.PUSED.MAX.WARN:"{#FSNAME}"}	Linux: FS [{#FSNAME}]: Space is low		0	0	2	0	The volume's space usage exceeds the `{$VFS.FS.PUSED.MAX.WARN:"{#FSNAME}"}%` limit.\r\nThe trigger expression is based on the current used and maximum available spaces.\r\nEvent name represents the total volume space, which can differ from the maximum available space, depending on the filesystem type.		31102	0	0	2	0		0		1	Space used: {{ITEM.LASTVALUE1}.fmtnum(1)}%	0	Linux: FS [{#FSNAME}]: Space is low (used > {$VFS.FS.PUSED.MAX.WARN:"{#FSNAME}"}%, total {{?last(//vfs.fs.dependent.size[{#FSNAME},total])/1024/1024/1024}.fmtnum(1)}GB)		
 31113	{46504}=0 and {46505}=1	Linux: FS [{#FSNAME}]: Filesystem has become read-only		0	0	3	0	The filesystem has become read-only, possibly due to an I/O error. Available only for Zabbix agents 6.4 and higher.		31103	0	0	2	1	{46505}=0	0		1		0			
-13476	{33830}>{$ZABBIX.SERVER.UTIL.MAX:"ipmi poller"}	Zabbix server: Utilization of ipmi poller processes is high		0	0	3	0	Indicates potential performance issues with the ipmi poller, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,ipmi poller,avg,busy],10m): item is not supported.	13089	0	1	0	1	{33830}<{$ZABBIX.SERVER.UTIL.MIN:"ipmi poller"}	0		0		0	Zabbix server: Utilization of ipmi poller processes over {$ZABBIX.SERVER.UTIL.MAX:"ipmi poller"}%		
 13482	{33844}>{$ZABBIX.SERVER.UTIL.MAX:"snmp trapper"}	Zabbix server: Utilization of snmp trapper processes is high		0	0	3	0	Indicates potential performance issues with the snmp trapper, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,snmp trapper,avg,busy],10m): item is not supported.	13441	0	1	0	1	{33844}<{$ZABBIX.SERVER.UTIL.MIN:"snmp trapper"}	0		0		0	Zabbix server: Utilization of snmp trapper processes over {$ZABBIX.SERVER.UTIL.MAX:"snmp trapper"}%		
 13563	{33829}>{$ZABBIX.SERVER.UTIL.MAX:"ipmi manager"}	Zabbix server: Utilization of ipmi manager processes is high		0	0	3	0	Indicates potential performance issues with the ipmi manager, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,ipmi manager,avg,busy],10m): item is not supported.	13562	0	1	0	1	{33829}<{$ZABBIX.SERVER.UTIL.MIN:"ipmi manager"}	0		0		0	Zabbix server: Utilization of ipmi manager processes over {$ZABBIX.SERVER.UTIL.MAX:"ipmi manager"}%		
+13436	{33850}>{$ZABBIX.SERVER.UTIL.MAX:"vmware collector"}	Zabbix server: Utilization of vmware collector processes is high		0	0	3	0	Indicates potential performance issues with the vmware collector, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,vmware collector,avg,busy],10m): item is not supported.	13097	0	1	0	1	{33850}<{$ZABBIX.SERVER.UTIL.MIN:"vmware collector"}	0		0		0	Zabbix server: Utilization of vmware collector processes over {$ZABBIX.SERVER.UTIL.MAX:"vmware collector"}%		
 18983	{23310}<>{23311} and length({23312})>0	Zabbix server: Version has changed		0	0	1	0	Zabbix server version has changed. Acknowledge to close the problem manually.	Cannot evaluate function last(/Zabbix server/zabbix[version],#2): not enough data.	18980	0	1	0	0		0		1		0	Zabbix server: Version has changed (new version: {ITEM.VALUE})		
 18533	{33840}>{$ZABBIX.SERVER.UTIL.MAX:"report writer"}	Zabbix server: Utilization of report writer processes is high		0	0	3	0	Indicates potential performance issues with the report writer, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,report writer,avg,busy],10m): item is not supported.	18531	0	1	0	1	{33840}<{$ZABBIX.SERVER.UTIL.MIN:"report writer"}	0		0		0	Zabbix server: Utilization of report writer processes over {$ZABBIX.SERVER.UTIL.MAX:"report writer"}%		
 23225	{33818}>{$ZABBIX.SERVER.UTIL.MAX:"connector manager"}	Zabbix server: Utilization of connector manager processes is high		0	0	3	0	Indicates potential performance issues with the connector manager, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,connector manager,avg,busy],10m): item is not supported.	23223	0	1	0	1	{33818}<{$ZABBIX.SERVER.UTIL.MIN:"connector manager"}	0		0		0	Zabbix server: Utilization of connector manager processes over {$ZABBIX.SERVER.UTIL.MAX:"connector manager"}%		
 23226	{33819}>{$ZABBIX.SERVER.UTIL.MAX:"connector worker"}	Zabbix server: Utilization of connector worker processes is high		0	0	3	0	Indicates potential performance issues with the connector worker, which may affect monitoring efficiency and response times.	Cannot evaluate function avg(/Zabbix server/zabbix[process,connector worker,avg,busy],10m): item is not supported.	23224	0	1	0	1	{33819}<{$ZABBIX.SERVER.UTIL.MIN:"connector worker"}	0		0		0	Zabbix server: Utilization of connector worker processes over {$ZABBIX.SERVER.UTIL.MAX:"connector worker"}%		
 32408	{48201}=1	The website stopped working		0	0	4	0			\N	0	0	0	1	{48201}=0	0		0	Необходимо проверить работаспособность сайта	0		4418dd8db3d541d7aecc50cb57af312f	
-22395	{30626}/{30627}>{$LOAD_AVG_PER_CPU.MAX.WARN}\r\nand {30628}>0\r\nand {30629}>0	Linux: Load average is too high		0	0	3	0	The load average per CPU is too high. The system may be slow to respond.		22381	0	0	0	0		0		0	Load averages(1m 5m 15m): ({ITEM.LASTVALUE1} {ITEM.LASTVALUE3} {ITEM.LASTVALUE4}), # of CPUs: {ITEM.LASTVALUE2}	0	Linux: Load average is too high (per CPU load over {$LOAD_AVG_PER_CPU.MAX.WARN} for 5m)		
 32410	{48203}<>200 or {48204}=1	The site doesn't return "200" for a long time		0	0	4	0			\N	0	0	0	0		0		0	Необходимо проверить работаспособность сайта	0			
+32409	{48202}=1	The website stopped working		0	1	4	1763606889			32408	0	0	0	1	{48202}=0	0		0	Необходимо проверить работаспособность сайта	0			
+22395	{30626}/{30627}>{$LOAD_AVG_PER_CPU.MAX.WARN}\r\nand {30628}>0\r\nand {30629}>0	Linux: Load average is too high		0	0	3	0	The load average per CPU is too high. The system may be slow to respond.		22381	0	0	0	0		0		0	Load averages(1m 5m 15m): ({ITEM.LASTVALUE1} {ITEM.LASTVALUE3} {ITEM.LASTVALUE4}), # of CPUs: {ITEM.LASTVALUE2}	0	Linux: Load average is too high (per CPU load over {$LOAD_AVG_PER_CPU.MAX.WARN} for 5m)		
 32411	{48205}<{$VFS.FS.INODE.PFREE.MIN.CRIT:"/etc/resolv.conf"}	Linux: FS [/etc/resolv.conf]: Running out of free inodes		0	0	3	0	Disk writing may fail if index nodes are exhausted, leading to error messages like "No space left on device" or "Disk is full", despite available free space.		\N	0	0	4	0		0		0	Free inodes: {ITEM.LASTVALUE1}	0	Linux: /etc/resolv.conf: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:"/etc/resolv.conf"}%)		
 32412	{48206}<{$VFS.FS.INODE.PFREE.MIN.CRIT:"/etc/hostname"}	Linux: FS [/etc/hostname]: Running out of free inodes		0	0	3	0	Disk writing may fail if index nodes are exhausted, leading to error messages like "No space left on device" or "Disk is full", despite available free space.		\N	0	0	4	0		0		0	Free inodes: {ITEM.LASTVALUE1}	0	Linux: /etc/hostname: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:"/etc/hostname"}%)		
 32413	{48207}<{$VFS.FS.INODE.PFREE.MIN.CRIT:"/etc/hosts"}	Linux: FS [/etc/hosts]: Running out of free inodes		0	0	3	0	Disk writing may fail if index nodes are exhausted, leading to error messages like "No space left on device" or "Disk is full", despite available free space.		\N	0	0	4	0		0		0	Free inodes: {ITEM.LASTVALUE1}	0	Linux: /etc/hosts: Running out of free inodes (free < {$VFS.FS.INODE.PFREE.MIN.CRIT:"/etc/hosts"}%)		
@@ -196637,7 +196489,7 @@ COPY public.widget_field (widget_fieldid, widgetid, type, name, value_int, value
 -- Name: changelog_changelogid_seq; Type: SEQUENCE SET; Schema: public; Owner: zabbix
 --
 
-SELECT pg_catalog.setval('public.changelog_changelogid_seq', 99141, true);
+SELECT pg_catalog.setval('public.changelog_changelogid_seq', 99142, true);
 
 
 --
@@ -203169,5 +203021,5 @@ ALTER TABLE ONLY public.widget_field
 -- PostgreSQL database dump complete
 --
 
-\unrestrict pCx2UU9IFemjn3LJAaGtbny7bD2g12gjPiYpTCD3sswhi8Nezeh5FTaobLoRwDQ
+\unrestrict XbZZnw5EhCoDdiBuQsV6ionG2X0yQydX8BtZp9c9JhhkwO7nWxuvmyAkRm208Eg
 

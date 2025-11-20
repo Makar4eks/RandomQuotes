@@ -15,7 +15,7 @@ zabbix_export:
           attempts: '3'
           steps:
             - name: 'My Website'
-              url: 'http://185.184.120.240:5000/'
+              url: 'http://185.184.120.240/'
               follow_redirects: 'NO'
               required: 'Случайная цитата'
               status_codes: '200'
